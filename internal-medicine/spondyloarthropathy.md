@@ -5,19 +5,22 @@
 ### Definition of Spondyloarthropathy
 * **Seronegative Spondyloarthropathy (SpA)**: Group of overlapping inflammatory arthritides characterized by negative Rheumatoid Factor (RF) & anti-CCP, strong association with **HLA-B27**, axial skeleton involvement, and **enthesitis** (inflammation at tendon/ligament insertion sites).
 
+### Hong Kong Epidemiology of SpA
+* **Prevalence**: ~0.2-0.5% in Hong Kong. 
+* **HLA-B27 Carriage**: ~7% in healthy Southern Chinese population.
+* **AS Specifics**:
+	* Male:Female ratio 3:1.
+	* Typical onset late teens to 30s.
+	* 90% of local AS patients are HLA-B27 +ve.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
+
 ### Etiologies and Subtypes of SpA
 * **Ankylosing Spondylitis (AS) (強直性脊柱炎)**: Prototype axial SpA; primary involvement of spine & sacroiliac joints.
 * **Psoriatic Arthritis (PsA) (銀屑病關節炎)**: Associated with psoriasis; mixed axial/peripheral + dactylitis.
 * **Reactive Arthritis (ReA) (反應性關節炎)**: Post-infectious (GI/GU) autoimmune arthritis (formerly Reiter's syndrome); sterile joints.
 * **Enteropathic Arthritis (腸病性關節炎)**: Associated with **Inflammatory Bowel Disease (IBD)** (Crohn’s/UC).
 * **Undifferentiated SpA**: Meets SpA criteria but does not fit cleanly into above subtypes.
-
-### Hong Kong Epidemiology of SpA
-* **Prevalence**: ~0.2-0.5% in Hong Kong. 
-* **HLA-B27 Carriage**: ~7% in healthy Southern Chinese population.
-* **AS Specifics**: Male:Female ratio 3:1. Typical onset late teens to 30s. >90% of local AS patients are HLA-B27 +ve.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
 
 ### Immunopathogenesis and HLA-B27 Role
 * **HLA-B27 Misfolding Hypothesis**: Aberrant folding of HLA-B27 heavy chains in ER → unfolded protein response (UPR) → cellular stress → ↑ IL-23 production.
