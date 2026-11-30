@@ -1,44 +1,66 @@
 # Peptic Ulcer Disease (消化性潰瘍)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Definition of Peptic Ulcer Disease (PUD)
 * **PUD**: Defect in gastric or duodenal mucosa extending through **muscularis mucosae** into deeper layers (submucosa/muscularis propria), typically >5mm in diameter.
 
-### Primary Etiologies of PUD
-* **Helicobacter pylori (幽門螺旋菌)**: Accounts for ~90% of Duodenal Ulcers (DU) and ~70% of Gastric Ulcers (GU).
-* **NSAIDs & Aspirin**: Causes local mucosal injury and systemic prostaglandin inhibition.
-* **Stress Ulcers**: **Curling's ulcer** (severe burns/hypovolemia) & **Cushing's ulcer** (↑ intracranial pressure → vagal hypersecretion of acid).
-* **Zollinger-Ellison Syndrome (ZES)**: Gastrin-secreting neuroendocrine tumor (Gastrinoma).
-* **Viral**: CMV/HSV (in immunocompromised).
-
 ### Local Epidemiology in Hong Kong
 * **Prevalence**: High *H. pylori* endemicity in HK/Southern China (~40-50% adult population).
 * **DU vs GU**: DU historically more common, but GU incidence ↑ due to aging population and widespread NSAID/antiplatelet use.
-* **Malignancy Risk**: HK has high rates of gastric adenocarcinoma; GU strictly requires repeat endoscopy to rule out malignancy.
+* **Malignancy Risk**:
+	* HK has high rates of gastric adenocarcinoma;
+	* GU strictly requires repeat endoscopy to rule out malignancy.
 
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
+
+### Primary Etiologies of PUD
+* **Helicobacter pylori (幽門螺旋菌)**: Accounts for ~90% of Duodenal Ulcers (DU) and ~70% of Gastric Ulcers (GU).
+* **NSAIDs & Aspirin**: Causes local mucosal injury and systemic prostaglandin inhibition.
+* **Stress Ulcers**:
+	* **Curling's ulcer** (severe burns/hypovolemia).
+	* **Cushing's ulcer** (↑ intracranial pressure → vagal hypersecretion of acid).
+* **Zollinger-Ellison Syndrome (ZES)**: Gastrin-secreting neuroendocrine tumor (Gastrinoma).
+* **Viral**: CMV/HSV (in immunocompromised).
 
 ### Mucosal Defense vs Aggression Imbalance
 * **Pathogenesis**: Occurs when aggressive factors (gastric acid, pepsin, bile salts, drugs) overwhelm mucosal defense mechanisms (mucus-bicarbonate layer, prostaglandins, mucosal blood flow, epithelial renewal).
 
 ### Pathophysiology of H. pylori Infection
-* **Survival**: Gram -ve flagellated bacillus. Produces **Urease** → breaks down urea into ammonia + CO2 → creates alkaline microenvironment to survive gastric acidity.
+* **Survival**:
+	* Gram -ve flagellated bacillus.
+	* Produces **Urease** → breaks down urea into ammonia + CO2 → creates alkaline microenvironment to survive gastric acidity.
 * **Mucosal Damage**: Expresses cytotoxins (**CagA, VacA**) → disrupts tight junctions → mucosal inflammation (gastritis).
-* **Acid Hypersecretion (DU)**: Antral-predominant infection → destruction of **D cells** → ↓ **Somatostatin** → uninhibited **G cells** → ↑ **Gastrin** release → ↑ parietal cell acid secretion → Duodenal acid load ↑ → Gastric metaplasia in duodenum → colonization by *H. pylori* → DU.
+* **Acid Hypersecretion (DU)**:
+	* Antral-predominant infection → destruction of **D cells** → ↓ **Somatostatin**
+	* → uninhibited **G cells** → ↑ **Gastrin** release → ↑ parietal cell acid secretion
+	* → Duodenal acid load ↑ → Gastric metaplasia in duodenum
+	* → colonization by *H. pylori* → DU.
 * **Hypochlorhydria (GU)**: Pangastritis → destruction of parietal cells → ↓ acid but direct mucosal ulceration → ↑ risk of Gastric Cancer.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c8fe053683e209dc63c8f64b7d48d7f9.png)
 
 ### Pathophysiology of NSAID-Induced Ulcers
 * **Mechanism**: Non-selective inhibition of **Cyclooxygenase-1 (COX-1)**.
 * **Effect**: ↓ synthesis of **Prostaglandins (PGE2, PGI2)**.
-* **Consequence**: ↓ gastric mucus secretion, ↓ bicarbonate secretion, ↓ mucosal blood flow, ↓ epithelial proliferation. Direct local acidic damage via ion trapping inside epithelial cells.
+* **Consequence**:
+	* ↓ gastric mucus secretion.
+	* ↓ bicarbonate secretion.
+	* ↓ mucosal blood flow.
+	* ↓ epithelial proliferation.
+	* Direct local acidic damage via ion trapping inside epithelial cells.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/6e6cf5ee894d2fd154c089c19aef0b0f.png)
 
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
 ### Symptomatology & Pain Characteristics
 * **Classic Presentation**: Epigastric pain (gnawing, burning, aching).
-* **Duodenal Ulcer (DU) Pattern**: Pain occurs 2-3 hours post-prandial. **Relieved by food/antacids**. Frequently awakens patient at night (circadian acid peak).
-* **Gastric Ulcer (GU) Pattern**: Pain exacerbated **shortly after eating**. Associated with nausea, food avoidance, and weight loss.
+* **Duodenal Ulcer (DU) Pattern**:
+	* Pain occurs 2-3 hours post-prandial.
+	* **Relieved by food/antacids**.
+	* Frequently awakens patient at night (circadian acid peak).
+* **Gastric Ulcer (GU) Pattern**:
+	* Pain exacerbated **shortly after eating**.
+	* Associated with nausea, food avoidance, and weight loss.
 
 ### ALARM Symptoms for Urgent Endoscopy
 * **A**: Anemia (fatigue, dyspnea).
@@ -48,24 +70,32 @@
 * **M**: Melena (黑糞) or Hematemesis (吐血) / Dysphagia.
 
 ### System-Specific Physical Examination Findings
-* **General**: Pallor (conjunctival/palmar) indicating occult bleeding. Cachexia (malignancy concern).
+* **General**:
+	* Pallor (conjunctival/palmar) indicating occult bleeding.
+	* Cachexia (malignancy concern).
 * **Abdominal Palpation**: Mild epigastric tenderness.
 * **Signs of Complications (Surgical Emergencies)**:
-  * **Perforation**: Board-like abdominal rigidity, generalized guarding, rebound tenderness, absent bowel sounds.
-  * **Gastric Outlet Obstruction (GOO)**: **Succussion splash** (heard >4 hours post-prandial when shaking patient's abdomen).
+	* **Perforation**:
+		* Board-like abdominal rigidity.
+		* Generalized guarding.
+		* Rebound tenderness.
+		* Absent bowel sounds.
+	* **Gastric Outlet Obstruction (GOO)**: **Succussion splash** (heard >4 hours post-prandial when shaking patient's abdomen).
 * **Rectal Exam**: DRE +ve for melena (tarry stool).
-* **Stigmata of Malignancy**: Virchow's node (L supraclavicular), Sister Mary Joseph nodule (umbilical).
+* **Stigmata of Malignancy**:
+	* Virchow's node (L supraclavicular).
+	* Sister Mary Joseph nodule (umbilical).
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
 ### Differentials for Epigastric Pain
-| Condition | Key Discriminatory Features vs PUD |
-| :--- | :--- |
-| **Gastroesophageal Reflux Disease (GERD)** | Retrosternal burning (heartburn), acid regurgitation, worse lying flat, water brash. |
-| **Gastric Carcinoma (胃癌)** | Prominent weight loss, early satiety, persistent non-cyclical pain, refractory to PPI trial. |
-| **Biliary Colic / Cholecystitis** | RUQ pain radiating to right scapula, post-prandial (fatty foods), +ve Murphy's sign. |
-| **Acute Pancreatitis** | Severe constant epigastric pain radiating directly to back, relieved by leaning forward. |
-| **Functional Dyspepsia** | Diagnosis of exclusion. Normal OGD, no structural/biochemical abnormalities. |
+| Condition                                  | Key Discriminatory Features vs PUD                                                           |
+| :----------------------------------------- | :------------------------------------------------------------------------------------------- |
+| **Gastroesophageal Reflux Disease (GERD)** | Retrosternal burning (heartburn), acid regurgitation, worse lying flat, water brash.         |
+| **Gastric Carcinoma (胃癌)**                 | Prominent weight loss, early satiety, persistent non-cyclical pain, refractory to PPI trial. |
+| **Biliary Colic / Cholecystitis**          | RUQ pain radiating to right scapula, post-prandial (fatty foods), +ve Murphy's sign.         |
+| **Acute Pancreatitis**                     | Severe constant epigastric pain radiating directly to back, relieved by leaning forward.     |
+| **Functional Dyspepsia**                   | Diagnosis of exclusion. Normal OGD, no structural/biochemical abnormalities.                 |
 
 ## 5. Tiered Investigations (Bedside, Bloods, Imaging, Biopsy & Diagnostic Criteria)
 
@@ -82,40 +112,75 @@
 
 ### Endoscopic Imaging & Biopsy (Gold Standard)
 * **Oesophago-gastro-duodenoscopy (OGD / 胃鏡)**: Confirms diagnosis, allows intervention, enables biopsy.
-* **Biopsy Protocol for GU**: Must take multiple biopsies from ulcer margin/base (high risk of underlying adenocarcinoma). Repeat OGD 6-8 weeks post-Rx to document healing.
-* **Biopsy Protocol for DU**: Biopsy of ulcer not routinely needed (malignancy rare), but antral biopsy taken for *H. pylori*.
+* **Biopsy Protocol for GU**:
+	* Must take multiple biopsies from ulcer margin/base (high risk of underlying adenocarcinoma).
+	* Repeat OGD 6-8 weeks post-Rx to document healing.
+* **Biopsy Protocol for DU**:
+	* Biopsy of ulcer not routinely needed (malignancy rare), but antral biopsy taken for *H. pylori*.
 
 ### Diagnostic Modalities for H. pylori
 * **Invasive (Endoscopic)**:
-  * **Rapid Urease Test (RUT / CLO Test)**: 1st line during OGD. Biopsy placed in urea + phenol red; urease turns pH indicator from yellow → red.
-  * **Histology**: Giemsa stain (definitive).
+	* **Rapid Urease Test (RUT / CLO Test)**:
+		* 1st line during OGD.
+		* Biopsy placed in urea + phenol red; urease turns pH indicator from yellow → red.
+	* **Histology**: Giemsa stain (definitive).
 * **Non-Invasive**:
-  * **13C-Urea Breath Test (UBT)**: High sensitivity/specificity. Used to **confirm eradication** (done ≥4 weeks post-antibiotics, stop PPI 2 weeks prior).
-  * **Fecal Antigen Test**: Alternative for diagnosis/eradication confirmation.
-  * **Serology (IgG)**: Indicates past/present exposure. Cannot differentiate active vs treated infection. Not used in HK for eradication check.
+	* **13C-Urea Breath Test (UBT)**:
+		* High sensitivity/specificity.
+		* Used to **confirm eradication** (done ≥4 weeks post-antibiotics, stop PPI 2 weeks prior).
+	* **Fecal Antigen Test**: Alternative for diagnosis/eradication confirmation.
+	* **Serology (IgG)**:
+		* Indicates past/present exposure.
+		* Cannot differentiate active vs treated infection.
+		* Not used in HK for eradication check.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/fb933d280433815c622e6d02139df610.png)
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
 ### Resuscitation of Acute Bleeding Peptic Ulcer
 * **Airway/Breathing**: Protect airway if massive hematemesis/altered GCS.
-* **Circulation**: 2x large-bore IV access (16G/18G). Aggressive crystalloid resuscitation.
-* **Transfusion**: Group & Screen / Crossmatch. Transfuse PRBC if Hb <7 g/dL (or <8 g/dL in cardiovascular disease). Correct coagulopathy (FFP/Platelets/Prothrombin Complex Concentrate).
-* **Pharmacotherapy**: **IV PPI therapy** (e.g., Pantoprazole/Esomeprazole 80mg bolus → 8mg/hr continuous infusion for 72 hours) ↓ rebleeding risk.
-* **Prokinetics**: IV Erythromycin 250mg 30-120 mins pre-OGD to clear stomach of clots (HA local protocol dependent).
+* **Circulation**:
+	* 2x large-bore IV access (16G/18G).
+	* Aggressive crystalloid resuscitation.
+* **Transfusion**:
+	* Group & Screen / Crossmatch.
+	* Transfuse PRBC if Hb <7 g/dL (or <8 g/dL in cardiovascular disease).
+	* Correct coagulopathy (FFP/Platelets/Prothrombin Complex Concentrate).
+* **Pharmacotherapy**:
+	* **IV PPI therapy** (e.g., Pantoprazole/Esomeprazole 80mg bolus → 8mg/hr continuous infusion for 72 hours) ↓ rebleeding risk.
+* **Prokinetics**:
+	* IV Erythromycin 250mg 30-120 mins pre-OGD to clear stomach of clots (HA local protocol dependent).
 
 ### Urgent Endoscopic Intervention
 * **Timing**: Within 24 hours of presentation (within 12 hours if hemodynamically unstable).
 * **Hemostatic Techniques (Dual Therapy Preferred)**:
-  1. Injection: Dilute Epinephrine (1:10,000) causes vasoconstriction/tamponade.
-  2. Thermal: Heater probe or Argon Plasma Coagulation (APC).
-  3. Mechanical: Endoclips.
+	1. Injection: Dilute Epinephrine (1:10,000) causes vasoconstriction/tamponade.
+	2. Thermal: Heater probe or Argon Plasma Coagulation (APC).
+	3. Mechanical: Endoclips.
 
 ### Surgical Management of Perforated Ulcer
 * **Presentation**: Pneumoperitoneum on erect CXR (gas under diaphragm).
-* **Resuscitation**: Keep NPO, IV broad-spectrum antibiotics (e.g., Cefuroxime + Metronidazole or Co-amoxiclav), IV fluids, strict input/output charting.
+* **Resuscitation**:
+	* Keep NPO.
+	* IV broad-spectrum antibiotics (e.g., Cefuroxime + Metronidazole or Co-amoxiclav).
+	* IV fluids.
+	* Strict input/output charting.
 * **Surgery**: Emergency Laparotomy with **Graham Patch** omentoplasty (plugging the hole with omentum) + thorough peritoneal lavage.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c5de20742c8ecb9460060fa61eae2809.png)
 
-## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
+## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)\
+
+### Endoscopic Stratification: Forrest Classification of Bleeding Ulcers
+| Forrest Class | Endoscopic Findings            | Rebleeding Risk | Management Priority                 |
+| :------------ | :----------------------------- | :-------------- | :---------------------------------- |
+| **Ia**        | Active spurting arterial bleed | ~90%            | Endoscopic Rx + IV PPI              |
+| **Ib**        | Active oozing bleed            | ~50%            | Endoscopic Rx + IV PPI              |
+| **IIa**       | Non-bleeding visible vessel    | ~25-30%         | Endoscopic Rx + IV PPI              |
+| **IIb**       | Adherent clot                  | ~10-20%         | Irrigate clot, Rx underlying lesion |
+| **IIc**       | Flat pigmented (hematin) spot  | ~5-10%          | Oral PPI, discharge early           |
+| **III**       | Clean ulcer base               | <5%             | Oral PPI, discharge early           |
+
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/e65577584782fe133a186909e19ca025.png)
 
 ### H. pylori Eradication Regimens (Hong Kong HA Standard)
 > **Vonoprazan** (potassium-competitive acid blocker (PCAB)) will become the first-line therapy in 2027.
@@ -152,28 +217,31 @@
 * **Purpose**: Predicts risk of rebleeding and mortality AFTER endoscopy.
 * **Variables**: Age, Shock, Comorbidities, Endoscopic diagnosis (e.g., Mallory-Weiss vs Malignancy), Endoscopic stigmata of recent hemorrhage.
 
-### Endoscopic Stratification: Forrest Classification of Bleeding Ulcers
-| Forrest Class | Endoscopic Findings | Rebleeding Risk | Management Priority |
-| :--- | :--- | :--- | :--- |
-| **Ia** | Active spurting arterial bleed | ~90% | Endoscopic Rx + IV PPI |
-| **Ib** | Active oozing bleed | ~50% | Endoscopic Rx + IV PPI |
-| **IIa** | Non-bleeding visible vessel | ~25-30% | Endoscopic Rx + IV PPI |
-| **IIb** | Adherent clot | ~10-20% | Irrigate clot, Rx underlying lesion |
-| **IIc** | Flat pigmented (hematin) spot | ~5-10% | Oral PPI, discharge early |
-| **III** | Clean ulcer base | <5% | Oral PPI, discharge early |
-
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### PUD Specific Complications
-* **Hemorrhage**: Most common complication (15%). Erodes into gastroduodenal artery (posterior DU) or left gastric artery (lesser curvature GU).
-* **Perforation**: Anterior DU most common site. Leads to chemical/bacterial peritonitis.
+* **Hemorrhage**:
+	* Most common complication (15%).
+	* Erodes into gastroduodenal artery (posterior DU) or left gastric artery (lesser curvature GU).
+* **Perforation**:
+	* Anterior DU most common site.
+	* Leads to chemical/bacterial peritonitis.
 * **Penetration**: Ulcer erodes into adjacent organs (e.g., posterior DU into pancreas → causing acute pancreatitis).
-* **Gastric Outlet Obstruction (GOO)**: Due to acute edema or chronic fibrotic scarring at pylorus. Presents with projectile non-bilious vomiting containing undigested food. Hypochloremic hypokalemic metabolic alkalosis.
-* **Malignancy**: GU can undergo malignant transformation; *H. pylori* is a Group 1 carcinogen for Gastric Adenocarcinoma and MALT Lymphoma.
+* **Gastric Outlet Obstruction (GOO)**:
+	* Due to acute edema or chronic fibrotic scarring at pylorus.
+	* Presents with projectile non-bilious vomiting containing undigested food.
+	* Hypochloremic hypokalemic metabolic alkalosis.
+* **Malignancy**:
+	* GU can undergo malignant transformation;
+	* *H. pylori* is a Group 1 carcinogen for Gastric Adenocarcinoma and MALT Lymphoma.
 
 ### Complications of Chronic PPI Use
 * **Infectious**: ↑ risk of *Clostridioides difficile* infection and community-acquired pneumonia.
-* **Metabolic**: Hypomagnesemia, ↓ B12 absorption, ↓ Iron absorption, ↓ Calcium absorption (potential ↑ risk of osteoporotic fractures).
+* **Metabolic**:
+	* Hypomagnesemia.
+	* ↓ B12 absorption.
+	* ↓ Iron absorption.
+	* ↓ Calcium absorption (potential ↑ risk of osteoporotic fractures).
 * **Renal**: Acute Interstitial Nephritis (AIN).
 
 ## 10. Examiner's Pearls
