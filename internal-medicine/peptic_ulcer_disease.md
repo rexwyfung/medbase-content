@@ -37,7 +37,7 @@
 	* → Duodenal acid load ↑ → Gastric metaplasia in duodenum
 	* → colonization by *H. pylori* → DU.
 * **Hypochlorhydria (GU)**: Pangastritis → destruction of parietal cells → ↓ acid but direct mucosal ulceration → ↑ risk of Gastric Cancer.
-![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c8fe053683e209dc63c8f64b7d48d7f9.png)
+![image|400](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/991535bedce6e9c427c4eac85e2c5a25.png)
 
 ### Pathophysiology of NSAID-Induced Ulcers
 * **Mechanism**: Non-selective inhibition of **Cyclooxygenase-1 (COX-1)**.
