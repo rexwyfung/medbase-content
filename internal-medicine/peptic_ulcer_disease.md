@@ -158,7 +158,7 @@
 	2. Thermal: Heater probe or Argon Plasma Coagulation (APC).
 	3. Mechanical: Endoclips.
 
-### Surgical Management of Perforated Ulcer
+### Presentation, Resuscitation & Surgical Management of Perforated Ulcer
 * **Presentation**: Pneumoperitoneum on erect CXR (gas under diaphragm).
 * **Resuscitation**:
 	* Keep NPO.
