@@ -231,6 +231,7 @@
 * **Consolidation Phase (8 weeks):** PO Fluconazole (high dose: 400-800mg/day).
 * **Maintenance Phase (Secondary Prophylaxis):** PO Fluconazole 200mg/day until CD4 > 100 for ≥6 months.
 * **ICP Management:** Daily therapeutic LPs or placement of lumbar drain/VP shunt if opening pressure persistently high. (DO NOT use dexamethasone in cryptococcal meningitis).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/1669d5015cdfe3a879d137fa8ebde2bb.png)
 
 ### Public Health, Contact Tracing & Prophylaxis
 * **Notification:** Meningococcal, TB, and invasive Pneumococcal/Hib diseases are statutorily notifiable to the Centre for Health Protection (CHP) in Hong Kong.
