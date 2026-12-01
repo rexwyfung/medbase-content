@@ -227,10 +227,20 @@
 * **Acute Kidney Injury (AKI):** Pre-renal (dehydration/shock) or nephrotoxic drugs.
 
 ### Antibiotic Adverse Effects
-* **Macrolides (Clarithromycin):** QT prolongation, GI upset, P450 enzyme inhibition.
-* **Fluoroquinolones (Levofloxacin):** Tendon rupture (Achilles), QT prolongation, dysglycemia, caution in epilepsy.
-* **Beta-Lactams:** Type I hypersensitivity (anaphylaxis), Acute Interstitial Nephritis (AIN).
-* **Co-Amoxiclav (Augmentin):** Cholestatic jaundice (drug-induced liver injury).
+* **Macrolides (Clarithromycin):**
+	* QT prolongation.
+	* GI upset.
+	* P450 enzyme inhibition.
+* **Fluoroquinolones (Levofloxacin):**
+	* Tendon rupture (Achilles).
+	* QT prolongation.
+	* Dysglycemia.
+	* Caution in epilepsy.
+* **Beta-Lactams:**
+	* Type I hypersensitivity (anaphylaxis).
+	* Acute Interstitial Nephritis (AIN).
+* **Co-Amoxiclav (Augmentin):**
+	* Cholestatic jaundice (drug-induced liver injury).
 
 ## 10. Examiner's Pearls
 
