@@ -11,7 +11,7 @@
 
 ## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
-### Common Bacterial Etiologies in Hong Kong
+### Common Bacterial Etiologies in Hong Kong (Typical & Atypical CAP)
 * **Typical CAP:**
 	* *Streptococcus pneumoniae* (most common).
 	* *Haemophilus influenzae*.
@@ -20,6 +20,8 @@
 	* *Mycoplasma pneumoniae* (young adults).
 	* *Chlamydia pneumoniae*.
 	* *Legionella pneumophila* (AC cooling towers).
+
+### Common Bacterial Etiologies in Hong Kong (HAP/VAP)
 * **HAP/VAP:**
 	* *Pseudomonas aeruginosa*.
 	* *Klebsiella pneumoniae*.
