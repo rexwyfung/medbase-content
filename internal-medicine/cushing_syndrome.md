@@ -150,12 +150,14 @@
 	* **IV Etomidate** (imidazole derivative) administered in ICU.
 	* Rapidly blocks 11β-hydroxylase.
 * Treat concomitant opportunistic infections empirically if septic (e.g., broad-spectrum antibiotics, antifungals).
+![image|400](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c38cb55cdc48580d416a3fed2b7f563e.png)
 
 ### Acute Post-Operative Management (Adrenal Crisis Prevention)
 * Post-unilateral adrenalectomy or transsphenoidal surgery (TSS), the remaining HPA axis is profoundly suppressed.
 * High risk of **Addisonian Crisis** (Hypotension, hypoglycemia, shock).
 * **Intra-operative/Immediate Post-op:** Start **IV Hydrocortisone** (e.g., 50-100mg q6h).
 * **Step-down:** Taper rapidly over days to maintenance PO replacement (e.g., Hydrocortisone 15mg AM, 5mg PM) until HPA axis recovers (takes months to years).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/599218b3906426e28f60badfd03881fd.png)
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
@@ -163,27 +165,49 @@
 * **Cushing's Disease:** **Transsphenoidal Surgery (TSS)** (經蝶竇腦垂體切除術) by neurosurgery.
 * **Adrenal Adenoma:** Laparoscopic unilateral adrenalectomy.
 * **Ectopic ACTH:** Resection of primary tumor (e.g., lobectomy for bronchial carcinoid).
-* **Bilateral Adrenalectomy:** Last resort for refractory cases. Requires lifelong glucocorticoid (Hydrocortisone) and mineralocorticoid (Fludrocortisone) replacement.
+* **Bilateral Adrenalectomy:**
+	* Last resort for refractory cases.
+	* Requires lifelong glucocorticoid (Hydrocortisone) and mineralocorticoid (Fludrocortisone) replacement.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/ea74edb77e3afb9a16e24948c4a6d38b.png)
 
 ### Medical Therapy (Steroidogenesis Inhibitors)
 * Indicated as pre-operative bridge, post-surgical failure, or in occult ectopic ACTH.
-* **Metyrapone (甲吡酮):** Blocks 11β-hydroxylase. Rapid onset. Can cause hirsutism (androgen shunting).
-* **Ketoconazole (酮康唑):** Blocks 11β-hydroxylase & 17α-hydroxylase. Major risk of severe hepatotoxicity (requires baseline and regular LFTs).
-* **Mitotane:** Adrenolytic agent. Primary medical Rx for Adrenocortical Carcinoma (ACC).
+* **Metyrapone (甲吡酮):**
+	* Blocks 11β-hydroxylase.
+	* Rapid onset.
+	* Can cause hirsutism (androgen shunting).
+* **Ketoconazole (酮康唑):**
+	* Blocks 11β-hydroxylase & 17α-hydroxylase.
+	* Major risk of severe hepatotoxicity (requires baseline and regular LFTs).
+* **Mitotane:**
+	* Adrenolytic agent.
+	* Primary medical Rx for Adrenocortical Carcinoma (ACC).
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/5f3b8b185bfa7df3dee67aeb00d2fd14.png)
 
 ### Pituitary-Directed and Receptor-Directed Therapies
-* **Pasireotide:** Somatostatin receptor type 5 (SSTR5) analogue. ↓ ACTH secretion from pituitary. Major side effect: Severe hyperglycemia.
+* **Pasireotide:**
+	* Somatostatin receptor type 5 (SSTR5) analogue.
+	* ↓ ACTH secretion from pituitary.
+	* Major side effect: Severe hyperglycemia.
 * **Cabergoline:** Dopamine agonist (off-label for corticotroph adenomas).
-* **Mifepristone:** Glucocorticoid receptor antagonist. Does NOT lower cortisol levels, but blocks peripheral effects. Used for rapid control of severe hyperglycemia/psychosis in CS.
+* **Mifepristone:**
+	* Glucocorticoid receptor antagonist.
+	* Does NOT lower cortisol levels, but blocks peripheral effects.
+	* Used for rapid control of severe hyperglycemia/psychosis in CS.
+![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/aa4c5a890fcf07c17129e84a8c27faaa.png)
 
 ### Radiotherapy
 * **Stereotactic Radiosurgery (Gamma Knife):** For residual, recurrent, or unresectable pituitary adenomas.
-* Slow onset of action (months to years). Requires bridging medical therapy (e.g., Metyrapone) while awaiting effect. High risk of eventual panhypopituitarism.
+	* Slow onset of action (months to years).
+	* Requires bridging medical therapy (e.g., Metyrapone) while awaiting effect.
+	* High risk of eventual panhypopituitarism.
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
 ### Pre-Operative Risk Stratification
-* **Thrombotic Risk:** CS creates a severe hypercoagulable state (↑ Factor VIII, vWF, ↓ fibrinolysis). Extremely high risk for DVT/PE peri-operatively.
+* **Thrombotic Risk:**
+	* CS creates a severe hypercoagulable state (↑ Factor VIII, vWF, ↓ fibrinolysis).
+	* Extremely high risk for DVT/PE peri-operatively.
 * **Requirement:** Mandatory DVT prophylaxis (e.g., LMWH Enoxaparin SC) pre- and post-operatively.
 
 ### Post-Operative Prognostic Indicators
@@ -195,14 +219,28 @@
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### End-Organ Complications of Hypercortisolism
-* **Metabolic:** Secondary Type 2 Diabetes Mellitus (severe insulin resistance), profound central obesity, dyslipidemia.
-* **Cardiovascular:** Refractory hypertension, early-onset atherosclerosis, venous thromboembolism (VTE).
-* **Musculoskeletal:** Osteoporosis (骨質疏鬆症) leading to vertebral crush fractures, **Avascular Necrosis (AVN)** of the femoral head, severe myopathy.
-* **Infectious:** Immunosuppression → Opportunistic infections (Pneumocystis jirovecii, invasive Aspergillosis, disseminated TB, candidiasis).
-* **Ophthalmological:** Posterior subcapsular cataracts, secondary glaucoma.
+* **Metabolic:**
+	* Secondary Type 2 Diabetes Mellitus (severe insulin resistance).
+	* Profound central obesity.
+	* Dyslipidemia.
+* **Cardiovascular:**
+	* Refractory hypertension.
+	* Early-onset atherosclerosis.
+	* Venous thromboembolism (VTE).
+* **Musculoskeletal:**
+	* Osteoporosis (骨質疏鬆症) leading to vertebral crush fractures,
+	* **Avascular Necrosis (AVN)** of the femoral head.
+	* Severe myopathy.
+* **Infectious:**
+	* Immunosuppression → Opportunistic infections (Pneumocystis jirovecii, invasive Aspergillosis, disseminated TB, candidiasis).
+* **Ophthalmological:**
+	* Posterior subcapsular cataracts.
+	* Secondary glaucoma.
 
 ### Drug and Treatment-Specific Complications
-* **Nelson's Syndrome:** Occurs after bilateral adrenalectomy. Loss of negative feedback leads to aggressive, rapid growth of a residual corticotroph pituitary microadenoma → visual field defects (bitemporal hemianopsia) and severe hyperpigmentation.
+* **Nelson's Syndrome:**
+	* Occurs after bilateral adrenalectomy.
+	* Loss of negative feedback leads to aggressive, rapid growth of a residual corticotroph pituitary microadenoma → visual field defects (bitemporal hemianopsia) and severe hyperpigmentation.
 * **Ketoconazole:** Fulminant hepatic failure.
 
 ## 10. Examiner's Pearls
