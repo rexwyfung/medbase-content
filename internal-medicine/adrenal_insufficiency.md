@@ -102,6 +102,7 @@
 
 ### Dynamic Endocrine Testing (Short Synacthen Test)
 * **Short Synacthen Test (SST) (短效促腎上腺皮質激素刺激試驗)**: Gold standard diagnostic test.
+
 | Step | Action/Criteria |
 | :--- | :--- |
 | **Baseline** | Draw basal serum cortisol (T=0) |
