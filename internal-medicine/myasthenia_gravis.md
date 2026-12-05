@@ -181,11 +181,11 @@
 	* Anti-MuSK +ve MG (thymectomy shows no benefit).
 
 ### Step 4: Refractory & Targeted Biologics
-| Drug Class | Agent | Indication & Mechanism |
-| :--- | :--- | :--- |
-| **B-Cell Depletion** | **Rituximab** | Anti-CD20. Highly effective for **Anti-MuSK +ve** MG. |
-| **Complement Inhibitor** | **Eculizumab** | Anti-C5 monoclonal Ab. For severe, refractory AChR +ve generalized MG. |
-| **FcRn Inhibitor** | **Efgartigimod** | Blocks neonatal Fc receptor (FcRn) → accelerates IgG breakdown. Fast acting. |
+| Drug Class               | Agent            | Indication & Mechanism                                                       |
+| :----------------------- | :--------------- | :--------------------------------------------------------------------------- |
+| **B-Cell Depletion**     | **Rituximab**    | Anti-CD20. Highly effective for **Anti-MuSK +ve** MG.                        |
+| **Complement Inhibitor** | **Eculizumab**   | Anti-C5 monoclonal Ab. For severe, refractory AChR +ve generalized MG.       |
+| **FcRn Inhibitor**       | **Efgartigimod** | Blocks neonatal Fc receptor (FcRn) → accelerates IgG breakdown. Fast acting. |
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
