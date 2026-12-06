@@ -272,7 +272,7 @@
 	* MS with AFib:
 		* **Warfarin** ONLY (DOACs are contraindicated in moderate/severe MS andmechanical valves).
 		* Target INR 2.0-3.0 (or 2.5-3.5 for metallic mitral valves).
-	  * MR/AR/AS with AFib:
+	* MR/AR/AS with AFib:
 		  * DOACs (e.g., Apixaban, Rivaroxaban) are standard in HK HA guidelines.
 * **IE Prophylaxis:**
 	* Routine antibiotics before dental procedures ONLY for high-risk groups (prosthetic valves, previous IE, specific congenital heart diseases).
