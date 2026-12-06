@@ -235,7 +235,7 @@
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
-### Acute Pulmonary Edema in Valvular Disease
+### Management of Acute Pulmonary Edema in Valvular Disease
 * **Acute Severe MR/AR (e.g., Papillary rupture, IE):**
 	* **Oxygenation:** High-flow O2, CPAP/BiPAP.
 	* **Pharmacotherapy:**
@@ -246,14 +246,14 @@
 		* **CONTRAINDICATED in AR** (inflates in diastole → worsens regurgitation).
 	* **Definitive Rx:** Urgent emergency surgical valve replacement/repair.
 
-### Cardiogenic Shock in Critical Aortic Stenosis
+### Management of Cardiogenic Shock in Critical Aortic Stenosis
 * **Resuscitation:**
 	* Cautious volume optimization (LV needs preload to overcome obstruction).
 	* Avoid aggressive diuresis or vasodilators (can precipitate fatal hypotension).
 * **Inotropes:** Low-dose Dobutamine if hypotensive.
 * **Bridge to Surgery:** Balloon aortic valvuloplasty (BAV) as an emergency bridge in hemodynamically unstable patients awaiting definitive SAVR/TAVI.
 
-### Rapid Atrial Fibrillation in Mitral Stenosis
+### Management of Rapid Atrial Fibrillation in Mitral Stenosis
 * **Hemodynamically Unstable:** Urgent synchronized DC Cardioversion.
 * **Hemodynamically Stable:**
 	* Rate control strictly required (IV Beta-blockers or Amiodarone) to ↑ diastolic filling time.
