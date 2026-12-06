@@ -32,7 +32,7 @@
 * RHD (>99% of cases, often immigrants or older HK population).
 * Severe MAC (Mitral Annular Calcification).
 
-### Etiologies of Mitral Aortic Regurgitation (MR)
+### Etiologies of Mitral Regurgitation (MR)
 * **Primary (Organic):**
 	* Mitral valve prolapse (MVP).
 	* RHD.
