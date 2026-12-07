@@ -3,35 +3,72 @@
 ## 1. Clinical Definition, Etiologies & Local Epidemiology
 
 ### Physiology of Normal Osmoregulation (滲透壓調節)
-* **Receptors:** Hypothalamic osmoreceptors sense ↑ plasma osmolality (P_osm); carotid/aortic baroreceptors sense ↓ effective arterial blood volume (EABV).
-* **Effector:** Antidiuretic Hormone [ADH/Arginine Vasopressin (精氨酸血管加壓素)] released from posterior pituitary.
-* **Action:** Binds V2 receptors in renal collecting duct → ↑ Aquaporin-2 insertion → ↑ water reabsorption.
+* **Receptors:**
+	* Hypothalamic osmoreceptors sense ↑ plasma osmolality (P_osm);
+	* Carotid/aortic baroreceptors sense ↓ effective arterial blood volume (EABV).
+* **Effector:**
+	* Antidiuretic Hormone [ADH/Arginine Vasopressin (精氨酸血管加壓素)] released from posterior pituitary.
+* **Action:**
+	* Binds V2 receptors in renal collecting duct → ↑ Aquaporin-2 insertion → ↑ water reabsorption.
 
-### Clinical Definition and Etiologies of SIADH (抗利尿激素分泌失調綜合症)
-* **Definition:** Non-physiologic excess ADH release despite ↓ P_osm and normal/expanded EABV.
-* **Malignancy:** Small Cell Lung Cancer (SCLC) [most common paraneoplastic], GI/GU tumours.
-* **CNS Disorders:** Stroke, Subarachnoid Hemorrhage (SAH), meningitis, encephalitis, head trauma.
-* **Pulmonary Disease:** Tuberculosis (TB) [highly relevant in HK], severe pneumonia.
-* **Drugs:** SSRIs, Carbamazepine, Sodium Valproate, PPIs, Amiodarone.
+### Clinical Definition of SIADH (抗利尿激素分泌失調綜合症)
+- Non-physiologic excess ADH release despite ↓ P_osm and normal/expanded EABV.
 
-### Clinical Definition and Etiologies of Diabetes Insipidus (尿崩症)
-* **Definition:** Passage of >3L/day of dilute urine (polyuria) due to ADH deficiency or resistance.
-* **Central DI (ADH Deficiency):** Idiopathic (autoimmune), pituitary macroadenoma/craniopharyngioma, post-hypophysectomy, infiltrative (sarcoidosis, histiocytosis), trauma.
-* **Nephrogenic DI (ADH Resistance):** 
-* **Acquired:** Lithium toxicity, Hypercalcemia, Hypokalemia, chronic kidney disease.
-* **Hereditary:** X-linked AVPR2 (V2 receptor) mutation, autosomal AQP2 (Aquaporin-2) mutation.
+### Clinical Definition of Diabetes Insipidus (尿崩症)
+* Passage of >3L/day of dilute urine (polyuria) due to ADH deficiency or resistance.
 
-### Clinical Definition and Etiologies of Cerebral Salt Wasting (腦性耗鹽症候群)
-* **Definition:** Primary renal Na+ wasting resulting in hypovolemia and hyponatremia.
-* **Etiologies:** SAH, severe traumatic brain injury, post-neurosurgery.
+### Clinical Definition of Cerebral Salt Wasting (腦性耗鹽症候群)
+* Primary renal Na+ wasting resulting in hypovolemia and hyponatremia.
 
 ## 2. Systemic Pathophysiology & Molecular Mechanisms
+
+### Etiologies of SIADH
+* **Malignancy:**
+	* Small Cell Lung Cancer (SCLC) [most common paraneoplastic].
+	* GI/GU tumours.
+* **CNS Disorders:**
+	* Stroke.
+	* Subarachnoid Hemorrhage (SAH).
+	* Meningitis, encephalitis.
+	* Head trauma.
+* **Pulmonary Disease:**
+	* Tuberculosis (TB) [highly relevant in HK].
+	* Severe pneumonia.
+* **Drugs:**
+	* SSRIs.
+	* Carbamazepine.
+	* Sodium Valproate.
+	* PPIs.
+	* Amiodarone.
+
+### Etiologies of Diabetes Insipidus
+* **Central DI (ADH Deficiency):**
+	* Idiopathic (autoimmune).
+	* Pituitary macroadenoma/craniopharyngioma.
+	* Post-hypophysectomy.
+	* Infiltrative (sarcoidosis, histiocytosis).
+	* Trauma.
+* **Nephrogenic DI (ADH Resistance):** 
+	* **Acquired:**
+		* Lithium toxicity.
+		* Hypercalcemia.
+		* Hypokalemia.
+		* Chronic kidney disease.
+	* **Hereditary:**
+		* X-linked AVPR2 (V2 receptor) mutation.
+		* Autosomal AQP2 (Aquaporin-2) mutation.
+
+### Etiologies of Cerebral Salt Wasting
+- SAH.
+- Severe traumatic brain injury.
+- Post-neurosurgery.
 
 ### Pathophysiology of SIADH
 * **Initial insult:** ↑ ADH → V2 receptor activation → ↑ Aquaporin-2 in collecting duct → ↑ free water reabsorption.
 * **Dilution & Expansion:** → Dilutional hyponatremia + mild EABV expansion.
 * **Secondary Natriuresis:** EABV expansion → ↑ ANP/BNP release & ↓ RAAS → ↑ renal Na+ excretion (urine Na+ >30 mmol/L).
 * **Net Result:** Restores euvolemia but worsens/maintains hyponatremia (euvolemic hyponatremia).
+![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/6033ffd9a915ed47bdd57122663fcfbf.png)
 
 ### Pathophysiology of Central Diabetes Insipidus
 * **Mechanism:** Destruction of magnocellular neurons in supraoptic/paraventricular nuclei OR damage to pituitary stalk → absent ADH.
@@ -44,31 +81,47 @@
 ### Pathophysiology of Cerebral Salt Wasting (CSW)
 * **Mechanism:** Brain injury → central sympathetic surge OR massive release of brain natriuretic peptide (BNP).
 * **Consequence:** Primary suppression of proximal tubular Na+ reabsorption → massive natriuresis → obligate water loss → **hypovolemic** hyponatremia.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/021c93cd29bcc49c2fbc7269cc466573.png)
 
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
 ### History in Polyuria Syndromes (Diabetes Insipidus vs Polydipsia)
-* **Onset:** Sudden onset favours Central DI; insidious onset favours Nephrogenic DI or Primary Polydipsia.
+* **Onset:**
+	* Sudden onset favours Central DI;
+	* Insidious onset favours Nephrogenic DI or Primary Polydipsia.
 * **Fluid Preference:** Strong craving for ice-cold water classically highly specific for Central DI.
-* **Nocturia:** Severe in DI (disturbs sleep); usually absent in Primary Polydipsia (stops drinking at night).
+* **Nocturia:**
+	* Severe in DI (disturbs sleep);
+	* Usually absent in Primary Polydipsia (stops drinking at night).
 * **Psychiatric Hx:** Schizophrenia/affective disorders suggest Primary Polydipsia.
 * **Medication Hx:** Elicit Lithium use, recent contrast, steroids.
 
 ### History in Hyponatremic Syndromes (SIADH & CSW)
-* **Neurological Sx (dependent on rate of Na+ drop):** Headache, nausea, vomiting, lethargy, muscle cramps → seizures, coma, respiratory arrest.
+* **Neurological Sx (dependent on rate of Na+ drop):**
+	* Headache.
+	* Nausea.
+	* Bomiting, lethargy, muscle cramps → seizures, coma, respiratory arrest.
 * **Localizing Sx:** Chronic cough, hemoptysis, weight loss (Lung Ca/TB).
 * **Drug Hx:** Elicit recent start of SSRI or antiepileptics.
 
 ### Volume Status Examination in Water Balance Disorders
 * **SIADH:** Clinically **Euvolemic** (moist mucous membranes, normal skin turgor, no edema, normal JVP, normal BP).
 * **CSW:** Clinically **Hypovolemic** (dry mucous membranes, ↓ skin turgor, flat JVP, resting tachycardia, postural hypotension).
-* **Diabetes Insipidus:** Usually Euvolemic (intact thirst mechanism compensates for loss); Hypovolemic/shock ONLY if obtunded or denied water.
+* **Diabetes Insipidus:**
+	* Usually Euvolemic (intact thirst mechanism compensates for loss);
+	* Hypovolemic/shock ONLY if obtunded or denied water.
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
 ### Differentiating Causes of Polyuria
-* **Solute Diuresis:** Diabetes Mellitus (glycosuria), resolving acute tubular necrosis (urea), post-obstructive diuresis.
-* **Water Diuresis:** Central DI, Nephrogenic DI, Primary Polydipsia.
+* **Solute Diuresis:**
+	* Diabetes Mellitus (glycosuria).
+	* Resolving acute tubular necrosis (urea).
+	* Post-obstructive diuresis.
+* **Water Diuresis:**
+	* Central DI.
+	* Nephrogenic DI.
+	* Primary Polydipsia.
 
 ### Differentiating Euvolemic Hyponatremia
 * **SIADH:** Diagnosis of exclusion.
@@ -76,32 +129,41 @@
 * **Secondary Adrenal Insufficiency:** Glucocorticoid deficiency removes negative feedback on ADH release.
 
 ### Differentiating SIADH vs Cerebral Salt Wasting
-| Feature | SIADH | Cerebral Salt Wasting (CSW) |
-| :--- | :--- | :--- |
-| **Volume Status** | Euvolemic | Hypovolemic |
-| **Body Weight** | Normal / Slight ↑ | ↓ (due to fluid loss) |
-| **Urine Output** | Normal / ↓ | Polyuria |
-| **Thirst** | Normal | ↑ |
+| Feature           | SIADH             | Cerebral Salt Wasting (CSW) |
+| :---------------- | :---------------- | :-------------------------- |
+| **Volume Status** | Euvolemic         | Hypovolemic                 |
+| **Body Weight**   | Normal / Slight ↑ | ↓ (due to fluid loss)       |
+| **Urine Output**  | Normal / ↓        | Polyuria                    |
+| **Thirst**        | Normal            | ↑                           |
 
 ## 5. Tiered Investigations (Bedside, Bloods, Imaging, Biopsy & Diagnostic Criteria)
 
 ### Basic Investigations for Polyuria & Hyponatremia
 * **Bedside:** Fluid balance chart, strict daily weights.
-* **Bloods:** Paired Serum Osmolality & Na+, U&Es (K+, Ca2+ for nephrogenic DI), TFTs (exclude hypothyroidism), Short Synacthen Test (exclude Addison's).
+* **Bloods:**
+	* Paired Serum Osmolality & Na+.
+	* U&Es (K+, Ca2+ for nephrogenic DI).
+	* TFTs (exclude hypothyroidism).
+	* Short Synacthen Test (exclude Addison's).
 * **Urine:** Paired Urine Osmolality & Na+.
 
 ### Diagnostic Criteria for SIADH (Bartter-Schwartz Criteria)
-| Criteria Category | Required Findings |
-| :--- | :--- |
-| **Serum/Plasma** | True hypotonic hyponatremia: P_osm <275 mOsm/kg |
-| **Urine** | Inappropriately concentrated: U_osm >100 mOsm/kg |
-| **Renal Na+ Handling** | Elevated urine Na+: >30 mmol/L (reflects natriuresis) |
-| **Clinical Status** | Clinically euvolemic |
-| **Exclusions** | Normal thyroid, adrenal, and renal function; no recent diuretic use |
+| Criteria Category      | Required Findings                                                   |
+| :--------------------- | :------------------------------------------------------------------ |
+| **Serum/Plasma**       | True hypotonic hyponatremia: P_osm <275 mOsm/kg                     |
+| **Urine**              | Inappropriately concentrated: U_osm >100 mOsm/kg                    |
+| **Renal Na+ Handling** | Elevated urine Na+: >30 mmol/L (reflects natriuresis)               |
+| **Clinical Status**    | Clinically euvolemic                                                |
+| **Exclusions**         | Normal thyroid, adrenal, and renal function; no recent diuretic use |
 
 ### Water Deprivation Test Protocol and Interpretation
-* **Protocol Phase 1 (Deprivation):** Withhold fluids. Measure U_osm hourly. Stop if weight drops >3% or U_osm plateaus.
-* **Protocol Phase 2 (Desmopressin):** Administer IM/SC DDAVP. Measure U_osm after 1-2 hours.
+* **Protocol Phase 1 (Deprivation):**
+	* Withhold fluids.
+	* Measure U_osm hourly.
+	* Stop if weight drops >3% or U_osm plateaus.
+* **Protocol Phase 2 (Desmopressin):**
+	* Administer IM/SC DDAVP.
+	* Measure U_osm after 1-2 hours.
 
 | Diagnosis | Baseline U_osm | Post-Deprivation U_osm | Post-DDAVP U_osm |
 | :--- | :--- | :--- | :--- |
