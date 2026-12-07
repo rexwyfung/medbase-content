@@ -102,7 +102,7 @@
 * **Neurological Sx (dependent on rate of Na+ drop):**
 	* Headache.
 	* Nausea.
-	* Bomiting, lethargy, muscle cramps → seizures, coma, respiratory arrest.
+	* Vomiting, lethargy, muscle cramps → seizures, coma, respiratory arrest.
 * **Localizing Sx:** Chronic cough, hemoptysis, weight loss (Lung Ca/TB).
 * **Drug Hx:** Elicit recent start of SSRI or antiepileptics.
 
