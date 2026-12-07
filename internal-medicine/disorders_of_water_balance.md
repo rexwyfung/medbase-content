@@ -163,7 +163,7 @@
 	* Stop if weight drops >3% or U_osm plateaus.
 * **Protocol Phase 2 (Desmopressin):**
 	* Administer IM/SC DDAVP.
-	* Measure U_osm after 1-2 hours.
+		* Measure U_osm after 1-2 hours.
 
 | Diagnosis | Baseline U_osm | Post-Deprivation U_osm | Post-DDAVP U_osm |
 | :--- | :--- | :--- | :--- |
@@ -187,41 +187,68 @@
 
 ### Chronic Management Algorithm for SIADH
 * **First-line:** Strict fluid restriction (usually 800mL - 1L/day).
-* **Second-line:** Oral Urea packets (increases solute load to induce osmotic diuresis) OR Demeclocycline (tetracycline antibiotic that induces mild nephrogenic DI).
+* **Second-line:**
+	* Oral Urea packets (increases solute load to induce osmotic diuresis)
+	* OR Demeclocycline (tetracycline antibiotic that induces mild nephrogenic DI).
 * **Third-line:** Tolvaptan (Oral selective V2-receptor antagonist). 
-* **HK HA Context:** Tolvaptan is an expensive specialty drug; strict prescribing criteria apply, usually reserved for severe symptomatic euvolemic/hypervolemic hyponatremia failing fluid restriction.
+* **HK HA Context:**
+	* Tolvaptan is an expensive specialty drug; strict prescribing criteria apply, usually reserved for severe symptomatic euvolemic/hypervolemic hyponatremia failing fluid restriction.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/2329a2f508cb0495dc5a1a67d906230a.png)
 
 ### Chronic Management of Central Diabetes Insipidus
 * **Pharmacotherapy:** Desmopressin (DDAVP).
 * **Formulations:** Oral melt (sublingual), intranasal spray, or tablets.
-* **Dosing Strategy:** Titrate to allow mild polyuria prior to next dose to prevent continuous antidiuresis and resultant hyponatremia.
+* **Dosing Strategy:** Titrate to allow mild polyuria prior to next dose to prevent continuous antidiuresis and resultant hyponatremia .
 
 ### Chronic Management Algorithm for Nephrogenic Diabetes Insipidus
 * **Step 1:** Discontinue offending agent (e.g., stop Lithium if psychiatrically stable).
 * **Step 2:** Low sodium and low protein diet (↓ renal solute load → ↓ obligate water excretion).
-* **Step 3 (Paradoxical Diuretic Rx):** Thiazide diuretics (e.g., Hydrochlorothiazide). Induces mild hypovolemia → ↑ proximal tubule reabsorption of Na+ and water → ↓ delivery to collecting duct → ↓ polyuria.
-* **Step 4:** NSAIDs (e.g., Indomethacin). Inhibits renal prostaglandins (which normally antagonize ADH action).
+* **Step 3 (Paradoxical Diuretic Rx):**
+	* Thiazide diuretics (e.g., Hydrochlorothiazide).
+	* Induces mild hypovolemia → ↑ proximal tubule reabsorption of Na+ and water → ↓ delivery to collecting duct → ↓ polyuria.
+* **Step 4:**
+	* NSAIDs (e.g., Indomethacin).
+	* Inhibits renal prostaglandins (which normally antagonize ADH action).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/ba2030c1a6ba74c695ce7ee78918703d.png)
+
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
 ### Prognostic Indicators in Central DI (Post-Surgical Triphasic Response)
 * Following pituitary stalk transection, observe for classic 3 phases:
-* **Phase 1 (Transient DI):** Axonal shock → no ADH release (Days 1-4).
-* **Phase 2 (SIADH):** Degeneration of severed neurons → massive unregulated release of pre-formed ADH → hyponatremia (Days 5-14).
-* **Phase 3 (Permanent DI):** Complete depletion of ADH stores.
+	* **Phase 1 (Transient DI):** Axonal shock → no ADH release (Days 1-4).
+	* **Phase 2 (SIADH):** Degeneration of severed neurons → massive unregulated release of pre-formed ADH → hyponatremia (Days 5-14).
+	* **Phase 3 (Permanent DI):** Complete depletion of ADH stores.
 
 ### Risk Stratification for Severe Hyponatremia Complications
-* **High Risk for Osmotic Demyelination:** Chronic hyponatremia (>48 hrs), concurrent hypokalemia, alcoholism, malnutrition, advanced liver disease.
+* **High Risk for Osmotic Demyelination:**
+	* Chronic hyponatremia (>48 hrs).
+	* Concurrent hypokalemia.
+	* Alcoholism.
+	* Malnutrition.
+	* Advanced liver disease.
 
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### Complications of SIADH Pharmacotherapy
-* **Tolvaptan Adverse Effects:** Hepatotoxicity (requires baseline and periodic LFT monitoring), extreme thirst, polyuria, rapid overcorrection of sodium.
-* **Demeclocycline Adverse Effects:** Photosensitivity, acute kidney injury (especially in cirrhotics), dental staining.
+* **Tolvaptan Adverse Effects:**
+	* Hepatotoxicity (requires baseline and periodic LFT monitoring).
+	* Extreme thirst.
+	* Polyuria.
+	* Rapid overcorrection of sodium.
+* **Demeclocycline Adverse Effects:**
+	* Photosensitivity.
+	* Acute kidney injury (especially in cirrhotics).
+	* Dental staining.
 
 ### Complications of Diabetes Insipidus Therapies
-* **Desmopressin Adverse Effects:** Water intoxication (iatrogenic severe hyponatremia) if fluid intake is not self-regulated.
-* **Chronic Uncontrolled DI Complications:** Megacystis (massively dilated bladder from constant huge volumes), hydroureter, hydronephrosis, eventual chronic kidney disease.
+* **Desmopressin Adverse Effects:**
+	* Water intoxication (iatrogenic severe hyponatremia) if fluid intake is not self-regulated.
+* **Chronic Uncontrolled DI Complications:**
+	* Megacystis (massively dilated bladder from constant huge volumes).
+	* Hydroureter.
+	* Hydronephrosis.
+	* Eventual chronic kidney disease.
 
 ## 10. Examiner's Pearls
 
