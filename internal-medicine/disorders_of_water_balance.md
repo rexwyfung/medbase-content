@@ -78,6 +78,7 @@
 ### Pathophysiology of Nephrogenic Diabetes Insipidus
 * **Mechanism:** Receptor/channel defect (e.g., Lithium enters via ENaC, interferes with cAMP cascade) → collecting duct completely unresponsive to endogenous/exogenous ADH.
 * **Consequence:** Identical water diuresis as Central DI, but with ↑ endogenous ADH levels.
+![image|400](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/4fa0e1fb4cca2ccf4420d163547ae7a2.png)
 
 ### Pathophysiology of Cerebral Salt Wasting (CSW)
 * **Mechanism:** Brain injury → central sympathetic surge OR massive release of brain natriuretic peptide (BNP).
