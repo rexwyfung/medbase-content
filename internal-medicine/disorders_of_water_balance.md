@@ -73,6 +73,7 @@
 ### Pathophysiology of Central Diabetes Insipidus
 * **Mechanism:** Destruction of magnocellular neurons in supraoptic/paraventricular nuclei OR damage to pituitary stalk → absent ADH.
 * **Consequence:** Collecting duct impermeable to water → massive water diuresis → ↑ P_osm (hypernatremia if thirst mechanism impaired/no water access).
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/8a1693c72a7318dfef9267ab4d097c71.png)
 
 ### Pathophysiology of Nephrogenic Diabetes Insipidus
 * **Mechanism:** Receptor/channel defect (e.g., Lithium enters via ENaC, interferes with cAMP cascade) → collecting duct completely unresponsive to endogenous/exogenous ADH.
