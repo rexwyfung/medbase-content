@@ -211,7 +211,9 @@
 	* 15–25 mg daily in divided doses (e.g., 10 mg upon waking, 5 mg at lunch, 5 mg in late afternoon).
 	* Avoid late evening doses to prevent insomnia.
 * **Alternatives**: Prednisolone (3-5 mg OD) if compliance with TDS hydrocortisone is poor.
-* **Monitoring**: Clinical assessment (weight, BP, energy levels, absence of Cushingoid features). Routine ACTH or cortisol levels are NOT useful for dose titration.
+* **Monitoring**:
+	* Clinical assessment (weight, BP, energy levels, absence of Cushingoid features).
+	* Routine ACTH or cortisol levels are NOT useful for dose titration.
 
 ### Chronic Mineralocorticoid Replacement Therapy (Primary AI ONLY)
 * **Agent of Choice**: Oral Fludrocortisone (氟氫可的松).
@@ -219,33 +221,60 @@
 * **Monitoring**: Titrate based on clinical signs (postural BP, peripheral edema) and labs (serum Na+, K+, and keeping Plasma Renin Activity in upper half of reference range).
 
 ### Sick-Day Rules (病假日指引)
-* **Rule 1 (Mild/Moderate Illness)**: Double the daily oral glucocorticoid dose for fever >38°C or intercurrent illness requiring bed rest/antibiotics. Fludrocortisone dose remains unchanged.
-* **Rule 2 (Severe Illness/Vomiting/Diarrhea)**: If unable to tolerate oral meds, must administer IM Hydrocortisone 100 mg immediately and seek emergency medical care.
-* **Patient Education**: All patients MUST carry an HA Steroid Alert Card (類固醇警告卡) and a Medical Alert bracelet. Issue a hydrocortisone injection kit for home emergency use.
+* **Rule 1 (Mild/Moderate Illness)**:
+	* Double the daily oral glucocorticoid dose for fever >38°C or intercurrent illness requiring bed rest/antibiotics.
+	* Fludrocortisone dose remains unchanged.
+* **Rule 2 (Severe Illness/Vomiting/Diarrhea)**:
+	* If unable to tolerate oral meds, must administer IM Hydrocortisone 100 mg immediately and seek emergency medical care.
+* **Patient Education**:
+	* All patients MUST carry an HA Steroid Alert Card (類固醇警告卡) and a Medical Alert bracelet.
+	* Issue a hydrocortisone injection kit for home emergency use.
 
 ### Steroid Tapering Protocol (For Iatrogenic Secondary AI)
 * **Goal**: Allow HPA axis recovery after prolonged (>3 weeks) exogenous steroid use.
-* **Algorithm**: Gradually taper long-acting steroids (e.g., Dexamethasone) → switch to physiological dose Hydrocortisone (20mg/day) → check 8 AM cortisol. If >400 nmol/L, stop. If lower, proceed to SST to confirm axis recovery before full cessation.
+* **Algorithm**:
+	* Gradually taper long-acting steroids (e.g., Dexamethasone) → switch to physiological dose Hydrocortisone (20mg/day) → check 8 AM cortisol.
+	* If >400 nmol/L, stop.
+	* If lower, proceed to SST to confirm axis recovery before full cessation.
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
 ### Risk Stratification for Adrenal Crisis
-* **High-Risk Profiles**: Patients with concomitant Type 1 Diabetes, malabsorption syndromes (Celiac), previous history of adrenal crisis, or those taking CYP3A4 inducers (e.g., Rifampicin for TB, Phenytoin) which ↑ hydrocortisone clearance.
+* **High-Risk Profiles**:
+	* Patients with concomitant Type 1 Diabetes.
+	* Malabsorption syndromes (Celiac).
+	* Previous history of adrenal crisis.
+	* Those taking CYP3A4 inducers (e.g., Rifampicin for TB, Phenytoin) which ↑ hydrocortisone clearance.
 
 ### Prognosis & Life Expectancy
 * **Overall Prognosis**: Normal life expectancy with optimal replacement therapy.
-* **Mortality Risks**: ↑ Risk of sudden death due to unrecognized adrenal crisis during intercurrent illness. ↑ Risk of cardiovascular mortality linked to chronic glucocorticoid over-replacement.
+* **Mortality Risks**:
+	* ↑ Risk of sudden death due to unrecognized adrenal crisis during intercurrent illness.
+	* ↑ Risk of cardiovascular mortality linked to chronic glucocorticoid over-replacement.
 
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### Complications of Adrenal Insufficiency (Under-Replacement)
-* **Cardiovascular**: Refractory vasodilatory shock, cardiac arrest (hyperkalemic arrhythmias).
-* **Neurological**: Hypoglycemic coma, severe lethargy.
+* **Cardiovascular**:
+	* Refractory vasodilatory shock.
+	* Cardiac arrest (hyperkalemic arrhythmias).
+* **Neurological**:
+	* Hypoglycemic coma.
+	* Severe lethargy.
 
 ### Adverse Effects of Glucocorticoid Over-Replacement
-* **Metabolic**: Iatrogenic Cushing's syndrome (醫源性庫欣氏症), weight gain, visceral adiposity, impaired glucose tolerance/Type 2 Diabetes.
-* **Musculoskeletal**: Osteoporosis (骨質疏鬆) (consider baseline DEXA scan), avascular necrosis, proximal myopathy.
-* **Ophthalmological**: Glaucoma, posterior subcapsular cataracts.
+* **Metabolic**:
+	* Iatrogenic Cushing's syndrome (醫源性庫欣氏症).
+	* Weight gain.
+	* Visceral adiposity.
+	* Impaired glucose tolerance/Type 2 Diabetes.
+* **Musculoskeletal**:
+	* Osteoporosis (骨質疏鬆) (consider baseline DEXA scan).
+	* Avascular necrosis.
+	* Proximal myopathy.
+* **Ophthalmological**:
+	* Glaucoma.
+	* Posterior subcapsular cataracts.
 
 ### Adverse Effects of Fludrocortisone Over-Replacement
 * **Cardiovascular**: Hypertension, peripheral edema, volume overload leading to heart failure.
