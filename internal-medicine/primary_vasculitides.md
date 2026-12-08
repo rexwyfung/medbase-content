@@ -250,16 +250,27 @@
 * **Glucocorticoid Taper**: Gradually reduce PO Prednisolone to lowest effective dose (e.g., <5-7.5mg/day) or stop completely.
 
 ### Novel Biologics & Targeted Therapies
-* **Avacopan**: Oral C5a receptor antagonist. Used as a steroid-sparing agent in AAV induction (eliminates need for high-dose steroids, ↓ side effects).
-* **Tocilizumab**: Anti-IL-6 receptor monoclonal antibody. FDA approved for GCA; drastically ↓ cumulative steroid dose and relapse rates.
-* **Mepolizumab**: Anti-IL-5 monoclonal antibody. Specifically used for relapsing/refractory EGPA to target eosinophils.
+* **Avacopan**:
+	* Oral C5a receptor antagonist.
+	* Used as a steroid-sparing agent in AAV induction (eliminates need for high-dose steroids, ↓ side effects).
+* **Tocilizumab**:
+	* Anti-IL-6 receptor monoclonal antibody.
+	* FDA approved for GCA; drastically ↓ cumulative steroid dose and relapse rates.
+* **Mepolizumab**:
+	* Anti-IL-5 monoclonal antibody.
+	* Specifically used for relapsing/refractory EGPA to target eosinophils.
 
 ### Hepatitis-B Associated PAN Management
-* **Antiviral Therapy**: First-line (e.g., Entecavir or Tenofovir) to clear/suppress viremia.
-* **Immunosuppression**: Short course of steroids + Plasmapheresis (to clear immune complexes); **Avoid** prolonged cyclophosphamide as it exacerbates HBV replication.
+* **Antiviral Therapy**:
+	* First-line (e.g., Entecavir or Tenofovir) to clear/suppress viremia.
+* **Immunosuppression**:
+	* Short course of steroids + Plasmapheresis (to clear immune complexes);
+	* **Avoid** prolonged cyclophosphamide as it exacerbates HBV replication.
 
 ### Supportive & Prophylactic Pharmacotherapy (Crucial in HK HA)
-* **PCP Prophylaxis**: PO Co-trimoxazole 480mg daily (or 960mg thrice weekly) while on heavy immunosuppression. Also reduces nasal relapses in GPA.
+* **PCP Prophylaxis**:
+	* PO Co-trimoxazole 480mg daily (or 960mg thrice weekly) while on heavy immunosuppression.
+	* Also reduces nasal relapses in GPA.
 * **Bone Protection**: PO Calcium + Vitamin D + Bisphosphonates (e.g., Alendronate) to prevent steroid-induced osteoporosis.
 * **Gastric Protection**: PPI (e.g., Omeprazole) while on high-dose steroids.
 * **Vaccination**: Influenza, Pneumococcal, and COVID-19 vaccines (Must be given prior to starting Rituximab; Live vaccines are strictly contraindicated).
@@ -269,12 +280,14 @@
 ### Five-Factor Score (FFS) 2009 for AAV and PAN
 * **Purpose**: Predicts 5-year mortality and dictates aggressiveness of therapy.
 * **Criteria** (1 point each):
-  1. Age > 65 years.
-  2. Cardiac involvement.
-  3. Gastrointestinal involvement (bleeding, perforation, infarction).
-  4. Renal insufficiency (Creatinine > 150 µmol/L).
-  5. Absence of ENT involvement (ENT involvement in GPA actually portends a *better* systemic prognosis).
-* **Interpretation**: Score 0 = 5-year mortality 9%; Score ≥2 = 5-year mortality 40% (Requires Cyclophosphamide/Rituximab).
+	1. Age > 65 years.
+	2. Cardiac involvement.
+	3. Gastrointestinal involvement (bleeding, perforation, infarction).
+	4. Renal insufficiency (Creatinine > 150 µmol/L).
+	5. Absence of ENT involvement (ENT involvement in GPA actually portends a *better* systemic prognosis).
+* **Interpretation**:
+	* Score 0 = 5-year mortality 9%;
+	* Score ≥2 = 5-year mortality 40% (Requires Cyclophosphamide/Rituximab).
 
 ### Disease Activity Scoring
 * **Birmingham Vasculitis Activity Score (BVAS)**: Comprehensive checklist used in clinical trials and specialist clinics to quantify disease activity/flare versus remission.
@@ -288,20 +301,32 @@
 
 ### Disease-Related End-Organ Complications
 * **Renal**: End-Stage Renal Disease (ESRD) requiring lifelong hemodialysis or transplant.
-* **Respiratory**: Pulmonary fibrosis, chronic subglottic stenosis (stridor).
-* **Cardiovascular**: Aortic aneurysm rupture/dissection (Takayasu/GCA), accelerated atherosclerosis, myocardial infarction.
-* **Neurological**: Permanent vision loss (GCA), permanent foot/wrist drop causing gait instability.
+* **Respiratory**:
+	* Pulmonary fibrosis.
+	* Chronic subglottic stenosis (stridor).
+* **Cardiovascular**:
+	* Aortic aneurysm rupture/dissection (Takayasu/GCA).
+	* Accelerated atherosclerosis.
+	* Myocardial infarction.
+* **Neurological**:
+	* Permanent vision loss (GCA).
+	* PPermanent foot/wrist drop causing gait instability.
 
 ### Drug-Induced Adverse Effects (Immunosuppressants)
 * **Cyclophosphamide (CYC)**:
-  * **Hemorrhagic cystitis & Bladder cancer** (transitional cell carcinoma). *Prevention: IV Mesna + aggressive hydration.*
-  * Premature ovarian failure/infertility.
-  * Severe myelosuppression and opportunistic infections.
+	* **Hemorrhagic cystitis & Bladder cancer** (transitional cell carcinoma).
+		* *Prevention: IV Mesna + aggressive hydration.*
+	* Premature ovarian failure/infertility.
+	* Severe myelosuppression and opportunistic infections.
 * **Rituximab (RTX)**:
-  * Hypogammaglobulinemia (requiring IVIG).
-  * Hepatitis B reactivation (Fulminant hepatic failure).
-  * Progressive Multifocal Leukoencephalopathy (PML) via JC virus activation.
-* **Corticosteroids**: Avascular necrosis of femoral head, iatrogenic Cushing's, diabetes mellitus, cataracts.
+	* Hypogammaglobulinemia (requiring IVIG).
+	* Hepatitis B reactivation (Fulminant hepatic failure).
+	* Progressive Multifocal Leukoencephalopathy (PML) via JC virus activation.
+* **Corticosteroids**:
+	* Avascular necrosis of femoral head.
+	* Iatrogenic Cushing's.
+	* Diabetes mellitus.
+	* Cataracts.
 
 ## 10. Examiner's Pearls (High-yield viva questions and common pitfalls)
 
