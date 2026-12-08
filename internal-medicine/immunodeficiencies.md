@@ -77,12 +77,12 @@
 ## 4. Differential Diagnoses & Discriminatory Features
 
 ### Differentiating Pathogen Susceptibility by Immune Defect
-| Defect Type | Classic Susceptible Pathogens | Prototypic Diseases |
-| :--- | :--- | :--- |
-| **B-cell / Antibody** | Encapsulated bacteria (*S. pneumoniae*, *H. influenzae*), *Giardia* | XLA, CVID, IgA Deficiency |
-| **T-cell / Cell-Mediated** | Intracellular bacteria, Viruses (CMV, HSV, VZV), Fungi (PCP, *Candida*) | SCID, DiGeorge, HIV/AIDS |
-| **Phagocytic** | Catalase +ve bacteria (*S. aureus*, *Serratia*, *Burkholderia*), *Aspergillus* | CGD, LAD |
-| **Complement (C5-C9)** | *Neisseria meningitidis*, *Neisseria gonorrhoeae* | MAC Deficiency |
+| Defect Type                | Classic Susceptible Pathogens                                                                | Prototypic Diseases       |
+| :------------------------- | :------------------------------------------------------------------------------------------- | :------------------------ |
+| **B-cell / Antibody**      | Encapsulated bacteria (*N. meningitidis*, *H. influenzae*, *S. pneumoniae* `NHS`), *Giardia* | XLA, CVID, IgA Deficiency |
+| **T-cell / Cell-Mediated** | Intracellular bacteria, Viruses (CMV, HSV, VZV), Fungi (PCP, *Candida*)                      | SCID, DiGeorge, HIV/AIDS  |
+| **Phagocytic**             | Catalase +ve bacteria (*S. aureus*, *Serratia*, *Burkholderia*), *Aspergillus*               | CGD, LAD                  |
+| **Complement (C5-C9)**     | *Neisseria meningitidis*, *Neisseria gonorrhoeae*                                            | MAC Deficiency            |
 
 ### Differentiating Structural vs Immunological Causes of Recurrent Infections
 * **Cystic Fibrosis / Primary Ciliary Dyskinesia**: Prominent recurrent sinopulmonary infections, but normal systemic immunity. Clubbing early; typical pathogens are *Pseudomonas*, *S. aureus*.
