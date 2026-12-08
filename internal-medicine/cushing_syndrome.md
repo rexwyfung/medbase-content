@@ -145,7 +145,8 @@
 ### Acute Management of Life-Threatening Hypercortisolism
 * Most often seen in Ectopic ACTH (e.g., SCLC) presenting with severe psychosis, severe myopathy, or opportunistic sepsis.
 * **Severe Hypokalemia:**
-	* Aggressive **IV Potassium Chloride** replacement (via central line if >10mmol/hr), PO Spironolactone.
+	* Aggressive **IV Potassium Chloride** replacement (via central line if >10mmol/hr).
+	* PO Spironolactone.
 * **Rapid Chemical Adrenalectomy:**
 	* **IV Etomidate** (imidazole derivative) administered in ICU.
 	* Rapidly blocks 11β-hydroxylase.
