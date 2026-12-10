@@ -7,30 +7,39 @@
 * **Occupational Lung Disease (職業性肺病)**: Pulmonary pathology directly caused by inhalation of harmful dusts, chemicals, or proteins in the workplace setting.
 
 ### Hong Kong Epidemiology & Occupational Context
-* **Silicosis (矽肺病)**: Highly prevalent in HK historically due to intensive construction, rock drilling, and tunneling (e.g., MTR expansions). Remains a major compensable disease under HK HA.
-* **Tuberculosis (結核病)**: High endemicity in HK; post-TB fibrotic scarring frequently confounds ILD diagnosis and structural lung assessments.
-* **IPF**: Most common IIP in HK; incidence ↑ with age (>60 yrs), male predominance.
-* **Avian HP**: Often linked to keeping birds in small, poorly ventilated HK public housing.
+* **Silicosis (矽肺病)**:
+	* Highly prevalent in HK historically due to intensive construction, rock drilling, and tunneling (e.g., MTR expansions).
+	* Remains a major compensable disease under HK HA.
+* **Tuberculosis (結核病)**:
+	* High endemicity in HK;
+	* Post-TB fibrotic scarring frequently confounds ILD diagnosis and structural lung assessments.
+* **IPF**:
+	* Most common IIP in HK;
+	* Incidence ↑ with age (>60 yrs), male predominance.
+* **Avian HP**:
+	* Often linked to keeping birds in small, poorly ventilated HK public housing.
 
 ## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiological Classification of ILD
-| Category                                      | Key Etiologies                                                                                                                                                                                                                                                                                |
-| :-------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Known Causes (Exposure)**                   | **Occupational**: Silica (Silicosis), Asbestos (Asbestosis), Coal worker's pneumoconiosis. <br>**Environmental**: Hypersensitivity Pneumonitis (HP) (avian, mold).  **Drugs**: Amiodarone, Bleomycin, Methotrexate, Nitrofurantoin.  **Radiation**: Post-radiotherapy (e.g., breast/lung Ca). |
-| **Systemic Diseases**                         | **CTD-ILD**: Systemic Sclerosis (SSc), Rheumatoid Arthritis (RA), SLE, Dermatomyositis/Polymyositis (Anti-synthetase syndrome), Sjögren's. <br>**Granulomatous**: **Sarcoidosis (結節病)**.                                                                                                      |
-| **Idiopathic Interstitial Pneumonias (IIPs)** | **Major**: **Idiopathic Pulmonary Fibrosis (特發性肺纖維化, IPF)**, Non-Specific Interstitial Pneumonia (NSIP), Organizing Pneumonia (OP). <br>**Smoking-related**: Desquamative Interstitial Pneumonia (DIP), Respiratory Bronchiolitis-ILD (RB-ILD).                                               |
+| Category                                      | Key Etiologies                                                                                                                                                                                                                                                                                           |
+| :-------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Known Causes (Exposure)**                   | - **Occupational**: Silica (Silicosis), Asbestos (Asbestosis), Coal worker's pneumoconiosis.<br>- **Environmental**: Hypersensitivity Pneumonitis (HP) (avian, mold).<br>- **Drugs**: Amiodarone, Bleomycin, Methotrexate, Nitrofurantoin.<br>- **Radiation**: Post-radiotherapy (e.g., breast/lung Ca). |
+| **Systemic Diseases**                         | - **CTD-ILD**: Systemic Sclerosis (SSc), Rheumatoid Arthritis (RA), SLE, Dermatomyositis/Polymyositis (Anti-synthetase syndrome), Sjögren's.<br>- **Granulomatous**: **Sarcoidosis (結節病)**.                                                                                                              |
+| **Idiopathic Interstitial Pneumonias (IIPs)** | - **Major**: **Idiopathic Pulmonary Fibrosis (特發性肺纖維化, IPF)**, Non-Specific Interstitial Pneumonia (NSIP), Organizing Pneumonia (OP).<br>- **Smoking-related**: Desquamative Interstitial Pneumonia (DIP), Respiratory Bronchiolitis-ILD (RB-ILD).                                                       |
 
 ### Fibrotic Pathway (Idiopathic Pulmonary Fibrosis)
 * **Initial Trigger**: Repetitive micro-injuries to alveolar epithelial cells (AEC-II) in genetically susceptible individuals (e.g., *MUC5B* promoter polymorphism, telomerase mutations).
 * **Aberrant Repair Mechanism**: Defective re-epithelialization → excessive release of profibrotic mediators (TGF-β, PDGF, FGF).
 * **Fibroblast Activation**: Migration and proliferation of fibroblasts → differentiation into myofibroblasts.
 * **Extracellular Matrix (ECM) Deposition**: Massive deposition of collagen and fibronectin in interstitium → disruption of gas exchange barrier → architectural distortion (honeycombing) → ↓ compliance, ↑ elastic recoil.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/284fdcb00433882c0013cd722be2e3d6.png)
 
 ### Granulomatous & Inflammatory Pathways (HP & Sarcoidosis)
 * **Hypersensitivity Pneumonitis (Type III/IV Hypersensitivity)**: Inhaled organic antigen → IgG-immune complex deposition (Type III) & T-cell mediated (Type IV) response → neutrophilic/lymphocytic alveolitis → poorly formed, non-caseating granulomas → chronic exposure leads to fibrosis.
 * **Sarcoidosis**: Unknown antigen → macrophage antigen presentation to CD4+ Th1 cells → profound localized IL-2, IFN-γ release → robust, well-formed, non-caseating granulomas along lymphatics.
 * **Asbestosis**: Asbestos fibers phagocytosed by alveolar macrophages → incomplete phagocytosis (frustrated phagocytosis) → lysosomal enzyme release → generation of reactive oxygen species (ROS) → persistent inflammation & lower lobe fibrosis.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/0936140fa8a61c826b2b41b1500f3b7e.png)
 
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
@@ -41,20 +50,39 @@
 * **Chronology**: Sudden worsening suggests acute exacerbation, pulmonary embolism, or secondary pneumothorax.
 
 ### Detailed Occupational & Environmental History
-* **Lifelong Occupational History**: Crucial to trace back 20-30 years (latency for Asbestosis/Silicosis). Ask specifically about construction, demolition, shipyards, stone cutting.
-* **Environmental/Hobby History**: Pet birds (pigeons, parrots), mold in air conditioners, hot tubs, farming, ceramics/pottery (silica exposure).
+* **Lifelong Occupational History**:
+	* Crucial to trace back 20-30 years (latency for Asbestosis/Silicosis).
+	* Ask specifically about construction, demolition, shipyards, stone cutting.
+* **Environmental/Hobby History**:
+	* Pet birds (pigeons, parrots).
+	* Mold in air conditioners.
+	* Hot tubs.
+	* Farming.
+	* Ceramics/pottery (silica exposure).
 * **Smoking History**: Essential for RB-ILD, DIP, pulmonary Langerhans cell histiocytosis (PLCH), and IPF risk.
 
 ### Respiratory Physical Signs of ILD
-* **Inspection**: Tachypnea at rest, central cyanosis, **Clubbing (杵狀指)** (especially in IPF, Asbestosis; rare in Sarcoidosis/HP).
+* **Inspection**:
+	* Tachypnea at rest.
+	* Central cyanosis.
+	* **Clubbing (杵狀指)** (especially in IPF, Asbestosis; rare in Sarcoidosis/HP).
 * **Palpation**: Symmetrical ↓ chest expansion.
 * **Percussion**: Usually resonant (unless complicated by effusion in CTD or asbestos).
 * **Auscultation**: **Fine, end-inspiratory "Velcro" crackles (爆裂音)** predominantly at lung bases.
 
 ### Extra-Pulmonary & Connective Tissue Disease (CTD) Signs
-* **Skin/Facies**: Sclerodactyly, microstomia, telangiectasia (SSc); Gottron's papules, heliotrope rash, "mechanic's hands" (Dermatomyositis/Anti-synthetase syndrome); erythema nodosum (Sarcoidosis).
-* **Musculoskeletal**: Symmetrical polyarthritis, rheumatoid nodules (RA, SLE).
-* **Cor Pulmonale Signs**: Elevated JVP with prominent a/v waves, parasternal heave, loud P2, peripheral edema, tender hepatomegaly.
+* **Skin/Facies**:
+	* Sclerodactyly, microstomia, telangiectasia (SSc);
+	* Gottron's papules, heliotrope rash, "mechanic's hands" (Dermatomyositis/Anti-synthetase syndrome);
+	* Erythema nodosum (Sarcoidosis).
+* **Musculoskeletal**:
+	* Symmetrical polyarthritis, rheumatoid nodules (RA, SLE).
+* **Cor Pulmonale Signs**:
+	* Elevated JVP with prominent a/v waves.
+	* Parasternal heave.
+	* Loud P2.
+	* Peripheral edema.
+	* Tender hepatomegaly.
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -91,20 +119,23 @@
 * **Serum ACE**: May be ↑ in Sarcoidosis (low specificity/sensitivity, poor diagnostic utility alone).
 
 ### High-Resolution CT (HRCT) Imaging Patterns (Gold Standard)
-| Pattern | Key HRCT Findings | Associated Pathologies |
-| :--- | :--- | :--- |
-| **Usual Interstitial Pneumonia (UIP)** | Basal and subpleural predominance, **Honeycombing**, Traction bronchiectasis, absence of extensive ground glass. | **IPF** (hallmark), Rheumatoid Arthritis-ILD, Asbestosis. |
-| **Non-Specific Interstitial Pneumonia (NSIP)** | Basal predominant, bilateral **Ground-glass opacities (GGOs)**, reticulation, subpleural sparing. | **CTD-ILD** (e.g., SSc), drug-induced. |
-| **Upper Lobe Fibrosis / Nodular** | Upper/mid-zone nodules, conglomeration, progressive massive fibrosis (PMF). | **Silicosis**, Coal worker's, Ankylosing Spondylitis, TB. |
-| **Perilymphatic Nodularity** | Nodules along bronchovascular bundles, subpleural fissures, bilateral hilar lymphadenopathy (BHL). | **Sarcoidosis**, Silicosis. |
+| Pattern                                        | Key HRCT Findings                                                                                                             | Associated Pathologies                                    |
+| :--------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------- |
+| **Usual Interstitial Pneumonia (UIP)**         | - Basal and subpleural predominance<br>- **Honeycombing**<br>- Traction bronchiectasis<br>- Absence of extensive ground glass | **IPF** (hallmark), Rheumatoid Arthritis-ILD, Asbestosis. |
+| **Non-Specific Interstitial Pneumonia (NSIP)** | - Basal predominant<br>- Bilateral **Ground-glass opacities (GGOs)**<br>- Reticulation<br>- Subpleural sparing                | **CTD-ILD** (e.g., SSc), drug-induced.                    |
+| **Upper Lobe Fibrosis / Nodular**              | - Upper/mid-zone nodules<br>- Conglomeration<br>- Progressive massive fibrosis (PMF)                                          | **Silicosis**, Coal worker's, Ankylosing Spondylitis, TB. |
+| **Perilymphatic Nodularity**                   | - Nodules along bronchovascular bundles<br>- Subpleural fissures<br>- Bilateral hilar lymphadenopathy (BHL)                   | **Sarcoidosis**, Silicosis.                               |
+
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/5acfef79e27fca8ec3938db3f2df372c.png)
 
 ### Tissue Biopsy & Bronchoscopy
 * **Bronchoscopy with Bronchoalveolar Lavage (BAL)**:
-  * Eosinophilia >25%: Eosinophilic pneumonia.
-  * Lymphocytosis >15%: HP (often CD8+ predominant), Sarcoidosis (CD4/CD8 ratio >3.5), NSIP.
-  * Neutrophilia: IPF, Asbestosis.
+	* Eosinophilia >25%: Eosinophilic pneumonia.
+	* Lymphocytosis >15%: HP (often CD8+ predominant), Sarcoidosis (CD4/CD8 ratio >3.5), NSIP.
+	* Neutrophilia: IPF, Asbestosis.
 * **Endobronchial Ultrasound (EBUS-TBNA)**: Highly sensitive for Sarcoidosis (sampling hilar nodes).
 * **Transbronchial Lung Cryobiopsy (TBLC) / VATS**: Indicated if HRCT is indeterminate for UIP. Provides histopathological confirmation (fibroblastic foci, patchy fibrosis).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/154853746d8bac3a7e2dc44a962e53ad.png)
 
 ### Diagnostic Criteria for IPF
 * Exclusion of other known causes of ILD (domestic, occupational, CTD, drug exposure).
@@ -130,45 +161,56 @@
 
 ### Chronic Pharmacological Algorithm for IPF
 * **First-line (Antifibrotic Therapy)**: Slows FVC decline. Indicated if FVC is 50-80% predicted (local HA funding criteria apply).
-  * **Pirfenidone**: Downregulates TGF-β production.
-  * **Nintedanib**: Tyrosine kinase inhibitor (blocks PDGF, FGF, VEGF receptors).
+	* **Pirfenidone**: Downregulates TGF-β production.
+	* **Nintedanib**: Tyrosine kinase inhibitor (blocks PDGF, FGF, VEGF receptors).
 * **Contraindicated in IPF**: Steroids + Azathioprine + N-acetylcysteine (PANTHER-IPF trial showed ↑ mortality/hospitalizations).
 * **Management of GERD**: Routine initiation of PPI (Omeprazole) if symptomatic, as microaspiration drives fibrotic progression.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/0b78ee656c0f99fdd8de304388b9ab78.png)
 
 ### Chronic Immunosuppressive Algorithm for CTD-ILD & Sarcoidosis
 * **Induction/Acute Flare**: High-dose oral Prednisolone (0.5-1 mg/kg/day).
 * **Maintenance/Steroid-Sparing**:
-  * **Mycophenolate Mofetil (MMF)** or **Azathioprine**: 1st line for SSc-ILD, RA-ILD, and NSIP.
-  * **Cyclophosphamide (IV pulsed)**: Severe, rapidly progressive CTD-ILD.
-  * **Rituximab / Tocilizumab**: Refractory ILD with severe autoimmune activity.
+	* **Mycophenolate Mofetil (MMF)** or **Azathioprine**: 1st line for SSc-ILD, RA-ILD, and NSIP.
+	* **Cyclophosphamide (IV pulsed)**: Severe, rapidly progressive CTD-ILD.
+	* **Rituximab / Tocilizumab**: Refractory ILD with severe autoimmune activity.
 
 ### Occupational Avoidance & Local Support Schemes
 * **Immediate Removal**: Zero further exposure to offending agent (e.g., rehousing birds, job transfer away from silica dust).
-* **Pneumoconiosis Compensation Fund Board (PCFB)**: Legal requirement in HK to notify Labour Department. Patients with confirmed Silicosis/Asbestosis receive monthly compensation, rehabilitation devices, and bereavement grants.
+* **Pneumoconiosis Compensation Fund Board (PCFB)**:
+	* Legal requirement in HK to notify Labour Department.
+	* Patients with confirmed Silicosis/Asbestosis receive monthly compensation, rehabilitation devices, and bereavement grants.
 
 ### Non-Pharmacological & Advanced Therapies
 * **Pulmonary Rehabilitation**: Supervised exercise training to optimize skeletal muscle O2 utilization.
 * **Long-Term Oxygen Therapy (LTOT)**: Indicated if resting PaO2 ≤ 55 mmHg (7.3 kPa) or PaO2 56-59 mmHg with cor pulmonale/polycythemia.
-* **Lung Transplantation**: Definitive therapy. Refer early (BODE index/GAP score criteria) due to long waiting times at Grantham/Queen Mary Hospital (HK transplant centers).
+* **Lung Transplantation**:
+	* Definitive therapy. 
+	* Refer early (BODE index/GAP score criteria) due to long waiting times at Grantham/Queen Mary Hospital (HK transplant centers).
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
 ### GAP Index for IPF Mortality Prediction
-| Variable (GAP) | Points |
-| :--- | :--- |
-| **G**ender: Male | 1 |
-| **A**ge: 61–65 yrs <br> > 65 yrs | 1 <br> 2 |
-| **P**hysiology - FVC (% predicted): <br> 50–75% <br> <50% | <br> 1 <br> 2 |
-| **P**hysiology - DLCO (% predicted): <br> 36–55% <br> ≤35% or cannot perform | <br> 1 <br> 2 <br> 3 |
+| Variable (GAP)                                                             | Points            |
+| :------------------------------------------------------------------------- | :---------------- |
+| **G**ender: Male                                                           | 1                 |
+| **A**ge:<br>61–65 yrs <br>> 65 yrs                                         | <br>1 <br>2       |
+| **P**hysiology - FVC (% predicted): <br>50–75% <br><50%                    | <br>1 <br>2       |
+| **P**hysiology - DLCO (% predicted): <br>36–55% <br>≤35% or cannot perform | <br>1 <br>2 <br>3 |
 
 * **Stage I (0-3 points)**: 1-year mortality 6%, median survival 8 years.
 * **Stage II (4-5 points)**: 1-year mortality 16%, median survival 4 years.
 * **Stage III (6-8 points)**: 1-year mortality 39%, median survival <2 years.
 
 ### Prognostic Trajectories of ILD Subtypes
-* **IPF**: Relentless, irreversible decline. Median survival 3-5 years post-diagnosis without antifibrotics.
-* **NSIP**: Better prognosis; cellular NSIP responds well to steroids, fibrotic NSIP has slower decline than UIP.
-* **Sarcoidosis**: Often self-limiting; >50% have spontaneous remission (Löfgren syndrome has excellent prognosis).
+* **IPF**:
+	* Relentless, irreversible decline.
+	* Median survival 3-5 years post-diagnosis without antifibrotics.
+* **NSIP**:
+	* Better prognosis;
+	* Cellular NSIP responds well to steroids, fibrotic NSIP has slower decline than UIP.
+* **Sarcoidosis**:
+	* Often self-limiting;
+	* 50% have spontaneous remission (Löfgren syndrome has excellent prognosis).
 
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
@@ -180,9 +222,17 @@
 * **Pneumothorax**: Rupture of subpleural blebs/honeycomb cysts.
 
 ### Adverse Effects of Antifibrotics & Immunosuppressants
-* **Pirfenidone**: Severe photosensitivity rash (advise strict sun protection), GI upset (nausea, anorexia).
-* **Nintedanib**: Severe diarrhea (requires loperamide co-prescription), hepatotoxicity (monitor LFTs), ↑ bleeding risk.
-* **Steroids/Immunosuppressants**: Opportunistic infections (PJP, fungal), osteoporosis, metabolic syndrome.
+* **Pirfenidone**:
+	* Severe photosensitivity rash (advise strict sun protection).
+	* GI upset (nausea, anorexia).
+* **Nintedanib**:
+	* Severe diarrhea (requires loperamide co-prescription).
+	* Hepatotoxicity (monitor LFTs).
+	* ↑ bleeding risk.
+* **Steroids/Immunosuppressants**:
+	* Opportunistic infections (PJP, fungal).
+	* Osteoporosis.
+	* Metabolic syndrome.
 
 ## 10. Examiner's Pearls
 
