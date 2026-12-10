@@ -147,6 +147,7 @@
 	* Platelets <100.
 	* Current therapeutic DOAC/Warfarin (INR >1.7).
 	* Extensive infarction on CT (>1/3 MCA territory).
+>Tenecteplase **is given as a single, rapid IV injection rather than an hour-long drip** for Alteplase, simplifying emergency administration and patient transfers while offering slightly higher fibrin specificity and comparable or slightly better recovery outcomes.
 
 ### Endovascular Thrombectomy (EVT) Protocol
 * **Indication**: Large Vessel Occlusion (LVO) in anterior circulation (ICA, proximal MCA M1/M2).
