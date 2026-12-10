@@ -176,7 +176,7 @@
 
 ![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/2598169ccf705aefa6f1c847652a7312.png)
 
-### Chronic HBV Pharmacotherapy Thresholds
+### Chronic HBV Pharmacotherapy Indications & Thresholds
 * **Treatment Indications (HA Guidelines):** 
 	* **Cirrhosis:** Treat ALL regardless of ALT or DNA levels.
 	* **Non-Cirrhotic:** Treat if Phase 2 or Phase 4 (i.e., ↑ ALT > 2x ULN **AND** HBV DNA > 2,000 IU/mL for HBeAg-ve OR > 20,000 IU/mL for HBeAg+ve).

@@ -1,17 +1,10 @@
 # Interstitial & Occupational Lung Disease (間質性及職業性肺病)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Definition of Interstitial & Occupational Lung Disease
 * **Interstitial Lung Disease (間質性肺病)**: Heterogeneous group of >200 diffuse parenchymal lung diseases (DPLD) characterized by cellular infiltrates, interstitial inflammation, and/or fibrosis altering alveolar architecture.
 * **Occupational Lung Disease (職業性肺病)**: Pulmonary pathology directly caused by inhalation of harmful dusts, chemicals, or proteins in the workplace setting.
-
-### Etiological Classification of ILD
-| Category | Key Etiologies |
-| :--- | :--- |
-| **Known Causes (Exposure)** | **Occupational**: Silica (Silicosis), Asbestos (Asbestosis), Coal worker's pneumoconiosis. <br> **Environmental**: Hypersensitivity Pneumonitis (HP) (avian, mold). <br> **Drugs**: Amiodarone, Bleomycin, Methotrexate, Nitrofurantoin. <br> **Radiation**: Post-radiotherapy (e.g., breast/lung Ca). |
-| **Systemic Diseases** | **CTD-ILD**: Systemic Sclerosis (SSc), Rheumatoid Arthritis (RA), SLE, Dermatomyositis/Polymyositis (Anti-synthetase syndrome), Sjögren's. <br> **Granulomatous**: **Sarcoidosis (結節病)**. |
-| **Idiopathic Interstitial Pneumonias (IIPs)** | **Major**: **Idiopathic Pulmonary Fibrosis (特發性肺纖維化, IPF)**, Non-Specific Interstitial Pneumonia (NSIP), Organizing Pneumonia (OP). <br> **Smoking-related**: Desquamative Interstitial Pneumonia (DIP), Respiratory Bronchiolitis-ILD (RB-ILD). |
 
 ### Hong Kong Epidemiology & Occupational Context
 * **Silicosis (矽肺病)**: Highly prevalent in HK historically due to intensive construction, rock drilling, and tunneling (e.g., MTR expansions). Remains a major compensable disease under HK HA.
@@ -19,7 +12,14 @@
 * **IPF**: Most common IIP in HK; incidence ↑ with age (>60 yrs), male predominance.
 * **Avian HP**: Often linked to keeping birds in small, poorly ventilated HK public housing.
 
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
+
+### Etiological Classification of ILD
+| Category                                      | Key Etiologies                                                                                                                                                                                                                                                                                |
+| :-------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Known Causes (Exposure)**                   | **Occupational**: Silica (Silicosis), Asbestos (Asbestosis), Coal worker's pneumoconiosis. <br>**Environmental**: Hypersensitivity Pneumonitis (HP) (avian, mold).  **Drugs**: Amiodarone, Bleomycin, Methotrexate, Nitrofurantoin.  **Radiation**: Post-radiotherapy (e.g., breast/lung Ca). |
+| **Systemic Diseases**                         | **CTD-ILD**: Systemic Sclerosis (SSc), Rheumatoid Arthritis (RA), SLE, Dermatomyositis/Polymyositis (Anti-synthetase syndrome), Sjögren's. <br>**Granulomatous**: **Sarcoidosis (結節病)**.                                                                                                      |
+| **Idiopathic Interstitial Pneumonias (IIPs)** | **Major**: **Idiopathic Pulmonary Fibrosis (特發性肺纖維化, IPF)**, Non-Specific Interstitial Pneumonia (NSIP), Organizing Pneumonia (OP). <br>**Smoking-related**: Desquamative Interstitial Pneumonia (DIP), Respiratory Bronchiolitis-ILD (RB-ILD).                                               |
 
 ### Fibrotic Pathway (Idiopathic Pulmonary Fibrosis)
 * **Initial Trigger**: Repetitive micro-injuries to alveolar epithelial cells (AEC-II) in genetically susceptible individuals (e.g., *MUC5B* promoter polymorphism, telomerase mutations).
