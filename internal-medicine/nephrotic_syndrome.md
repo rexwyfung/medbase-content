@@ -198,6 +198,7 @@
 * **IV Albumin Infusion (20%)**:
 	* Indicated ONLY if severe symptomatic hypovolemia (hypotension, AKI) or massive anasarca unresponsive to diuretics.
 	* Always co-administer with IV Furosemide to prevent exacerbating pulmonary edema.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/27d4f8789414a697c11051667f5ebf1d.png)
 
 ### Acute Venous Thromboembolism (VTE) Protocol (PE / DVT / RVT)
 * **Hemodynamic Instability (Massive PE)**: Thrombolysis (IV Alteplase) if no contraindications.
@@ -232,6 +233,7 @@
 * **Step 2**: If ineffective, ↑ loop diuretic dose or switch to continuous infusion (if inpatient).
 * **Step 3**: Sequential nephron blockade: Add thiazide (**Indapamide** or **Metolazone**) 30 mins before loop diuretic.
 * **Step 4**: Add Potassium-sparing diuretic (**Spironolactone**) if hypokalemia develops or ascites is prominent.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/b8dbedcbc1df4f68fa00779407cdbfb5.png)
 
 ### Disease-Specific Immunosuppression (Guided by Biopsy)
 * **Minimal Change Disease (MCD)**:
