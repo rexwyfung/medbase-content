@@ -192,6 +192,7 @@
 * **Tenofovir Alafenamide (TAF):**
 	* Pro-drug of Tenofovir.
 	* Less bone/renal toxicity compared to TDF.
+> ETV is the first-line antiviral in HK Hospital Authority (HA) because it is the cheapest.
 
 ### Chronic HCV Pharmacotherapy (Direct-Acting Antivirals - DAAs)
 * **Goal:** Sustained Virologic Response at 12 weeks (SVR12) (HCV RNA undetectable 12 weeks post-treatment) = CURE.

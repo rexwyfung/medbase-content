@@ -63,7 +63,7 @@
 	* New-onset temporal headache.
 	* Jaw claudication (chewing pain).
 	* Scalp tenderness.
-	* Amaurosis fugax(transient visual loss)/AAION .
+	* Amaurosis fugax (transient visual loss) / AAION .
 	* Polymyalgia rheumatica (PMR) symptoms:
 		* Shoulder/hip stiffness/pain.
 		* Proximal muscle "weakness".
