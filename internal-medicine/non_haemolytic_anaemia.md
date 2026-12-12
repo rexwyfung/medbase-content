@@ -1,6 +1,6 @@
 # Non-Haemolytic Anaemia (非溶血性貧血)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Clinical Definition of Non-Haemolytic Anaemia
 * **Definition**: ↓ Haemoglobin (Hb) concentration below normal range for age/sex w/o evidence of premature RBC destruction (haemolysis).
@@ -9,6 +9,19 @@
 	* <12 g/dL in non-pregnant females;
 	* <11 g/dL in pregnant females.
 * **Core Mechanism**: ↓ RBC production (marrow failure, substrate deficiency) OR acute blood loss.
+
+### Local Epidemiology in Hong Kong (HA Context)
+* **IDA**:
+	* Most common cause of anaemia in HK.
+	* High incidence of colorectal carcinoma (大腸癌) makes unexplained IDA in >50 yrs a red flag requiring urgent 2-week wait (2WW) endoscopy.
+* **Thalassemia Trait**:
+	* Affects ~8% of HK population;
+	* Crucial common differential for microcytic anaemia.
+* **MDS/Aplastic Anaemia**:
+	* Increasing incidence with aging HK population;
+	* Often presents as refractory anaemia.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiological Classification by Mean Corpuscular Volume (MCV)
 * **Microcytic (MCV <80 fL)**:
@@ -28,19 +41,6 @@
 		* Hypothyroidism (甲狀腺功能減退).
 		* Liver disease.
 		* Myelodysplastic Syndrome (MDS) [骨髓增生異常綜合症].
-
-### Local Epidemiology in Hong Kong (HA Context)
-* **IDA**:
-	* Most common cause of anaemia in HK.
-	* High incidence of colorectal carcinoma (大腸癌) makes unexplained IDA in >50 yrs a red flag requiring urgent 2-week wait (2WW) endoscopy.
-* **Thalassemia Trait**:
-	* Affects ~8% of HK population;
-	* Crucial common differential for microcytic anaemia.
-* **MDS/Aplastic Anaemia**:
-	* Increasing incidence with aging HK population;
-	* Often presents as refractory anaemia.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
 
 ### Pathophysiology of Iron Deficiency Anaemia (IDA)
 * **Iron Depletion Phase**: Depletion of storage iron (macrophages/liver) → ↓ serum Ferritin.
@@ -195,9 +195,9 @@
 
 ### Pharmacological Management of Megaloblastic Anaemia
 * **B12 Deficiency**: 
-  * *Regimen*: IM Hydroxocobalamin 1mg on alternate days for 2 weeks (loading), then 1mg every 3 months for life (if pernicious anaemia).
+	* *Regimen*: IM Hydroxocobalamin 1mg on alternate days for 2 weeks (loading), then 1mg every 3 months for life (if pernicious anaemia).
 * **Folate Deficiency**: 
-  * *Regimen*: PO Folic Acid 5mg daily for 4 months.
+	* *Regimen*: PO Folic Acid 5mg daily for 4 months.
 * **Combined Deficiency Rule**:
 	* ALWAYS replace B12 BEFORE starting Folic Acid.
 	* (Giving Folate first accelerates haematopoiesis, rapidly depleting remaining B12 → precipitating irreversible Subacute Combined Degeneration of Cord).
@@ -223,11 +223,11 @@
 
 ### IPSS-R (Revised International Prognostic Scoring System) for MDS
 * **Variables Evaluated**:
-  * Cytogenetics (Karyotype anomalies).
-  * Marrow blast percentage (<5%, 5-10%, >10%).
-  * Haemoglobin (<8, 8-10, >10).
-  * Platelets (<50, 50-100, >100).
-  * Absolute Neutrophil Count (<0.8).
+	* Cytogenetics (Karyotype anomalies).
+	* Marrow blast percentage (<5%, 5-10%, >10%).
+	* Haemoglobin (<8, 8-10, >10).
+	* Platelets (<50, 50-100, >100).
+	* Absolute Neutrophil Count (<0.8).
 * **Clinical Utility**:
 	* Stratifies MDS into Very Low, Low, Intermediate, High, Very High risk.
 	* Guides decision between supportive care (low risk) vs Azacitidine/HSCT (high risk).
