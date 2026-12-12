@@ -43,17 +43,30 @@
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
 ### History Taking for Osteoporosis Risk
-* **Demographics & Repro Hx:** Age, female sex, age of menarche/menopause, history of amenorrhea, nulliparity.
-* **Fracture Hx:** Previous fragility fractures (fracture from standing height or less).
-* **Lifestyle:** Dietary calcium/dairy intake, sun exposure (Vit D), smoking, heavy EtOH use, physical inactivity/immobility.
-* **Medication Hx:** Steroids, PPIs, anti-epileptics.
-* **Family Hx:** Parental history of hip fracture (strong independent risk factor).
+* **Demographics & Repro Hx:**
+	* Age.
+	* Female sex.
+	* Age of menarche/menopause.
+	* History of amenorrhea.
+	* Nulliparity.
+* **Fracture Hx:**
+	* Previous fragility fractures (fracture from standing height or less).
+* **Lifestyle:**
+	* Dietary calcium/dairy intake.
+	* Sun exposure (Vit D).
+	* Smoking.
+	* Heavy EtOH use.
+	* Physical inactivity/immobility.
+* **Medication Hx:**
+	* Steroids, PPIs, anti-epileptics.
+* **Family Hx:**
+	* Parental history of hip fracture (strong independent risk factor).
 
 ### Physical Examination Findings
 * **General:** Often entirely asymptomatic ("silent disease") until a fracture occurs.
 * **Spinal Deformity:** **Kyphosis (駝背)** / Dowager's hump (due to anterior wedge compression fractures of thoracic vertebrae).
 * **Height Loss:** Historical height loss >4cm or prospective height loss >2cm.
-* **Thoracic-Pelvic Proximity:** Rib-pelvis distance $\le$2 fingerbreadths (indicates lumbar compression fractures).
+* **Thoracic-Pelvic Proximity:** Rib-pelvis distance $\le$ 2 fingerbreadths (indicates lumbar compression fractures).
 * **Occiput-Wall Distance:** >0 cm when standing with heels and buttocks against a wall (indicates thoracic kyphosis).
 * **Secondary Stigmata:** Cushingoid features, thyrotoxicosis signs, rheumatoid joint deformities.
 
@@ -90,17 +103,19 @@
 
 ### WHO Diagnostic Criteria for Osteoporosis (Based on DEXA)
 
-| Diagnostic Category | T-score criteria |
-| :--- | :--- |
-| **Normal** | $\ge$ -1.0 |
-| **Osteopenia (Low Bone Mass)** | Between -1.0 and -2.5 |
-| **Osteoporosis** | $\le$ -2.5 |
-| **Severe Osteoporosis** | $\le$ -2.5 PLUS $\ge$1 fragility fracture |
+| Diagnostic Category            | T-score criteria                           |
+| :----------------------------- | :----------------------------------------- |
+| **Normal**                     | $\ge$ -1.0                                 |
+| **Osteopenia (Low Bone Mass)** | Between -1.0 and -2.5                      |
+| **Osteoporosis**               | $\le$ -2.5                                 |
+| **Severe Osteoporosis**        | $\le$ -2.5 PLUS $\ge$ 1 fragility fracture |
 
 ### Bone Turnover Markers (BTMs)
 * **Resorption Marker:** Serum CTX (C-terminal telopeptide of type 1 collagen).
 * **Formation Marker:** Serum P1NP (Procollagen type 1 N-terminal propeptide).
-* **Utility:** NOT for diagnosis. Used to monitor early response to therapy (e.g., ↓ CTX at 3 months confirms anti-resorptive compliance/efficacy) or assess risk before drug holidays.
+* **Utility:**
+	* NOT for diagnosis.
+	* Used to monitor early response to therapy (e.g., ↓ CTX at 3 months confirms anti-resorptive compliance/efficacy) or assess risk before drug holidays.
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
@@ -116,7 +131,10 @@
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
 ### Lifestyle Modifications & Baseline Supplementation
-* **Diet & Exercise:** Weight-bearing impact exercise, smoking cessation, limit alcohol.
+* **Diet & Exercise:**
+	* Weight-bearing impact exercise.
+	* Smoking cessation.
+	* Limit alcohol.
 * **Calcium Supplementation:** Target total intake (diet + supplements) of **1000-1200 mg/day**. (e.g., Calcium Carbonate takes with meals).
 * **Vitamin D Supplementation:** Target **800-1000 IU/day** (Cholecalciferol) to maintain serum 25-OH Vit D >75 nmol/L.
 
@@ -124,7 +142,9 @@
 * **Oral Bisphosphonates (雙磷酸鹽):** First-line for postmenopausal & male osteoporosis.
 	* **Alendronate (Fosamax):** 70mg PO once weekly.
 	* **Risedronate (Actonel):** 35mg PO once weekly or 150mg once monthly.
-	* **Administration Rules:** Take fasting on waking with full glass of plain water. Remain strictly upright for 30-60 mins and wait 30 mins before food/other meds to prevent esophagitis and ensure absorption.
+	* **Administration Rules:**
+		* Take fasting on waking with full glass of plain water.
+		* Remain strictly upright for 30-60 mins and wait 30 mins before food/other meds to prevent esophagitis and ensure absorption.
 * **IV Bisphosphonates:** For PO intolerance, malabsorption, or cognitive impairment.
 	* **Zoledronic Acid (Aclasta):** 5mg IV infusion once YEARLY. Ensure adequate hydration.
 
@@ -149,33 +169,51 @@
 
 ### FRAX Score (Fracture Risk Assessment Tool) - Hong Kong Version
 * **Function:** Validated algorithm calculating the **10-year probability** of:
-  1. Major Osteoporotic Fracture (Hip, spine, forearm, humerus).
-  2. Hip Fracture.
+	  1. Major Osteoporotic Fracture (Hip, spine, forearm, humerus).
+	  2. Hip Fracture.
 * **Inputs:** Age, Sex, Weight, Height, Previous Fracture, Parent Hip Fracture, Current Smoking, Steroids, Rheumatoid Arthritis, Secondary Osteoporosis, Alcohol $\ge$ 3 units/day, Femoral Neck BMD.
-* **Treatment Thresholds (HK Guidelines):** Initiate treatment if 10-year probability of Major Fracture $\ge$20% OR Hip Fracture $\ge$ 3%.
+* **Treatment Thresholds (HK Guidelines):** Initiate treatment if 10-year probability of Major Fracture $\ge$ 20% OR Hip Fracture $\ge$ 3%.
 
 ### OSTA (Osteoporosis Self-Assessment Tool for Asians)
 * **Formula:** (Weight in kg - Age in years) $\times$ 0.2.
 * **Utility:** Simple screening tool for Asian women.
-* **Cut-offs:** High risk (< -4) → Refer for DEXA. Low risk (> -1) → Reassure.
+* **Cut-offs:**
+	* High risk (< -4) → Refer for DEXA.
+	* Low risk (> -1) → Reassure.
 
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### Disease-Related Complications
-* **Morbidity from Fractures:** Hip fractures (DVT/PE risk, pneumonia, decubitus ulcers from immobility), Colles' fractures (loss of independence).
-* **Restrictive Lung Disease:** Severe progressive thoracic kyphosis ↓ thoracic volume → restrictive ventilatory defect.
-* **Gastrointestinal:** Severe kyphosis reducing abdominal space → early satiety, abdominal pain.
+* **Morbidity from Fractures:**
+	* Hip fractures (DVT/PE risk, pneumonia.
+	* Decubitus ulcers from immobility).
+	* Colles' fractures (loss of independence).
+* **Restrictive Lung Disease:**
+	* Severe progressive thoracic kyphosis ↓ thoracic volume → restrictive ventilatory defect.
+* **Gastrointestinal:**
+	* Severe kyphosis reducing abdominal space → early satiety, abdominal pain.
 
 ### Adverse Effects of Anti-Resorptive Agents (Bisphosphonates / Denosumab)
-* **Osteonecrosis of the Jaw (ONJ):** Exposed, non-healing necrotic jaw bone. Risk ↑ with IV bisphosphonates, dental extractions, and poor oral hygiene. (Dental clearance required before starting IV Zoledronate/Denosumab).
-* **Atypical Femoral Fractures (AFF):** Subtrochanteric or diaphyseal femur fractures with minimal trauma after long-term (>5 yrs) suppression of bone turnover. Prodrome: lateral thigh/groin pain.
+* **Osteonecrosis of the Jaw (ONJ):**
+	* Exposed, non-healing necrotic jaw bone.
+	* Risk ↑ with IV bisphosphonates, dental extractions, and poor oral hygiene.
+	* (Dental clearance required before starting IV Zoledronate/Denosumab).
+* **Atypical Femoral Fractures (AFF):**
+	* Subtrochanteric or diaphyseal femur fractures with minimal trauma after long-term (>5 yrs) suppression of bone turnover.
+	* Prodrome: lateral thigh/groin pain.
 * **PO Bisphosphonates Specific:** Erosive esophagitis, esophageal strictures.
 * **IV Zoledronic Acid Specific:** Acute-phase reaction (fever, myalgia, flu-like symptoms 24-48 hrs post-infusion; prevent with Paracetamol).
-* **Denosumab Specific:** Severe hypocalcemia (especially in CKD/renal failure if Vit D is not repleted prior). Rebound vertebral fractures upon missed doses.
+* **Denosumab Specific:**
+	* Severe hypocalcemia (especially in CKD/renal failure if Vit D is not repleted prior).
+	* Rebound vertebral fractures upon missed doses.
 
 ### Adverse Effects of Anabolic Agents
-* **Teriparatide:** Hypercalcemia, hypercalciuria. Black box warning for Osteosarcoma (contraindicated in Paget's disease, prior skeletal radiation, or unexplained ↑ ALP).
-* **Romosozumab:** ↑ Risk of Major Adverse Cardiovascular Events (MACE). Contraindicated in patients with MI or stroke in the preceding 12 months.
+* **Teriparatide:**
+	* Hypercalcemia, hypercalciuria.
+	* Black box warning for Osteosarcoma (contraindicated in Paget's disease, prior skeletal radiation, or unexplained ↑ ALP).
+* **Romosozumab:**
+	* ↑ Risk of Major Adverse Cardiovascular Events (MACE).
+	* Contraindicated in patients with MI or stroke in the preceding 12 months.
 
 ## 10. Examiner's Pearls
 
