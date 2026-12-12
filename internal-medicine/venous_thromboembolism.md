@@ -1,21 +1,23 @@
 # Venous Thromboembolism (靜脈血栓栓塞症)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Definition of Venous Thromboembolism
 * **Venous Thromboembolism (VTE)**: A disease spectrum encompassing Deep Vein Thrombosis (DVT) (深層靜脈血栓) and its complication, Pulmonary Embolism (PE) (肺栓塞).
+
+### Epidemiology of VTE in Hong Kong
+* **Incidence**: Historically lower in Chinese populations compared to Caucasians, but incidence in Hong Kong is steadily ↑ due to aging population, ↑ obesity, and westernized diets.
+* **Post-Op Risk**:
+	* High risk in local Hospital Authority (HA) orthopaedic patients (e.g., total knee/hip replacements);
+	* Mandates routine chemical prophylaxis.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiologies and Virchow's Triad
 * **Endothelial Injury**: Surgery (esp. orthopaedic/pelvic), trauma, central venous catheters, prior DVT.
 * **Venous Stasis**: Prolonged immobilization (bedbound >3 days, long-haul flights), paralysis, pregnancy, obesity, severe heart failure.
 * **Hypercoagulability (Acquired)**: Active Malignancy (癌症) (Trousseau syndrome), oral contraceptives (OCP), hormone replacement therapy (HRT), antiphospholipid syndrome (APS), nephrotic syndrome (loss of Antithrombin III), COVID-19.
 * **Hypercoagulability (Inherited Thrombophilia)**: Factor V Leiden mutation (most common in Caucasians, rare in Asians), Prothrombin G20210A mutation, Protein C/S deficiency, Antithrombin III deficiency.
-
-### Epidemiology of VTE in Hong Kong
-* **Incidence**: Historically lower in Chinese populations compared to Caucasians, but incidence in Hong Kong is steadily ↑ due to aging population, ↑ obesity, and westernized diets.
-* **Post-Op Risk**: High risk in local Hospital Authority (HA) orthopaedic patients (e.g., total knee/hip replacements); mandates routine chemical prophylaxis.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
 
 ### Pathophysiology of Deep Vein Thrombosis
 * **Thrombus Formation**: Originates in venous valve pockets of deep calf veins (e.g., soleal sinusoids) → local stasis → hypoxemia → endothelial activation.
@@ -171,10 +173,10 @@
 * **Major Hemorrhage**: Intracranial hemorrhage (ICH), massive gastrointestinal bleeding.
 * **Heparin-Induced Thrombocytopenia (HIT)**: Paradoxical pro-thrombotic state caused by IgG antibodies against Heparin-Platelet Factor 4 (PF4) complexes. Usually occurs 5-10 days after heparin initiation. Rx: Stop Heparin immediately, switch to non-heparin agent (e.g., Fondaparinux, Argatroban).
 * **Reversal Agents for Bleeding Complications**:
-  * **Warfarin**: IV Vitamin K + Prothrombin Complex Concentrate (PCC).
-  * **UFH**: Protamine Sulfate.
-  * **Dabigatran**: Idarucizumab.
-  * **Factor Xa Inhibitors (Apixaban/Rivaroxaban)**: Andexanet alfa (limited HA availability; off-label PCC often used).
+	* **Warfarin**: IV Vitamin K + Prothrombin Complex Concentrate (PCC).
+	* **UFH**: Protamine Sulfate.
+	* **Dabigatran**: Idarucizumab.
+	* **Factor Xa Inhibitors (Apixaban/Rivaroxaban)**: Andexanet alfa (limited HA availability; off-label PCC often used).
 
 ## 10. Examiner's Pearls
 
