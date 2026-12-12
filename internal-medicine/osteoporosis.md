@@ -122,22 +122,22 @@
 
 ### First-Line Pharmacological Algorithm (Anti-Resorptives)
 * **Oral Bisphosphonates (雙磷酸鹽):** First-line for postmenopausal & male osteoporosis.
-  * **Alendronate (Fosamax):** 70mg PO once weekly.
-  * **Risedronate (Actonel):** 35mg PO once weekly or 150mg once monthly.
-  * **Administration Rules:** Take fasting on waking with full glass of plain water. Remain strictly upright for 30-60 mins and wait 30 mins before food/other meds to prevent esophagitis and ensure absorption.
+	* **Alendronate (Fosamax):** 70mg PO once weekly.
+	* **Risedronate (Actonel):** 35mg PO once weekly or 150mg once monthly.
+	* **Administration Rules:** Take fasting on waking with full glass of plain water. Remain strictly upright for 30-60 mins and wait 30 mins before food/other meds to prevent esophagitis and ensure absorption.
 * **IV Bisphosphonates:** For PO intolerance, malabsorption, or cognitive impairment.
-  * **Zoledronic Acid (Aclasta):** 5mg IV infusion once YEARLY. Ensure adequate hydration.
+	* **Zoledronic Acid (Aclasta):** 5mg IV infusion once YEARLY. Ensure adequate hydration.
 
 ### Second-Line & Advanced Targeted Therapies
 * **Denosumab (Prolia) (RANKL Inhibitor):**
-  * **Dose:** 60mg SC every 6 months.
-  * **Indications:** First-line alternative, especially useful in severe osteoporosis or severe CKD (eGFR <30) where bisphosphonates are contraindicated.
+	* **Dose:** 60mg SC every 6 months.
+	* **Indications:** First-line alternative, especially useful in severe osteoporosis or severe CKD (eGFR <30) where bisphosphonates are contraindicated.
 * **Teriparatide (Forteo) (Anabolic Agent / Recombinant PTH):**
-  * **Mechanism:** Intermittent exogenous PTH uniquely stimulates osteoblasts > osteoclasts.
-  * **Dose:** 20mcg SC daily for MAX 24 months.
-  * **Indications:** Severe osteoporosis (T-score < -3.0 with multiple fractures) or failed bisphosphonates. Must follow with an anti-resorptive.
+	* **Mechanism:** Intermittent exogenous PTH uniquely stimulates osteoblasts > osteoclasts.
+	* **Dose:** 20mcg SC daily for MAX 24 months.
+	* **Indications:** Severe osteoporosis (T-score < -3.0 with multiple fractures) or failed bisphosphonates. Must follow with an anti-resorptive.
 * **Romosozumab (Evenity) (Sclerostin Inhibitor):**
-  * **Mechanism:** Dual effect (↑ bone formation and ↓ bone resorption). Given SC monthly for 12 months.
+	* **Mechanism:** Dual effect (↑ bone formation and ↓ bone resorption). Given SC monthly for 12 months.
 
 ### Bisphosphonate Drug Holiday Protocol
 * **Rationale:** Mitigate risk of Atypical Femoral Fractures (AFF) and Osteonecrosis of the Jaw (ONJ) from over-suppression of bone turnover.
