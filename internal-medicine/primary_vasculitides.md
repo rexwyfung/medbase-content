@@ -198,7 +198,7 @@
 	* **Pauci-immune necrotizing crescentic glomerulonephritis** (no Ig/complement deposition on immunofluorescence).
 * **Sural Nerve / Skin**:
 	* Leukocytoclastic vasculitis (SVV) or necrotizing arteritis (PAN).
-![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/9b408518401b7232097bf003bc9b058c.png)
+![image|700](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/9b408518401b7232097bf003bc9b058c.png)
 
 ### Chapel Hill Consensus Conference (CHCC) 2012 Classification Summary
 | Vessel Size        | Vasculitis Type            | Key Diagnostic Hallmark                                 |
@@ -236,7 +236,7 @@
 * **Indications**: 
   1. Concurrent Anti-GBM disease.
   2. Very severe renal failure (Cr >500 µmol/L) or dialysis dependence at presentation.
-  3. Severe DAH (hypoxemic).
+  3. Severe Diffuse Arterial Haemorrhage (DAH) (hypoxemic).
 * *Note: PEXIVAS trial showed PLEX reduces ESRD risk at 1 year but does NOT change overall mortality in AAV.*
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
@@ -310,7 +310,7 @@
 	* Myocardial infarction.
 * **Neurological**:
 	* Permanent vision loss (GCA).
-	* PPermanent foot/wrist drop causing gait instability.
+	* Permanent foot/wrist drop causing gait instability.
 
 ### Drug-Induced Adverse Effects (Immunosuppressants)
 * **Cyclophosphamide (CYC)**:
