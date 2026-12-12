@@ -1,6 +1,6 @@
 # Peripheral Neuropathy (周邊神經病變)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Clinical Definition of Peripheral Neuropathy
 * **Peripheral Neuropathy (周邊神經病變)**: Pathological disorder of peripheral nerves (motor, sensory, or autonomic) outside the brain and spinal cord.
@@ -8,37 +8,59 @@
 * **Mononeuropathy**: Isolated damage to a single nerve.
 * **Mononeuropathy Multiplex (多發性單神經病變)**: Asymmetrical, asynchronous damage to ≥2 separate nerves.
 
-### Etiologies of Peripheral Neuropathy (VITAMINS)
-* **Vascular/Vasculitis**: Polyarteritis Nodosa (PAN), Eosinophilic Granulomatosis with Polyangiitis (EGPA), Rheumatoid Arthritis.
-* **Infective**: Leprosy (worldwide), HIV, Lyme, Syphilis, Hepatitis B/C, Diphtheria.
-* **Toxic/Trauma**: Alcohol (酒精), Chemotherapy (Vincristine, Cisplatin), Isoniazid, Heavy metals (Pb, As).
-* **Autoimmune**: Guillain-Barré Syndrome (GBS), Chronic Inflammatory Demyelinating Polyneuropathy (CIDP), Paraneoplastic syndromes.
-* **Metabolic**: **Diabetes Mellitus (糖尿病)** (Most common), Uremia, Hypothyroidism, Porphyria.
-* **Inherited**: Charcot-Marie-Tooth (CMT) disease, Familial Amyloid Polyneuropathy.
-* **Nutritional**: B12 deficiency (Subacute combined degeneration), B1/B6 deficiency, Folate deficiency.
-* **Structural/Neoplastic**: Compression (Carpal tunnel), Amyloidosis, Myeloma, Paraproteinemia (MGUS).
-
 ### Local Epidemiology of Peripheral Neuropathy in Hong Kong
 * **Diabetic Neuropathy**: Accounts for >60% of polyneuropathy cases in Hospital Authority (HA) clinics.
 * **Prevalence**: ~30% of all diabetic patients in HK develop peripheral neuropathy.
 * **Toxin-induced**: Chemotherapy-induced peripheral neuropathy (CIPN) is rising locally due to prolonged oncological survival.
-* **Infective**: Leprosy is now exceedingly rare in HK; HIV-related and Hepatitis B-associated PAN remain relevant.
+* **Infective**:
+	* Leprosy is now exceedingly rare in HK;
+	* HIV-related and Hepatitis B-associated PAN remain relevant.
 
 ## 2. Systemic Pathophysiology & Molecular Mechanisms
+
+### Etiologies of Peripheral Neuropathy (VITAMINS)
+* **Vascular/Vasculitis**:
+	* Polyarteritis Nodosa (PAN).
+	* Eosinophilic Granulomatosis with Polyangiitis (EGPA).
+	* Rheumatoid Arthritis.
+* **Infective**: Leprosy (worldwide), HIV, Lyme, Syphilis, Hepatitis B/C, Diphtheria.
+* **Toxic/Trauma**: Alcohol (酒精), Chemotherapy (Vincristine, Cisplatin), Isoniazid, Heavy metals (Pb, As).
+* **Autoimmune**:
+	* Guillain-Barré Syndrome (GBS).
+	* Chronic Inflammatory Demyelinating Polyneuropathy (CIDP).
+	* Paraneoplastic syndromes.
+* **Metabolic**: **Diabetes Mellitus (糖尿病)** (Most common), Uremia, Hypothyroidism, Porphyria.
+* **Inherited**:
+	* Charcot-Marie-Tooth (CMT) disease.
+	* Familial Amyloid Polyneuropathy.
+* **Nutritional**:
+	* B12 deficiency (Subacute combined degeneration).
+	* B1/B6 deficiency.
+	* Folate deficiency.
+* **Structural/Neoplastic**: Compression (Carpal tunnel), Amyloidosis, Myeloma, Paraproteinemia (MGUS).
 
 ### Pathophysiology of Axonal Degeneration
 * **Mechanism**: Metabolic derangement or toxicity directly damages the axon.
 * **Dying-Back Phenomenon (Wallerian-like degeneration)**: Distal segments of the longest nerves undergo energy failure first → progressive proximal degeneration.
-* **Recovery**: Slow (1-2 mm/day) via axonal sprouting; often incomplete.
+* **Recovery**:
+	* Slow (1-2 mm/day) via axonal sprouting;
+	* Often incomplete.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/f68cba1e2fe68dab15d4e172522b093f.png)
 
 ### Pathophysiology of Segmental Demyelination
 * **Mechanism**: Autoimmune (e.g., GBS) or inherited (e.g., CMT) damage to **Schwann cells** or myelin sheath.
 * **Effect**: Loss of saltatory conduction → severe ↓ in conduction velocity or conduction block.
 * **Recovery**: Rapid (days to weeks) via remyelination if axonal integrity remains intact.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/8ae05ba085dfb0d1fd53edae9e9b4aad.png)
 
 ### Pathophysiology of Small vs. Large Fiber Neuropathy
-* **Small Fibers (Unmyelinated C / thinly myelinated Aδ)**: Mediate pain, temperature, autonomic function. Damage → burning pain, allodynia, dysautonomia.
-* **Large Fibers (Heavily myelinated Aα / Aβ)**: Mediate vibration, proprioception, motor control. Damage → ataxia, weakness, loss of reflexes.
+* **Small Fibers (Unmyelinated C / thinly myelinated Aδ)**:
+	* Mediate pain, temperature, autonomic function.
+	* Damage → burning pain, allodynia, dysautonomia.
+* **Large Fibers (Heavily myelinated Aα / Aβ)**:
+	* Mediate vibration, proprioception, motor control.
+	* Damage → ataxia, weakness, loss of reflexes.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/0a9ad7a71964c4dc5d27ea9fcd1a90e2.png)
 
 ### Pathogenic Mechanisms in Diabetic Neuropathy
 * **Metabolic**: Hyperglycemia → ↑ Polyol pathway flux → intracellular accumulation of sorbitol → osmotic stress & ↓ myo-inositol.
@@ -48,35 +70,54 @@
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
 ### History of Peripheral Neuropathy
-* **Onset & Progression**: Acute (days = GBS, Vasculitis), Subacute (weeks = Toxic, Nutritional), Chronic (years = DM, CMT, CIDP).
+* **Onset & Progression**:
+	* Acute (days = GBS, Vasculitis).
+	* Subacute (weeks = Toxic, Nutritional).
+	* Chronic (years = DM, CMT, CIDP).
 * **Sensory Symptoms**:
-  * **Negative**: Numbness, "walking on cotton wool", unsteadiness in dark.
-  * **Positive**: Burning, tingling, lancinating pain, allodynia (pain from non-painful stimulus).
-* **Motor Symptoms**: Tripping (foot drop), difficulty manipulating small objects (buttons/keys), muscle cramps.
-* **Autonomic Symptoms**: Postural dizziness, erectile dysfunction, altered sweating, early satiety, nocturnal diarrhea.
+	* **Negative**: Numbness, "walking on cotton wool", unsteadiness in dark.
+	* **Positive**: Burning, tingling, lancinating pain, allodynia (pain from non-painful stimulus).
+* **Motor Symptoms**:
+	* Tripping (foot drop).
+	* Difficulty manipulating small objects (buttons/keys).
+	* Muscle cramps.
+* **Autonomic Symptoms**:
+	* Postural dizziness.
+	* Erectile dysfunction
+	* Altered sweating.
+	* Early satiety.
+	* Nocturnal diarrhea.
 * **Systems Review**: Hx of DM, alcohol intake, recent GI/resp infection (GBS), occupational toxin exposure, family history (high arches/hammer toes).
 
 ### Motor Physical Signs in Peripheral Neuropathy
 * **Lower Motor Neuron (LMN) Signs**:
-  * **Muscle Wasting**: Distal predominance (thenar/hypothenar eminences, intrinsic foot muscles).
-  * **Fasciculations**: Present but less common than in anterior horn cell disease.
-  * **Weakness**: Pyramidal distribution absent; affects distal muscles first (e.g., ankle dorsiflexion → foot drop).
+	* **Muscle Wasting**: Distal predominance (thenar/hypothenar eminences, intrinsic foot muscles).
+	* **Fasciculations**: Present but less common than in anterior horn cell disease.
+	* **Weakness**:
+		* Pyramidal distribution absent;
+		* Affects distal muscles first (e.g., ankle dorsiflexion → foot drop).
 * **Reflexes**: Hyporeflexia or Areflexia (early loss of ankle jerks).
 
 ### Sensory Physical Signs in Peripheral Neuropathy
 * **Stocking-Glove Distribution**: Symmetrical loss of sensation starting distally.
 * **Large Fiber Signs**:
-  * ↓ Vibration sense (test with 128Hz tuning fork at bony prominences).
-  * ↓ Proprioception (joint position sense → positive Romberg’s sign).
+	* ↓ Vibration sense (test with 128Hz tuning fork at bony prominences).
+	* ↓ Proprioception (joint position sense → positive Romberg’s sign).
 * **Small Fiber Signs**:
-  * ↓ Pinprick sensation.
-  * ↓ Temperature sensation (hot/cold tubes).
+	* ↓ Pinprick sensation.
+	* ↓ Temperature sensation (hot/cold tubes).
 * **Peripheral Nerves**: Palpable nerve enlargement (Leprosy, CMT, Amyloid, CIDP).
 
 ### Autonomic & Trophic Physical Signs in Peripheral Neuropathy
-* **Autonomic**: Postural hypotension (>20mmHg drop in systolic BP), resting tachycardia.
+* **Autonomic**:
+	* Postural hypotension (>20mmHg drop in systolic BP).
+	* Resting tachycardia.
 * **Trophic Changes**: Hairless, shiny skin, brittle nails.
-* **Structural Complications**: **Charcot joint (夏科氏關節)** (painless deformed joint), neuropathic ulcers (pressure points like metatarsal heads), pes cavus & hammer toes (CMT).
+* **Structural Complications**:
+	* **Charcot joint (夏科氏關節)** (painless deformed joint).
+	* Neuropathic ulcers (pressure points like metatarsal heads).
+	* Pes cavus & hammer toes (CMT).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/a29e5e9c1858c94691a0b185df49eee0.png)
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -107,30 +148,40 @@
 ### First-Tier Blood Tests for Peripheral Neuropathy
 * **Fasting Glucose & HbA1c**: DM screening.
 * **Renal & Liver Function Tests (LRFT)**: Uremia, chronic liver disease, baseline for drug prescribing.
-* **Complete Blood Picture (CBP) & Smear**: Macrocytosis (B12/Folate ↓, Alcohol), basophilic stippling (Lead).
+* **Complete Blood Picture (CBP) & Smear**:
+	* Macrocytosis (B12/Folate ↓, Alcohol).
+	* Basophilic stippling (Lead).
 * **Vitamin B12 & Folate**: R/O Subacute combined degeneration.
 * **Thyroid Function Tests (TFT)**: Hypothyroidism.
 
 ### Second-Tier & Immunological Blood Tests for Peripheral Neuropathy
-* **Serum & Urine Protein Electrophoresis (SPEP/UPEP)**: Paraproteinemia, Myeloma, POEMS syndrome.
+* **Serum & Urine Protein Electrophoresis (SPEP/UPEP)**:
+	* Paraproteinemia.
+	* Myeloma.
+	* POEMS syndrome.
 * **Autoimmune Markers**: ANA, ENA, ANCA (Vasculitis), Rheumatoid Factor.
 * **Paraneoplastic/Specific Antibodies**:
-  * **Anti-Hu**: Sensory neuronopathy (SCLC).
-  * **Anti-MAG**: IgM paraproteinemic neuropathy.
-  * **Anti-GM1**: Multifocal Motor Neuropathy (MMN).
-  * **Anti-GQ1b**: Miller Fisher Syndrome (variant of GBS).
+	* **Anti-Hu**: Sensory neuronopathy (SCLC).
+	* **Anti-MAG**: IgM paraproteinemic neuropathy.
+	* **Anti-GM1**: Multifocal Motor Neuropathy (MMN).
+	* **Anti-GQ1b**: Miller Fisher Syndrome (variant of GBS).
 * **Infective Screen**: HIV, HBsAg, Anti-HCV, VDRL/RPR, Lyme serology (if travel Hx).
 
 ### Neurophysiological Investigations for Peripheral Neuropathy
 * **Nerve Conduction Studies (NCS)**:
-  * **Axonal Loss**: ↓ Amplitude (Number of functioning axons is reduced).
-  * **Demyelinating**: ↓ Conduction Velocity, prolonged distal latencies, conduction block, temporal dispersion.
+	* **Axonal Loss**: ↓ Amplitude (Number of functioning axons is reduced).
+	* **Demyelinating**: ↓ Conduction Velocity, prolonged distal latencies, conduction block, temporal dispersion.
 * **Electromyography (EMG)**: Confirms denervation (fibrillation potentials, positive sharp waves) and re-innervation (large, prolonged polyphasic motor unit potentials).
 
 ### Biopsy & Special Investigations for Peripheral Neuropathy
-* **Nerve Biopsy**: Usually Sural nerve. Indicated for suspected vasculitis, amyloidosis, or leprosy (demonstrates fibrinoid necrosis, amyloid deposits, or granulomas).
-* **Skin Biopsy**: Intraepidermal nerve fiber density (IENFD) quantification. Gold standard for diagnosing Small Fiber Neuropathy (normal NCS/EMG).
-* **Lumbar Puncture (CSF)**: Albuminocytologic dissociation (↑ protein, normal WCC) in GBS and CIDP.
+* **Nerve Biopsy**:
+	* Usually Sural nerve.
+	* Indicated for suspected vasculitis, amyloidosis, or leprosy (demonstrates fibrinoid necrosis, amyloid deposits, or granulomas).
+* **Skin Biopsy**:
+	* Intraepidermal nerve fiber density (IENFD) quantification.
+	* Gold standard for diagnosing Small Fiber Neuropathy (normal NCS/EMG).
+* **Lumbar Puncture (CSF)**:
+	* Albuminocytologic dissociation (↑ protein, normal WCC) in GBS and CIDP.
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
@@ -150,7 +201,9 @@
 * **Diabetic Neuropathy**: Strict glycemic control (HbA1c <7.0%) prevents progression but does not reverse established neuropathy.
 * **Vasculitic Neuropathy**: High-dose Corticosteroids + Immunosuppressants (Cyclophosphamide or Rituximab).
 * **CIDP**: Long-term IVIg pulses, Plasma exchange, or maintenance oral Corticosteroids.
-* **Nutritional**: IM Vitamin B12 loading regimen; oral Thiamine/Folate supplementation.
+* **Nutritional**:
+	* IM Vitamin B12 loading regimen;
+	* Oral Thiamine/Folate supplementation.
 
 ### Pharmacological Algorithm for Chronic Neuropathic Pain (HA Formulary)
 | Step | Drug Class | Specific Agents & Dosing (HA Context) | Mechanism |
@@ -163,7 +216,9 @@
 
 ### Multidisciplinary & Lifestyle Management
 * **Podiatry**: Custom off-loading footwear, regular callus debridement to prevent diabetic foot ulcers.
-* **Physiotherapy (PT)**: Ankle-Foot Orthosis (AFO) splints for foot drop to prevent falls. Gait retraining.
+* **Physiotherapy (PT)**:
+	* Ankle-Foot Orthosis (AFO) splints for foot drop to prevent falls.
+	* Gait retraining.
 * **Occupational Therapy (OT)**: Home modification (grab bars, anti-slip mats) due to sensory ataxia.
 * **Daily Foot Care**: Instruct patients to inspect feet daily with a mirror, never walk barefoot, cut nails straight across.
 
@@ -171,8 +226,11 @@
 
 ### Clinical Scoring Systems for Neuropathy
 * **Toronto Clinical Scoring System (TCSS)**: Validated for Diabetic Neuropathy.
-  * Scores symptoms (pain, numbness, tingling, weakness, ataxia) + reflexes + sensory tests (pinprick, temperature, light touch, vibration, position).
-  * **Score Interpretation**: <5 = No neuropathy; 5-11 = Mild/Moderate; >11 = Severe neuropathy.
+	* Scores symptoms (pain, numbness, tingling, weakness, ataxia) + reflexes + sensory tests (pinprick, temperature, light touch, vibration, position).
+	* **Score Interpretation**:
+		* <5 = No neuropathy;
+		* 5-11 = Mild/Moderate;
+		* 11 = Severe neuropathy.
 * **MRC Sum Score (Medical Research Council)**: Tracks motor progression in GBS/CIDP based on muscle power in 6 bilateral muscle groups (Max score 60).
 
 ### Prognostic Indicators in Peripheral Neuropathy
@@ -189,9 +247,17 @@
 * **Genitourinary**: Neurogenic bladder (retention, recurrent UTIs), erectile dysfunction.
 
 ### Medication Adverse Effects in Neuropathy Treatment
-* **TCAs (Amitriptyline)**: Anticholinergic effects (dry mouth, urinary retention, blurry vision, constipation), prolonged QTc, orthostatic hypotension. Lethal in overdose.
-* **Gabapentinoids (Pregabalin/Gabapentin)**: Dizziness, somnolence, peripheral edema, weight gain. Require renal dose adjustment.
-* **SNRIs (Duloxetine)**: Nausea, insomnia, hypertension, hepatotoxicity (avoid in chronic liver disease).
+* **TCAs (Amitriptyline)**:
+	* Anticholinergic effects (dry mouth, urinary retention, blurry vision, constipation), prolonged QTc, orthostatic hypotension.
+	* Lethal in overdose.
+* **Gabapentinoids (Pregabalin/Gabapentin)**:
+	* Dizziness, somnolence, peripheral edema, weight gain.
+	* Require renal dose adjustment.
+* **SNRIs (Duloxetine)**:
+	* Nausea.
+	* Insomnia.
+	* Hypertension.
+	* Hepatotoxicity (avoid in chronic liver disease).
 
 ## 10. Examiner's Pearls (High-yield viva questions and common pitfalls)
 * Viva Question: What is the most important bedside test for a diabetic patient presenting with peripheral neuropathy? Answer: Examine the feet for ulcers, check pulses, and test sensation using a 10g Semmes-Weinstein monofilament to assess ulceration risk.
