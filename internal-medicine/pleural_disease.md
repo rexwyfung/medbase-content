@@ -1,15 +1,22 @@
 # Pleural Disease (胸膜疾病)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Clinical Definition of Pleural Diseases
 * **Pleural Effusion (胸腔積液)**: Abnormal accumulation of fluid in the pleural space between parietal and visceral pleura.
 * **Pneumothorax (氣胸)**: Presence of air in the pleural space leading to partial or complete lung collapse.
 
 ### Local Epidemiology in Hong Kong
-* **Tuberculosis (結核病)**: Endemic in HK; tuberculous pleurisy is a leading cause of exudative effusions in young-to-middle-aged patients.
-* **Malignancy (惡性腫瘤)**: Lung cancer (肺癌) is the most common cancer in HK; frequently presents with malignant pleural effusion (MPE).
-* **Primary Spontaneous Pneumothorax (PSP)**: High incidence in young, tall, thin males in HK.
+* **Tuberculosis (結核病)**:
+	* Endemic in HK;
+	* Tuberculous pleurisy is a leading cause of exudative effusions in young-to-middle-aged patients.
+* **Malignancy (惡性腫瘤)**:
+	* Lung cancer (肺癌) is the most common cancer in HK;
+	* Frequently presents with malignant pleural effusion (MPE).
+* **Primary Spontaneous Pneumothorax (PSP)**:
+	* High incidence in young, tall, thin males in HK.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiologies of Transudative Pleural Effusion (漏出液)
 * **Congestive Heart Failure (心衰竭)** (Most common)
@@ -19,18 +26,31 @@
 * **Peritoneal Dialysis (腹膜透析)**
 
 ### Etiologies of Exudative Pleural Effusion (滲出液)
-* **Infective**: Parapneumonic (bacterial pneumonia), TB pleurisy.
-* **Malignant**: Primary (Mesothelioma), Secondary (Lung, Breast, Lymphoma).
-* **Inflammatory**: Systemic Lupus Erythematosus (SLE), Rheumatoid Arthritis (RA).
+* **Infective**:
+	* Parapneumonic (bacterial pneumonia).
+	* TB pleurisy.
+* **Malignant**:
+	* Primary (Mesothelioma).
+	* Secondary (Lung, Breast, Lymphoma).
+* **Inflammatory**:
+	* Systemic Lupus Erythematosus (SLE).
+	* Rheumatoid Arthritis (RA).
 * **Pulmonary Embolism (肺栓塞)** (Can be transudative or exudative, typically exudative).
-* **GI Disease**: Pancreatitis (left-sided), esophageal rupture (Boerhaave syndrome).
+* **GI Disease**:
+	* Pancreatitis (left-sided).
+	* Esophageal rupture (Boerhaave syndrome).
 
 ### Etiologies of Pneumothorax
-* **Primary Spontaneous Pneumothorax (PSP)**: No underlying lung disease; subpleural apical bleb rupture.
-* **Secondary Spontaneous Pneumothorax (SSP)**: Underlying lung disease [COPD (慢性阻塞性肺病), TB, Asthma, Cystic Fibrosis, Interstitial Lung Disease].
-* **Traumatic/Iatrogenic**: Central line insertion, thoracentesis, mechanical ventilation (barotrauma), rib fractures.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+* **Primary Spontaneous Pneumothorax (PSP)**:
+	* No underlying lung disease;
+	* Subpleural apical bleb rupture.
+* **Secondary Spontaneous Pneumothorax (SSP)**:
+	* Underlying lung disease [COPD (慢性阻塞性肺病), TB, Asthma, Cystic Fibrosis, Interstitial Lung Disease].
+* **Traumatic/Iatrogenic**:
+	* Central line insertion.
+	* Thoracentesis.
+	* Mechanical ventilation (barotrauma).
+	* Rib fractures.
 
 ### Pathophysiology of Transudative Effusions
 * ↑ Capillary hydrostatic pressure (e.g., Heart Failure).
@@ -46,6 +66,7 @@
 * Rupture of subpleural blebs/bullae → air enters pleural cavity.
 * Loss of negative intrapleural pressure → lung elastic recoil causes ipsilateral lung collapse.
 * ↓ Vital capacity (VC) and ↓ PaO2 (V/Q mismatch).
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/7c42a7d1c45b2fbf1b8049bba9982847.png)
 
 ### Pathophysiology of Tension Pneumothorax (張力性氣胸)
 * One-way valve mechanism created by pleural tear.
@@ -56,32 +77,68 @@
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
 ### History in Pleural Effusion
-* **Symptoms**: Progressive dyspnea, pleuritic chest pain, dry cough.
-* **Infective clues**: Fever, chills, productive cough, night sweats, weight loss (TB).
-* **Malignant clues**: Hemoptysis, significant weight loss, smoking history, asbestos exposure (Mesothelioma).
-* **Cardiovascular clues**: Orthopnea, paroxysmal nocturnal dyspnea (PND), bilateral lower limb swelling.
+* **Symptoms**:
+	* Progressive dyspnea.
+	* Pleuritic chest pain.
+	* Dry cough.
+* **Infective clues**:
+	* Fever, chills.
+	* Productive cough.
+	* Night sweats, weight loss (TB).
+* **Malignant clues**:
+	* Hemoptysis.
+	* Significant weight loss.
+	* Smoking history.
+	* Asbestos exposure (Mesothelioma).
+* **Cardiovascular clues**:
+	* Orthopnea.
+	* Paroxysmal nocturnal dyspnea (PND).
+	* Bilateral lower limb swelling.
 
 ### History in Pneumothorax
-* **Symptoms**: Sudden-onset unilateral pleuritic chest pain, acute dyspnea.
-* **Triggers**: Occurs at rest or during physical exertion/straining.
-* **Background**: Smoking history, known COPD/Asthma/TB.
+* **Symptoms**:
+	* Sudden-onset unilateral pleuritic chest pain.
+	* Acute dyspnea.
+* **Triggers**:
+	* Occurs at rest or during physical exertion/straining.
+* **Background**:
+	* Smoking history.
+	* Known COPD/Asthma/TB.
 
 ### Physical Examination Signs of Pleural Effusion
-* **Inspection**: Asymmetrical chest expansion (↓ on affected side).
-* **Palpation**: ↓ Vocal fremitus, apex beat displaced away from massive effusion.
-* **Percussion**: **Stony dullness (堅實濁音)** over the effusion.
-* **Auscultation**: ↓ or absent vesicular breath sounds, ↓ vocal resonance, aegophony at the upper border of effusion, pleural rub.
+* **Inspection**:
+	* Asymmetrical chest expansion (↓ on affected side).
+* **Palpation**:
+	* ↓ Vocal fremitus.
+	* Apex beat displaced away from massive effusion.
+* **Percussion**:
+	* **Stony dullness (堅實濁音)** over the effusion.
+* **Auscultation**:
+	* ↓ or absent vesicular breath sounds.
+	* ↓ vocal resonance.
+	* Aephony at the upper border of effusion.
+	* Pleural rub.
 
 ### Physical Examination Signs of Pneumothorax
 * **Inspection**: ↓ Chest expansion on affected side.
 * **Palpation**: ↓ Vocal fremitus.
 * **Percussion**: **Hyperresonant (過度反響)**.
-* **Auscultation**: ↓ or absent breath sounds, ↓ vocal resonance.
+* **Auscultation**:
+	* ↓ or absent breath sounds.
+	* ↓ vocal resonance.
 
 ### Physical Examination Signs of Tension Pneumothorax
-* **Hemodynamic collapse**: Tachycardia, severe hypotension, cyanosis.
-* **Neck**: Elevated Jugular Venous Pressure (JVP), **tracheal deviation** away from the affected side.
-* **Chest**: Hyperexpanded hemithorax, absent breath sounds, hyperresonant percussion.
+* **Hemodynamic collapse**:
+	* Tachycardia.
+	* Severe hypotension.
+	* Cyanosis.
+* **Neck**:
+	* Elevated Jugular Venous Pressure (JVP).
+	* **Tracheal deviation** away from the affected side.
+* **Chest**:
+	* Hyperexpanded hemithorax.
+	* Absent breath sounds.
+	* Hyperresonant percussion.
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -103,16 +160,22 @@
 
 ### Light's Criteria for Exudative Pleural Effusion
 * *Criteria:* Exudate if **ONE or more** of the following are met (Specificity ~70-80%, Sensitivity ~98%):
-  * Pleural fluid protein / Serum protein > 0.5
-  * Pleural fluid LDH / Serum LDH > 0.6
-  * Pleural fluid LDH > 2/3 of the upper limit of normal for serum LDH
+	* Pleural fluid protein / Serum protein > 0.5
+	* Pleural fluid LDH / Serum LDH > 0.6
+	* Pleural fluid LDH > 2/3 of the upper limit of normal for serum LDH
 
 ### Routine Pleural Fluid Analysis Tests
-* **Biochemistry**: Protein, LDH, Glucose.
-* **Microbiology**: Gram stain, bacterial culture, Acid-Fast Bacilli (AFB) smear, mycobacterial culture.
+* **Biochemistry**:
+	* Protein.
+	* LDH.
+	* Glucose.
+* **Microbiology**:
+	* Gram stain.
+	* Bacterial culture.
+	* Acid-Fast Bacilli (AFB) smear, mycobacterial culture.
 * **Cytology**: Malignant cells, differential white cell count.
-  * Lymphocyte-predominant: TB, Malignancy, Lymphoma.
-  * Neutrophil-predominant: Parapneumonic, Empyema, Pulmonary Embolism.
+	* Lymphocyte-predominant: TB, Malignancy, Lymphoma.
+	* Neutrophil-predominant: Parapneumonic, Empyema, Pulmonary Embolism.
 
 ### Special Pleural Fluid Tests
 * **Adenosine Deaminase (ADA)**: >40 U/L highly suggestive of TB pleurisy.
@@ -123,29 +186,37 @@
 
 ### Imaging Modalities for Pleural Disease
 * **CXR (Erect PA)**:
-  * *Effusion*: Blunting of costophrenic angle, homogenous opacity with a meniscus sign (meniscus higher laterally).
-  * *Pneumothorax*: Visible visceral pleural edge, absent lung markings peripheral to the edge.
-* **Bedside Thoracic USG**: Highly sensitive for small effusions; mandatory for guiding thoracentesis to prevent iatrogenic PTX.
-* **CT Thorax with Contrast**: Evaluates underlying lung parenchyma (malignancy, thickened pleura, loculations, empyema split-pleura sign).
+	* *Effusion*: Blunting of costophrenic angle, homogenous opacity with a meniscus sign (meniscus higher laterally).
+	* *Pneumothorax*: Visible visceral pleural edge, absent lung markings peripheral to the edge.
+* **Bedside Thoracic USG**:
+	* Highly sensitive for small effusions;
+	* Mandatory for guiding thoracentesis to prevent iatrogenic PTX.
+* **CT Thorax with Contrast**:
+	* Evaluates underlying lung parenchyma (malignancy, thickened pleura, loculations, empyema split-pleura sign).
+![image|450](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/5ef44e0568af274ca7b1980f69c916a1.png)
 
 ### Advanced Diagnostics
 * **Pleural Biopsy**:
-  * **Image-guided (CT/USG) core biopsy**: Preferred for suspected malignancy (mesothelioma).
-  * **Medical Thoracoscopy (VATS)**: Gold standard for undiagnosed exudative effusions; allows direct visualization and biopsy of parietal pleura.
+	* **Image-guided (CT/USG) core biopsy**:
+		* Preferred for suspected malignancy (mesothelioma).
+	* **Medical Thoracoscopy (VATS)**:
+		* Gold standard for undiagnosed exudative effusions;
+		* Allows direct visualization and biopsy of parietal pleura.
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
 ### Acute Resuscitation of Tension Pneumothorax
 * **Immediate Needle Decompression**: Large-bore cannula (14G or 16G) inserted into the 2nd intercostal space, mid-clavicular line (or 5th intercostal space, mid-axillary line) *before* CXR.
 * **Definitive Rx**: Followed immediately by wide-bore intercostal chest drain (ICD) insertion with an underwater seal.
+![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c35063c9386517c0710de0e74c9504c8.png)
 
 ### Acute Management of Primary Spontaneous Pneumothorax (PSP)
 * **Small (<2cm rim at hilum on CXR) & Minimal Symptoms**:
-  * Observation + High-flow oxygen (accelerates nitrogen reabsorption).
-  * Discharge with early outpatient clinic follow-up.
+	* Observation + High-flow oxygen (accelerates nitrogen reabsorption).
+	* Discharge with early outpatient clinic follow-up.
 * **Large (>2cm) OR Symptomatic**:
-  * **1st Line**: Needle aspiration (16G cannula via 2nd ICS MCL).
-  * **2nd Line**: If aspiration fails (>2.5L aspirated or no resistance felt) → insert small-bore ICD (8-14 Fr) on underwater seal.
+	* **1st Line**: Needle aspiration (16G cannula via 2nd ICS MCL).
+	* **2nd Line**: If aspiration fails (>2.5L aspirated or no resistance felt) → insert small-bore ICD (8-14 Fr) on underwater seal.
 
 ### Acute Management of Secondary Spontaneous Pneumothorax (SSP)
 * *Higher risk of respiratory failure due to underlying lung disease.*
@@ -155,10 +226,10 @@
 
 ### Acute Management of Parapneumonic Effusion & Empyema (膿胸)
 * **Indications for Chest Drain (Complicated Parapneumonic / Empyema)**:
-  * Frank purulent fluid (pus) aspirated.
-  * Pleural fluid pH < 7.2.
-  * Positive Gram stain or culture from pleural fluid.
-  * Loculated effusion on USG.
+	* Frank purulent fluid (pus) aspirated.
+	* Pleural fluid pH < 7.2.
+	* Positive Gram stain or culture from pleural fluid.
+	* Loculated effusion on USG.
 * **Action**: Insert intercostal chest drain + administer broad-spectrum IV antibiotics (e.g., Amoxicillin-Clavulanate) targeting respiratory/anaerobic organisms.
 * Intrapleural fibrinolytics (tPA + DNase) if loculated and failing to drain (specialist input).
 
@@ -170,22 +241,29 @@
 
 ### Chronic Management of Malignant Pleural Effusion (MPE)
 * **Symptomatic Relief Algorithms**:
-  * **Chemical Pleurodesis (胸膜固定術)**: Instillation of sterile talc (slurry or via poudrage during VATS) to fuse visceral and parietal pleura. Prevents fluid re-accumulation. Requires expandable lung.
-  * **Indwelling Pleural Catheter (IPC)**: Silicone tube placed for intermittent home drainage. Preferred if trapped lung (lung cannot expand) or failed pleurodesis.
-* **Systemic Therapy**: Chemotherapy/Targeted therapy directed at the primary malignancy.
+	* **Chemical Pleurodesis (胸膜固定術)**:
+		* Instillation of sterile talc (slurry or via poudrage during VATS) to fuse visceral and parietal pleura.
+		* Prevents fluid re-accumulation.
+		* Requires expandable lung.
+	* **Indwelling Pleural Catheter (IPC)**:
+		* Silicone tube placed for intermittent home drainage.
+		* Preferred if trapped lung (lung cannot expand) or failed pleurodesis.
+* **Systemic Therapy**:
+	* Chemotherapy/Targeted therapy directed at the primary malignancy.
 
 ### Recurrent Pneumothorax Prevention
 * **Indications for Surgical Intervention**:
-  * Second ipsilateral PTX.
-  * First contralateral PTX.
-  * High-risk professions (e.g., pilots, divers).
-  * Persistent air leak > 3-5 days despite chest drain.
-* **Definitive Rx**: VATS (Video-Assisted Thoracoscopic Surgery) with mechanical/chemical pleurodesis and bullectomy.
+	* Second ipsilateral PTX.
+	* First contralateral PTX.
+	* High-risk professions (e.g., pilots, divers).
+	* Persistent air leak > 3-5 days despite chest drain.
+* **Definitive Rx**:
+	* VATS (Video-Assisted Thoracoscopic Surgery) with mechanical/chemical pleurodesis and bullectomy.
 
 ### Chronic Management of Tuberculous Pleurisy
 * **Pharmacological Rx**: Standard DOTS anti-TB regimen.
-  * Intensive phase: 2 months of HRZE (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol).
-  * Continuation phase: 4 months of HR (Isoniazid, Rifampicin).
+	* Intensive phase: 2 months of HRZE (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol).
+	* Continuation phase: 4 months of HR (Isoniazid, Rifampicin).
 * Adjuvant corticosteroids (e.g., Prednisolone) are *not* routinely recommended unless severe systemic symptoms/massive effusion.
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
@@ -215,7 +293,9 @@
 ### Complications of Thoracentesis and Intercostal Chest Drains
 * **Iatrogenic Pneumothorax**: Puncturing the visceral pleura during tap.
 * **Hemothorax**: Laceration of intercostal artery (always insert needle directly *above* the rib to avoid the neurovascular bundle).
-* **Re-expansion Pulmonary Edema (REPE)**: Rapid drainage of large chronic volumes (>1.5L); presents with severe cough, hypoxia, and frothy sputum post-drain.
+* **Re-expansion Pulmonary Edema (REPE)**:
+	* Rapid drainage of large chronic volumes (>1.5L);
+	* Presents with severe cough, hypoxia, and frothy sputum post-drain.
 * **Visceral Injury**: Liver, spleen, or diaphragmatic puncture if inserted too low.
 * **Infection**: Empyema or cellulitis at the insertion site.
 
