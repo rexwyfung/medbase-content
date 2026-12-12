@@ -19,11 +19,11 @@
 * **Gastrointestinal:** Celiac disease, Inflammatory Bowel Disease (IBD), post-gastrectomy/bariatric surgery, primary biliary cholangitis (PBC).
 * **Rheumatological:** Rheumatoid Arthritis (RA), Ankylosing Spondylitis.
 * **Medications (CRITICAL):** 
-  * Glucocorticoids (GIOP) (e.g., Prednisolone $\ge$5mg/day for >3 months).
-  * Proton Pump Inhibitors (PPIs) (long-term use → ↓ Ca absorption).
-  * Aromatase Inhibitors & Androgen Deprivation Therapy (ADT).
-  * Anticonvulsants (e.g., Phenytoin, Carbamazepine → ↑ Vit D metabolism).
-  * Heparin (long-term).
+	* Glucocorticoids (GIOP) (e.g., Prednisolone $\ge$ 5mg/day for >3 months).
+	* Proton Pump Inhibitors (PPIs) (long-term use → ↓ Ca absorption).
+	* Aromatase Inhibitors & Androgen Deprivation Therapy (ADT).
+	* Anticonvulsants (e.g., Phenytoin, Carbamazepine → ↑ Vit D metabolism).
+	* Heparin (long-term).
 
 ## 2. Systemic Pathophysiology & Molecular Mechanisms
 
@@ -151,8 +151,8 @@
 * **Function:** Validated algorithm calculating the **10-year probability** of:
   1. Major Osteoporotic Fracture (Hip, spine, forearm, humerus).
   2. Hip Fracture.
-* **Inputs:** Age, Sex, Weight, Height, Previous Fracture, Parent Hip Fracture, Current Smoking, Steroids, Rheumatoid Arthritis, Secondary Osteoporosis, Alcohol $\ge$3 units/day, Femoral Neck BMD.
-* **Treatment Thresholds (HK Guidelines):** Initiate treatment if 10-year probability of Major Fracture $\ge$20% OR Hip Fracture $\ge$3%.
+* **Inputs:** Age, Sex, Weight, Height, Previous Fracture, Parent Hip Fracture, Current Smoking, Steroids, Rheumatoid Arthritis, Secondary Osteoporosis, Alcohol $\ge$ 3 units/day, Femoral Neck BMD.
+* **Treatment Thresholds (HK Guidelines):** Initiate treatment if 10-year probability of Major Fracture $\ge$20% OR Hip Fracture $\ge$ 3%.
 
 ### OSTA (Osteoporosis Self-Assessment Tool for Asians)
 * **Formula:** (Weight in kg - Age in years) $\times$ 0.2.
