@@ -156,11 +156,11 @@
 	* > 100 mOsm/kg: Kidneys are concentrating urine (ADH is active). Proceed to Step 3.
 3. **Check Urine Sodium (Spot UNa):**
 	* **UNa < 30 mmol/L (Effective Arterial Volume Depletion):**
-	  * Hypovolaemic (GI loss, skin loss).
-	  * Hypervolaemic (Heart failure, Cirrhosis).
+		* Hypovolaemic (GI loss, skin loss).
+		* Hypervolaemic (Heart failure, Cirrhosis).
 	* **UNa > 30 mmol/L:**
-	  * Hypovolaemic (Renal loss: diuretics, salt-wasting nephropathy).
-	  * Euvolaemic (Endocrine, SIADH, drugs).
+		* Hypovolaemic (Renal loss: diuretics, salt-wasting nephropathy).
+		* Euvolaemic (Endocrine, SIADH, drugs).
 
 ### ECG Findings in Potassium and Calcium Disorders
 * **Hypokalaemia:** Prominent U waves, ST-segment depression, flattened/inverted T waves, prolonged PR interval.
@@ -177,7 +177,10 @@
 	* IV 3% Hypertonic Saline (NaCl).
 	* Dose: 100-150 ml IV bolus over 20 minutes.
 	* Repeat x 1-2 times if severe symptoms persist.
-* **Goal:** Rapidly raise serum Na+ by 4-6 mmol/L to halt brain herniation/seizures. DO NOT exceed this acutely. Stop 3% once symptoms resolve.
+* **Goal:**
+	* Rapidly raise serum Na+ by 4-6 mmol/L to halt brain herniation/seizures.
+	* DO NOT exceed this acutely.
+	* Stop 3% once symptoms resolve.
 
 ### Acute Management of Severe Hyperkalaemia (K+ > 6.5 or ECG Changes)
 * **1. Stabilize Myocardium (First Line):**
