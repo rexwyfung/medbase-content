@@ -1,14 +1,21 @@
 # Drug Eruptions (藥疹)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Clinical Definition of Drug Eruptions
 * **Cutaneous Adverse Drug Reactions (CADR)**: Skin manifestations resulting from systemic drug administration
 * **Severe Cutaneous Adverse Reactions (SCARs)**: Life-threatening CADRs requiring immediate hospitalization (SJS, TEN, DRESS, AGEP)
 * **Body Surface Area (BSA) Classification for SJS/TEN**:
-  * **SJS (史提芬強生症候群)**: <10% BSA detachment
-  * **SJS/TEN Overlap**: 10–30% BSA detachment
-  * **TEN (毒性表皮溶解症)**: >30% BSA detachment
+	* **SJS (史提芬強生症候群)**: <10% BSA detachment
+	* **SJS/TEN Overlap**: 10–30% BSA detachment
+	* **TEN (毒性表皮溶解症)**: >30% BSA detachment
+
+### Local Epidemiology in Hong Kong
+* **High-Risk Population**: Han Chinese possess high allele frequencies of specific HLA variants → ↑ susceptibility to SCARs
+* **Carbamazepine-induced SJS/TEN**: Strongly linked to HLA-B*15:02 (Hong Kong prevalence ~8-15%)
+* **Allopurinol-induced SCARs**: Strongly linked to HLA-B*58:01 (Hong Kong prevalence ~20%)
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Common Etiological Agents (Culprit Drugs)
 * **Antibiotics**: Penicillins (青黴素), Cephalosporins, Sulfonamides (e.g., Cotrimoxazole)
@@ -16,13 +23,6 @@
 * **Urate-Lowering Agents**: Allopurinol (別嘌醇)
 * **NSAIDs**: Piroxicam, Meloxicam, Ibuprofen
 * **Others**: Nevirapine, Lamotrigine, NSAIDs, Contrast media
-
-### Local Epidemiology in Hong Kong
-* **High-Risk Population**: Han Chinese possess high allele frequencies of specific HLA variants → ↑ susceptibility to SCARs
-* **Carbamazepine-induced SJS/TEN**: Strongly linked to HLA-B*15:02 (Hong Kong prevalence ~8-15%)
-* **Allopurinol-induced SCARs**: Strongly linked to HLA-B*58:01 (Hong Kong prevalence ~20%)
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
 
 ### Gell & Coombs Classification in Drug Eruptions
 * **Type I (IgE-mediated)**: Immediate (minutes-hours) → Urticaria (蕁麻疹), Anaphylaxis
@@ -117,9 +117,9 @@
 
 ### Bedside & Laboratory Investigations for CADR
 * **Complete Blood Count (CBC)**:
-  * **Eosinophilia**: >1.5 × 10^9/L (Strong indicator of DRESS)
-  * **Atypical Lymphocytes**: Present in DRESS
-  * **Neutrophilia**: >7 × 10^9/L (Strong indicator of AGEP)
+	* **Eosinophilia**: >1.5 × 10^9/L (Strong indicator of DRESS)
+	* **Atypical Lymphocytes**: Present in DRESS
+	* **Neutrophilia**: >7 × 10^9/L (Strong indicator of AGEP)
 * **Renal & Liver Function Tests (RFT, LFT)**: Transaminitis (hepatitis in DRESS), AKI
 * **Infection Screen**: Blood cultures (r/o sepsis in TEN), Mycoplasma serology (triggers EM/SJS), HHV-6 PCR (DRESS)
 
@@ -143,10 +143,10 @@
 ### Causality Assessment: Naranjo Algorithm
 * **Purpose**: Standardized tool to determine probability of adverse drug reaction (ADR)
 * **Key Questions**:
-  * Did ADR appear after drug given?
-  * Did ADR improve when drug discontinued?
-  * Did ADR reappear upon re-challenge?
-  * Are alternative causes ruled out?
+	* Did ADR appear after drug given?
+	* Did ADR improve when drug discontinued?
+	* Did ADR reappear upon re-challenge?
+	* Are alternative causes ruled out?
 * **Scoring**: ≥9 (Definite), 5-8 (Probable), 1-4 (Possible), 0 (Doubtful)
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
