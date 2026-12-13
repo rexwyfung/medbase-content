@@ -35,9 +35,9 @@
 
 ### Etiologies of Dysnatraemia (Sodium Disorders)
 * **Hyponatraemia (低鈉血症) (<135 mmol/L):**
-* **Hypovolaemic:** Diuretics, vomiting, diarrhoea, burns.
-* **Euvolaemic:** Hypothyroidism, Glucocorticoid deficiency.
-* **Hypervolaemic:** Heart failure (心臟衰竭), Cirrhosis (肝硬化), Nephrotic syndrome.
+	* **Hypovolaemic:** Diuretics, vomiting, diarrhoea, burns.
+	* **Euvolaemic:** Hypothyroidism, Glucocorticoid deficiency.
+	* **Hypervolaemic:** Heart failure (心臟衰竭), Cirrhosis (肝硬化), Nephrotic syndrome.
 * **Hypernatraemia (高鈉血症) (>145 mmol/L):** Always a net water deficit (insensible losses, osmotic diuresis) + inability to access free water.
 
 ### Etiologies of Dyskalaemia (Potassium Disorders)
