@@ -59,11 +59,11 @@
 	* Symmetrical boggy swelling/tenderness of MCPs, PIPs, and wrists.
 	* Squeeze test +ve (tenderness across MCP/MTP row).
 * **Late deformities**:
-  * **Ulnar deviation**: At the MCP joints.
-  * **Swan-neck deformity (天鵝頸畸形)**: PIP hyperextension + DIP flexion.
-  * **Boutonnière deformity (鈕扣孔畸形)**: PIP flexion + DIP hyperextension.
-  * **Z-thumb deformity**: IP hyperextension + MCP flexion.
-  * **Wrist signs**: Volar subluxation, prominent ulnar styloid (**Piano key sign**).
+	* **Ulnar deviation**: At the MCP joints.
+	* **Swan-neck deformity (天鵝頸畸形)**: PIP hyperextension + DIP flexion.
+	* **Boutonnière deformity (鈕扣孔畸形)**: PIP flexion + DIP hyperextension.
+	* **Z-thumb deformity**: IP hyperextension + MCP flexion.
+	* **Wrist signs**: Volar subluxation, prominent ulnar styloid (**Piano key sign**).
 * ![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/fec0012b3fcd6579350f86041555502f.png)
 
 ### Extra-Articular Physical Signs in Rheumatoid Arthritis
