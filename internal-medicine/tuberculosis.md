@@ -215,12 +215,22 @@
 
 ### Anti-TB Drug Adverse Effects (Toxicity Profile)
 * **Hepatotoxicity (Drug-Induced Liver Injury - DILI)**: 
-  * Triggered by Z > H > R. 
-  * **Action**: Stop all HRZ if ALT >3x upper limit of normal (with symptoms) OR >5x ULN (without symptoms). Reintroduce sequentially once normalized.
-* **Isoniazid (H) Specific**: Peripheral sensory neuropathy (glove & stocking), Lupus-like syndrome (Anti-histone Ab +ve), psychosis.
-* **Rifampicin (R) Specific**: Orange/red discoloration of urine/tears (benign but frightens patient), Flu-like syndrome, Thrombocytopenia.
-* **Pyrazinamide (Z) Specific**: Hyperuricemia (precipitates acute gout flares), severe polyarthralgia.
-* **Ethambutol (E) Specific**: Retrobulbar optic neuritis (↓ visual acuity, red-green color blindness, central scotoma). Baseline Snellen/Ishihara testing mandatory.
+	* Triggered by Z > H > R. 
+	* **Action**: Stop all HRZ if ALT >3x upper limit of normal (with symptoms) OR >5x ULN (without symptoms). Reintroduce sequentially once normalized.
+* **Isoniazid (H) Specific**:
+	* Peripheral sensory neuropathy (glove & stocking).
+	* Lupus-like syndrome (Anti-histone Ab +ve).
+	* Psychosis.
+* **Rifampicin (R) Specific**:
+	* Orange/red discoloration of urine/tears (benign but frightens patient).
+	* Flu-like syndrome.
+	* Thrombocytopenia.
+* **Pyrazinamide (Z) Specific**:
+	* Hyperuricemia (precipitates acute gout flares).
+	* Severe polyarthralgia.
+* **Ethambutol (E) Specific**:
+	* Retrobulbar optic neuritis (↓ visual acuity, red-green color blindness, central scotoma).
+	* Baseline Snellen/Ishihara testing mandatory.
 
 ## 10. Examiner's Pearls (High-yield viva questions and common pitfalls)
 
