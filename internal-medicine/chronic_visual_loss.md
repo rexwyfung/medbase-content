@@ -20,9 +20,9 @@
 ### Pathophysiology of Cataract (白內障)
 * **Mechanism**: Oxidative stress, UV damage, or metabolic alterations (e.g., ↑ sorbitol in DM) → crystallin protein denaturation & aggregation in lens → opacification.
 * **Morphological Types**:
-  * **Nuclear Sclerotic**: Central aging, induces myopic shift (second sight).
-  * **Cortical**: Spoke-like opacities, affects peripheral vision first, glare.
-  * **Posterior Subcapsular**: Plaque-like opacity anterior to posterior capsule; highly symptomatic in bright light; strongly associated with topical/systemic corticosteroids & DM.
+	* **Nuclear Sclerotic**: Central aging, induces myopic shift (second sight).
+	* **Cortical**: Spoke-like opacities, affects peripheral vision first, glare.
+	* **Posterior Subcapsular**: Plaque-like opacity anterior to posterior capsule; highly symptomatic in bright light; strongly associated with topical/systemic corticosteroids & DM.
 
 ### Pathophysiology of Primary Open-Angle Glaucoma (原發性開角型青光眼)
 * **Mechanism**: ↑ Resistance to aqueous humor outflow through trabecular meshwork & Schlemm's canal → Intraocular Pressure (IOP) ↑.
@@ -49,34 +49,76 @@
 ### History of Presenting Complaint in Chronic Visual Loss
 * **Temporal Profile**: Gradual onset (months/years).
 * **Nature of Vision Loss**: 
-  * **Central**: Reading difficulty, face recognition difficulty (ARMD).
-  * **Peripheral**: Bumping into objects, tunnel vision (POAG).
-  * **General Blurring/Glare**: Halos around streetlights, poor night vision (Cataract).
+	* **Central**: Reading difficulty, face recognition difficulty (ARMD).
+	* **Peripheral**: Bumping into objects, tunnel vision (POAG).
+	* **General Blurring/Glare**: Halos around streetlights, poor night vision (Cataract).
 * **Associated Symptoms**: Metamorphopsia (distorted straight lines → Wet ARMD).
 * **Risk Factors**: DM, HTN, smoking, family Hx, long-term steroid use.
 
 ### Physical Examination of Cataract (白內障)
-* **External/Red Reflex**: Leukocoria (white pupil in dense cataract), diminished or absent red reflex.
-* **Fundoscopy**: Obscured view of retina (details blurred proportional to density).
+* **External/Red Reflex**:
+	* Leukocoria (white pupil in dense cataract).
+	* Diminished or absent red reflex.
+* **Fundoscopy**:
+	* Obscured view of retina (details blurred proportional to density).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/34862d0138bc59bc46042ed32f90d9b2.png)
 
 ### Physical Examination of Primary Open-Angle Glaucoma (青光眼)
-* **Visual Fields**: Nasal step, arcuate scotoma, paracentral scotoma, eventual tunnel vision.
-* **Fundoscopy (Optic Disc Signs)**: ↑ Cup-to-disc ratio (CDR > 0.5), cup asymmetry > 0.2 between eyes, vertical elongation of cup, focal thinning/notching of neuroretinal rim, splinter (Drance) hemorrhages at disc margin.
+* **Visual Fields**:
+	* Nasal step.
+	* Arcuate scotoma.
+	* Paracentral scotoma.
+	* Eventual tunnel vision.
+* **Fundoscopy (Optic Disc Signs)**:
+	* ↑ Cup-to-disc ratio (CDR > 0.5).
+	* Cup asymmetry > 0.2 between eyes.
+	* Vertical elongation of cup.
+	* Focal thinning/notching of neuroretinal rim.
+	* Splinter (Drance) hemorrhages at disc margin.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/262dd46bb299ab9e43ad865614534a4e.png)
 
 ### Physical Examination of Age-Related Macular Degeneration (黃斑退化)
 * **Visual Fields**: Central scotoma.
 * **Fundoscopy**:
-  * **Dry ARMD**: Hard (small, distinct) or soft (large, confluent) yellow Drusen at macula, RPE hyper/hypopigmentation, geographic atrophy.
-  * **Wet ARMD**: Subretinal fluid, macular hemorrhage, gray-green subretinal membrane, exudates, fibroglial disciform scarring (late).
+	* **Dry ARMD**:
+		* Hard (small, distinct) or soft (large, confluent) yellow Drusen at macula.
+		* RPE hyper/hypopigmentation.
+		* Geographic atrophy.
+	* **Wet ARMD**:
+		* Subretinal fluid.
+		* Macular hemorrhage.
+		* Gray-green subretinal membrane.
+		* Exudates.
+		* Fibroglial disciform scarring (late).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/cffcb483b36ffa20023e72091b7e5069.png)
 
-### Physical Examination of Diabetic & Hypertensive Retinopathy
-* **Diabetic Retinopathy (DR)**: Microaneurysms, dot-and-blot hemorrhages, hard exudates (lipid rings), cotton wool spots (CWS), neovascularization at disc (NVD) or elsewhere (NVE), preretinal/vitreous hemorrhage, tractional retinal detachment.
-* **Hypertensive Retinopathy**: Arteriolar narrowing (silver/copper wiring), arteriovenous (AV) nipping, flame-shaped hemorrhages, CWS, hard exudates (macular star).
+### Physical Examination of Diabetic Retinopathy (DR)
+* Microaneurysms.
+* Dot-and-blot hemorrhages.
+* Hard exudates (lipid rings).
+* Cotton wool spots (CWS).
+* Neovascularization at disc (NVD) or elsewhere (NVE).
+* Preretinal/vitreous hemorrhage.
+* Tractional retinal detachment.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/f7aeb53594b2ea09929e0b97864aa265.png)
+
+### Physical Examination of Hypertensive Retinopathy
+* Arteriolar narrowing (silver/copper wiring).
+* Arteriovenous (AV) nipping/
+* Fame-shaped hemorrhages.
+* CWS.
+* Hard exudates (macular star).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/01345f58bc3477da6674103505fb8b8b.png)
 
 ### Physical Examination of Optic Atrophy (視神經萎縮)
-* **Pupils**: +ve Relative Afferent Pupillary Defect (RAPD) if asymmetric.
-* **Fundoscopy**: Pale, white, flat optic disc with distinct margins, ↓ number of small vessels crossing the disc edge.
-* **Color Vision**: Decreased (dyschromatopsia).
+* **Pupils**:
+	* +ve Relative Afferent Pupillary Defect (RAPD) if asymmetric.
+* **Fundoscopy**:
+	* Pale, white, flat optic disc with distinct margins.
+	* ↓ number of small vessels crossing the disc edge.
+* **Color Vision**:
+	* Decreased (dyschromatopsia).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/696d31f445a2e3a619d326419328458d.png)
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -107,16 +149,16 @@
 ### Diagnostic Imaging for Chronic Visual Loss
 * **Fundus Photography**: Serial monitoring for DR screening and glaucoma CDR progression.
 * **Optical Coherence Tomography (OCT)**: 
-  * **Macula**: High-res cross-section of retina; detects subretinal fluid in wet ARMD & macular edema in DR.
-  * **Optic Nerve**: Measures Retinal Nerve Fiber Layer (RNFL) thickness (objective early detection of POAG).
+	* **Macula**: High-res cross-section of retina; detects subretinal fluid in wet ARMD & macular edema in DR.
+	* **Optic Nerve**: Measures Retinal Nerve Fiber Layer (RNFL) thickness (objective early detection of POAG).
 * **Automated Perimetry (Humphrey Visual Field)**: Maps visual field defects in POAG.
 * **Fundus Fluorescein Angiography (FFA)**: Evaluates retinal circulation; localizes CNV leakage in wet ARMD & capillary non-perfusion in DR.
 
 ### Diagnostic Criteria for Primary Open-Angle Glaucoma
 * **Requires ≥2 of the following**:
-  * Intraocular Pressure > 21 mmHg (Note: Normal-tension glaucoma has IOP ≤21).
-  * Glaucomatous optic nerve damage (cupping, focal notching, RNFL loss).
-  * Typical glaucomatous visual field defects.
+	* Intraocular Pressure > 21 mmHg (Note: Normal-tension glaucoma has IOP ≤21).
+	* Glaucomatous optic nerve damage (cupping, focal notching, RNFL loss).
+	* Typical glaucomatous visual field defects.
 * **Crucial Negative Finding**: Open iridocorneal angle on gonioscopy (Grade III/IV).
 
 ### Diagnostic Grading Criteria for Diabetic Retinopathy (DR)
@@ -148,40 +190,40 @@
 ### Stepwise Pharmacological Algorithm for POAG
 * **Goal**: Reduce IOP by 20-30% from baseline to halt disease progression.
 * **Step 1: Topical Prostaglandin Analogs (First-line)**
-  * E.g., Latanoprost, Bimatoprost. (Mechanism: ↑ uveoscleral outflow).
+	* E.g., Latanoprost, Bimatoprost. (Mechanism: ↑ uveoscleral outflow).
 * **Step 2: Topical Beta-Blockers**
-  * E.g., Timolol. (Mechanism: ↓ aqueous production).
+	* E.g., Timolol. (Mechanism: ↓ aqueous production).
 * **Step 3: Topical Carbonic Anhydrase Inhibitors (CAIs) or Alpha-2 Agonists**
-  * CAIs e.g., Dorzolamide (↓ aqueous production).
-  * Alpha-2 Agonists e.g., Brimonidine (↓ aqueous production & ↑ uveoscleral outflow).
+	* CAIs e.g., Dorzolamide (↓ aqueous production).
+	* Alpha-2 Agonists e.g., Brimonidine (↓ aqueous production & ↑ uveoscleral outflow).
 * **Step 4: Surgical Interventions (if refractory)**
-  * Selective Laser Trabeculoplasty (SLT).
-  * Trabeculectomy (creates fistula between anterior chamber & sub-Tenon space).
+	* Selective Laser Trabeculoplasty (SLT).
+	* Trabeculectomy (creates fistula between anterior chamber & sub-Tenon space).
 
 ### Chronic Management of Age-Related Macular Degeneration (ARMD)
 * **Dry ARMD**:
-  * Lifestyle: Smoking cessation (most critical modifiable risk factor), UV protection.
-  * Supplementation: AREDS2 formula (Vitamin C, E, Lutein, Zeaxanthin, Zinc, Copper) ↓ risk of progression to wet ARMD by ~25%.
+	* Lifestyle: Smoking cessation (most critical modifiable risk factor), UV protection.
+	* Supplementation: AREDS2 formula (Vitamin C, E, Lutein, Zeaxanthin, Zinc, Copper) ↓ risk of progression to wet ARMD by ~25%.
 * **Wet ARMD**:
-  * **First-line Rx**: Serial Intravitreal Anti-VEGF injections (e.g., Ranibizumab, Aflibercept, Bevacizumab [off-label via HA]).
-  * Regimen: Usually given monthly until dry on OCT, then tailored (Treat-and-Extend).
+	* **First-line Rx**: Serial Intravitreal Anti-VEGF injections (e.g., Ranibizumab, Aflibercept, Bevacizumab [off-label via HA]).
+	* Regimen: Usually given monthly until dry on OCT, then tailored (Treat-and-Extend).
 
 ### Chronic Management of Diabetic Retinopathy
 * **Systemic Risk Factor Control**: Strict glycemic control (HbA1c <7%), BP control (<130/80), lipid optimization.
 * **HK HA Screening Protocol**: RAMP-DM program (annual digital fundus photography for all HA DM patients).
 * **Targeted Retinal Therapy**:
-  * **Maculopathy (CSME)**: Intravitreal Anti-VEGF or focal/grid laser photocoagulation.
-  * **Severe NPDR / Proliferative DR**: Panretinal Photocoagulation (PRP) (sacrifices peripheral retina to ↓ oxygen demand & VEGF drive, saving central vision).
+	* **Maculopathy (CSME)**: Intravitreal Anti-VEGF or focal/grid laser photocoagulation.
+	* **Severe NPDR / Proliferative DR**: Panretinal Photocoagulation (PRP) (sacrifices peripheral retina to ↓ oxygen demand & VEGF drive, saving central vision).
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
 ### Keith-Wagener-Barker Classification for Hypertensive Retinopathy
-| Grade | Clinical Findings | Prognostic Implication |
-| :--- | :--- | :--- |
-| **Grade 1** | Mild generalized arteriolar narrowing (silver wiring). | Early, benign hypertension. |
-| **Grade 2** | Grade 1 + Focal narrowing and AV nipping (crossing changes). | Chronic sustained hypertension. |
-| **Grade 3** | Grade 2 + Retinal hemorrhages, exudates, Cotton Wool Spots. | High risk of end-organ damage (Target organ). |
-| **Grade 4** | Grade 3 + Papilledema (disc swelling) +/- Macular star. | Malignant hypertension (Medical Emergency). |
+| Grade       | Clinical Findings                                            | Prognostic Implication                        |
+| :---------- | :----------------------------------------------------------- | :-------------------------------------------- |
+| **Grade 1** | Mild generalized arteriolar narrowing (silver wiring).       | Early, benign hypertension.                   |
+| **Grade 2** | Grade 1 + Focal narrowing and AV nipping (crossing changes). | Chronic sustained hypertension.               |
+| **Grade 3** | Grade 2 + Retinal hemorrhages, exudates, Cotton Wool Spots.  | High risk of end-organ damage (Target organ). |
+| **Grade 4** | Grade 3 + Papilledema (disc swelling) +/- Macular star.      | Malignant hypertension (Medical Emergency).   |
 
 ### Risk Stratification for POAG Progression
 * **High-Risk Factors for Progression**: Advanced age, high baseline IOP, thin central corneal thickness (CCT <555 μm), large baseline CDR, family history, Black/Hispanic/Asian ethnicity, non-compliance with drops.
