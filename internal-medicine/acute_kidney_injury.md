@@ -177,7 +177,10 @@
 ### Blood Investigations for AKI
 * **Renal Function Test (RFT)**: ↑ Cr, ↑ Urea, ↑/↓ K+, ↓ Na+ (dilutional).
 * **Venous Blood Gas (VBG)**: Metabolic acidosis (↓ pH, ↓ HCO3-).
-* **Complete Blood Count (CBC)**: ↑ WBC (sepsis), eosinophilia (allergic interstitial nephritis), schistocytes on smear (TTP/HUS).
+* **Complete Blood Count (CBC)**:
+	* ↑ WBC (sepsis).
+	* Eosinophilia (allergic interstitial nephritis).
+	* Schistocytes on smear (TTP/HUS).
 * **Special Autoimmune Panel (if GN suspected)**: ANA, Anti-dsDNA, ANCA, Anti-GBM, C3/C4, Serum free light chains (myeloma).
 
 ### Urinary Indices: Pre-Renal vs Intrinsic AKI
