@@ -1,26 +1,35 @@
 # Autosomal Dominant Polycystic Kidney Disease (常染色體顯性多囊腎)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Clinical Definition of ADPKD
 * **Autosomal Dominant Polycystic Kidney Disease (ADPKD)**: A systemic monogenic disorder characterized by progressive development and enlargement of bilateral renal cysts, eventually destroying normal parenchyma → **End-Stage Renal Disease (ESRD) (末期腎衰竭)**.
 
-### Genetic Etiologies of ADPKD
-* **PKD1 Mutation (85%)**: Chromosome 16. Codes for **Polycystin-1**. More severe, earlier onset of ESRD (mean age 55).
-* **PKD2 Mutation (15%)**: Chromosome 4. Codes for **Polycystin-2**. Milder phenotype, later onset of ESRD (mean age 74).
-
 ### Local Epidemiology in Hong Kong
 * **Prevalence**: ~1:400 to 1:1000 globally.
-* **HK HA Impact**: Accounts for ~5-10% of all ESRD patients requiring renal replacement therapy in Hong Kong. Most common inherited kidney disease.
+* **HK HA Impact**:
+	* Accounts for ~5-10% of all ESRD patients requiring renal replacement therapy in Hong Kong.
+	* Most common inherited kidney disease.
 
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
+
+### Genetic Etiologies of ADPKD
+* **PKD1 Mutation (85%)**:
+	* Chromosome 16.
+	* Codes for **Polycystin-1**.
+	* More severe, earlier onset of ESRD (mean age 55).
+* **PKD2 Mutation (15%)**:
+	* Chromosome 4.
+	* Codes for **Polycystin-2**.
+	* Milder phenotype, later onset of ESRD (mean age 74).
 
 ### Cellular Pathophysiology of Cystogenesis
 * **Polycystin Complex Defect**: Polycystin-1 (mechanoreceptor) & Polycystin-2 (Ca2+ channel) normally localize to primary cilia of renal tubular epithelial cells.
 * **Intracellular Signaling Cascade**: 
-  * Defective primary cilia sensing → ↓ intracellular Ca2+ → ↑ adenylate cyclase activity → **↑ cAMP**.
-  * ↑ cAMP → hyperproliferation of tubular epithelium & stimulation of **CFTR** chloride channels → ↑ transepithelial fluid secretion.
+	* Defective primary cilia sensing → ↓ intracellular Ca2+ → ↑ adenylate cyclase activity → **↑ cAMP**.
+	* ↑ cAMP → hyperproliferation of tubular epithelium & stimulation of **CFTR** chloride channels → ↑ transepithelial fluid secretion.
 * **Cyst Expansion**: Micro-cysts bud off from parent tubules (mainly collecting ducts) → independent expansion → compression of adjacent normal nephrons → tissue ischaemia, interstitial fibrosis, and **RAAS activation**.
+![image](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/063145edf1a62e0f2fd0c8b3498562e6.png)
 
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
@@ -32,11 +41,13 @@
 ### Physical Examination Findings
 * **Vitals**: **Hypertension (高血壓)** (Often the earliest sign, present before eGFR decline).
 * **Abdomen**: 
-  * Bilateral, palpable, ballotable flank masses (craggy, irregular kidneys).
-  * Palpable hepatomegaly (due to massive hepatic cysts).
-  * **Abdominal bruits**: Secondary to distorted renal vasculature (renovascular HTN).
+	* Bilateral, palpable, ballotable flank masses (craggy, irregular kidneys).
+	* Palpable hepatomegaly (due to massive hepatic cysts).
+	* **Abdominal bruits**: Secondary to distorted renal vasculature (renovascular HTN).
 * **Cardiovascular**: Mid-systolic click (Mitral Valve Prolapse) or early diastolic murmur (Aortic Regurgitation).
-* **General**: Surgical scars (prior nephrectomy/transplant), dialysis fistulas/catheters.
+* **General**:
+	* Surgical scars (prior nephrectomy/transplant).
+	* Dialysis fistulas/catheters.
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -69,53 +80,67 @@
 ### Advanced Imaging & Genetics
 * **CT/MRI Abdomen**: For precise **Total Kidney Volume (TKV)** measurement, assessing complicated cysts (haemorrhagic vs infected), or suspected malignancy.
 * **Genetic Testing (Next-Gen Sequencing)**: Not routine. Indicated if:
-  * Equivocal imaging/no family history (de novo mutation).
-  * Pre-implantation genetic diagnosis (PGD) / family planning.
-  * Living related kidney donor evaluation.
+	* Equivocal imaging/no family history (de novo mutation).
+	* Pre-implantation genetic diagnosis (PGD) / family planning.
+	* Living related kidney donor evaluation.
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
 ### Acute Cyst Haemorrhage Protocol
-* **Conservative Rx**: Strict bed rest, aggressive oral/IV hydration (prevents obstructive cast formation), analgesia (paracetamol/opioids).
+* **Conservative Rx**:
+	* Strict bed rest.
+	* Aggressive oral/IV hydration (prevents obstructive cast formation).
+	* Analgesia (paracetamol/opioids).
 * *Avoid NSAIDs* (worsens renal function). Usually self-limiting within 2-7 days.
-* **Refractory haematuria**: Interventional radiology (IR) embolization or nephrectomy (last resort).
+* **Refractory haematuria**:
+	* Interventional radiology (IR) embolization.
+	* Nephrectomy (last resort).
 
 ### Acute Cyst Infection (囊腫感染) Protocol
 * **Pathogens**: Usually *E. coli* or *Klebsiella* (ascending UTI or bacteraemia).
 * **Antibiotic Selection (CRITICAL)**: Must use highly lipid-soluble drugs that penetrate cyst walls.
-  * **1st Line**: **Fluoroquinolones** (e.g., Ciprofloxacin) or **TMP-SMX** (Co-trimoxazole) for 2-4 weeks.
-  * *Note: Penicillins, cephalosporins, and aminoglycosides have poor cyst penetration.*
+	* **1st Line**: **Fluoroquinolones** (e.g., Ciprofloxacin) or **TMP-SMX** (Co-trimoxazole) for 2-4 weeks.
+	* *Note: Penicillins, cephalosporins, and aminoglycosides have poor cyst penetration.*
 * **Refractory/Large Cysts (>5cm)**: Percutaneous drainage via US/CT guidance.
 
 ### Acute Nephrolithiasis (Renal Stones) Protocol
-* **Rx**: Hydration, analgesia. Uric acid stones are common → alkalize urine (potassium citrate).
-* **Intervention**: ESWL or ureteroscopy for obstructing stones.
+* **Rx**:
+	* Hydration, analgesia.
+	* Uric acid stones are common → alkalize urine (potassium citrate).
+* **Intervention**:
+	* ESWL or ureteroscopy for obstructing stones.
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
 ### Hemodynamic & Renoprotective Pharmacotherapy
 * **Strict BP Control**: Prevents left ventricular hypertrophy and slows ESRD progression.
-  * **Target**: ≤ 130/80 mmHg (standard) or ≤ 110/75 mmHg (if age <50 and eGFR >60).
-  * **1st Line**: **ACE inhibitors or ARBs** (inhibits cyst-induced RAAS activation). 
-  * **2nd Line**: CCBs or Beta-blockers.
+	* **Target**: ≤ 130/80 mmHg (standard) or ≤ 110/75 mmHg (if age <50 and eGFR >60).
+	* **1st Line**: **ACE inhibitors or ARBs** (inhibits cyst-induced RAAS activation). 
+	* **2nd Line**: CCBs or Beta-blockers.
 
 ### Disease-Modifying Therapy: Tolvaptan (托伐普坦)
-* **Mechanism**: Selective **Vasopressin V2 Receptor Antagonist**. ↓ cAMP → ↓ cyst proliferation and fluid secretion.
+* **Mechanism**:
+	* Selective **Vasopressin V2 Receptor Antagonist**.
+	* ↓ cAMP → ↓ cyst proliferation and fluid secretion.
 * **Indications (HK HA Context)**: Named-patient basis for **rapid progressors** (high Mayo class, rapidly enlarging TKV, rapid eGFR decline).
 * **Requirements**: Must ensure extremely high daily water intake (aquaresis) to prevent dehydration.
 
 ### Lifestyle & Dietary Modifications
-* **Fluid Intake**: Drink >3L water daily (physiologically suppresses endogenous AVP/vasopressin).
-* **Diet**: Restrict dietary sodium (<2g/day) to aid BP control; moderate protein restriction.
-* **Physical Activity**: Avoid contact sports (rugby, martial arts) due to risk of cyst rupture.
+* **Fluid Intake**:
+	* Drink >3L water daily (physiologically suppresses endogenous AVP/vasopressin).
+* **Diet**:
+	* Restrict dietary sodium (<2g/day) to aid BP control;
+	* Moderate protein restriction.
+* **Physical Activity**:
+	* Avoid contact sports (rugby, martial arts) due to risk of cyst rupture.
 
 ### Intracranial Aneurysm Screening Protocol
 * **Routine screening (MRA Brain) is NOT recommended** for all ADPKD patients.
 * **Indications for MRA Screening**:
-  * +ve Family history of SAH or berry aneurysms.
-  * Previous personal history of aneurysm.
-  * High-risk occupations (e.g., airline pilots, bus drivers).
-  * Prior to major elective surgery (e.g., renal transplant).
+	* +ve Family history of SAH or berry aneurysms.
+	* Previous personal history of aneurysm.
+	* High-risk occupations (e.g., airline pilots, bus drivers).
+	* Prior to major elective surgery (e.g., renal transplant).
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
@@ -126,26 +151,40 @@
 
 ### PROPKD Score (Predicting Renal Outcomes in PKD)
 * **Components**: 
-  * Male sex (1 pt)
-  * Onset of HTN <35 years (2 pts)
-  * Urological event (haematuria/cyst infection) <35 years (2 pts)
-  * PKD2 mutation (0 pts), PKD1 non-truncating (2 pts), PKD1 truncating (4 pts).
+	* Male sex (1 pt)
+	* Onset of HTN <35 years (2 pts)
+	* Urological event (haematuria/cyst infection) <35 years (2 pts)
+	* PKD2 mutation (0 pts), PKD1 non-truncating (2 pts), PKD1 truncating (4 pts).
 * **Prognosis**: Low risk (0-3), Intermediate risk (4-6), High risk (7-11) for early ESRD.
 
 ## 9. Multi-System Complications (End-Organ Damage & Drug Adverse Effects)
 
 ### Renal & Hepatobiliary Complications
-* **Renal**: ESRD (requiring haemodialysis/peritoneal dialysis/transplant). ↑ risk of RCC is *not* clearly established, but diagnosis is delayed by cysts.
-* **Polycystic Liver Disease (PLD)**: Most common extra-renal manifestation. Massive hepatomegaly. Generally, liver function is preserved. More severe in females (estrogen-dependent growth).
+* **Renal**:
+	* ESRD (requiring haemodialysis/peritoneal dialysis/transplant).
+	* ↑ risk of RCC is *not* clearly established, but diagnosis is delayed by cysts.
+* **Polycystic Liver Disease (PLD)**:
+	* Most common extra-renal manifestation.
+	* Massive hepatomegaly.
+	* Generally, liver function is preserved.
+	* More severe in females (estrogen-dependent growth).
 
 ### Cardiovascular & Systemic Complications
 * **Neurological**: **Berry Aneurysms** in Circle of Willis → Rupture causes fatal SAH.
-* **Valvular**: Mitral Valve Prolapse (MVP) (up to 25%), Aortic Regurgitation (AR).
-* **Gastrointestinal**: Colonic diverticulosis (high rate of diverticulitis or perforation), severe abdominal wall hernias (incisional/inguinal).
+* **Valvular**:
+	* Mitral Valve Prolapse (MVP) (up to 25%).
+	* Aortic Regurgitation (AR).
+* **Gastrointestinal**:
+	* Colonic diverticulosis (high rate of diverticulitis or perforation).
+	* Severe abdominal wall hernias (incisional/inguinal).
 
 ### Drug Adverse Effects (Tolvaptan)
-* **Hepatotoxicity**: Idiosyncratic acute liver injury. Requires strict serial LFT monitoring (monthly for first 18 months).
-* **Aquaresis effects**: Massive polyuria, nocturia, thirst, hypernatremia (if fluid replacement is inadequate).
+* **Hepatotoxicity**:
+	* Idiosyncratic acute liver injury.
+	* Requires strict serial LFT monitoring (monthly for first 18 months).
+* **Aquaresis effects**:
+	* Massive polyuria, nocturia, thirst.
+	* Hypernatremia (if fluid replacement is inadequate).
 
 ## 10. Examiner's Pearls
 
