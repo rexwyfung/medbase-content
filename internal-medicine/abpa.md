@@ -135,7 +135,9 @@
 * **Refractory Lobar Collapse:** Hydration + physio + **nebulized 3–7% saline** (pre-dose SABA) → urgent **therapeutic bronchoscopy**
 
 ### Massive Hemoptysis Resuscitation
-* **Position:** **Bleeding-lung DOWN**; large-bore ETT (≥8.0 mm)
+* **Position:**
+	* **Bleeding-lung DOWN**;
+	* Large-bore ETT (≥8.0 mm)
 * **Resuscitate:** 2× IV, crossmatch, reverse anticoagulants, IV **Tranexamic acid** 1 g
 * **Definitive:** Urgent CT Angiography → **Bronchial Artery Embolization (BAE)**
 
@@ -166,10 +168,22 @@
 | **Posaconazole** | DR Tab: 300 mg BD load → **300 mg OD** | **TDM >0.7–1.0 mg/L** |
 
 ### Biologics, Inhaler Interactions & Lifestyle
-* **Biologics (Refractory):** **Omalizumab** (anti-IgE), **Dupilumab** (anti-IL-4Rα; ↓ plugs/IgE), **Mepolizumab/Benralizumab** (anti-IL-5/Rα), **Tezepelumab** (anti-TSLP)
-* **CRITICAL CYP3A4 Switch:** On **itraconazole** → **STOP Fluticasone/Budesonide** → switch to **Beclometasone** (prevents Cushing's/adrenal crisis!)
-* **Adjuncts:** Daily **ACBT** airway clearance; dehumidifier (**RH <50%**); stop smoking; **Influenza + Pneumococcal + COVID** vaccines
-* **Follow-Up:** **Total IgE Q6–8wk** → **Q3–6mo**; CXR at 4–8 wk; spirometry Q6–12mo
+* **Biologics (Refractory):**
+	* **Omalizumab** (anti-IgE).
+	* **Dupilumab** (anti-IL-4Rα; ↓ plugs/IgE).
+	* **Mepolizumab/Benralizumab** (anti-IL-5/Rα).
+	* **Tezepelumab** (anti-TSLP).
+* **CRITICAL CYP3A4 Switch:**
+	* On **itraconazole** → **STOP Fluticasone/Budesonide** → switch to **Beclometasone** (prevents Cushing's/adrenal crisis!)
+* **Adjuncts:**
+	* Daily **ACBT** airway clearance;
+	* Dehumidifier (**RH <50%**);
+	* Stop smoking;
+	* **Influenza + Pneumococcal + COVID** vaccines
+* **Follow-Up:**
+	* **Total IgE Q6–8wk** → **Q3–6mo**;
+	* CXR at 4–8 wk;
+	* Spirometry Q6–12mo
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
