@@ -14,9 +14,18 @@
 ## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiologies and Triggers of Asthma
-* **Host Factors**: Atopy (特應性) (genetic predisposition to produce IgE), obesity.
-* **Environmental Allergens**: House dust mites (Dermatophagoides pteronyssinus), animal dander, cockroach antigens, fungi.
-* **Occupational Sensitizers**: Isocyanates (paint sprayers), flour (baker's asthma), colophony (soldering).
+* **Host Factors**:
+	* Atopy (特應性) (genetic predisposition to produce IgE).
+	* Obesity.
+* **Environmental Allergens**:
+	* House dust mites (Dermatophagoides pteronyssinus).
+	* Animal dander.
+	* Cockroach antigens.
+	* Fungi.
+* **Occupational Sensitizers**:
+	* Isocyanates (paint sprayers).
+	* Flour (baker's asthma).
+	* Colophony (soldering).
 * **Common Triggers**: 
 	* **Viral URTI**: Rhinovirus, RSV.
 	* **Exercise**: Esp. in cold, dry air.
@@ -73,13 +82,13 @@
 ## 4. Differential Diagnoses & Discriminatory Features
 
 ### Differential Diagnoses for Asthma
-| Diagnosis | Key Discriminatory Features vs Asthma |
-| :--- | :--- |
-| **COPD (慢性阻塞性肺病)** | Older onset (>40y), significant smoking Hx, largely irreversible airflow limitation, progressive decline. |
-| **Cardiac Asthma (Heart Failure)** | Basal crepitations, elevated JVP, peripheral edema, orthopnea, prominent cardiomegaly. |
-| **Bronchiectasis (支氣管擴張)** | Chronic daily copious purulent sputum, coarse pan-inspiratory crepitations, clubbing (杵狀指). |
-| **Vocal Cord Dysfunction** | Inspiratory stridor rather than expiratory wheeze, poor response to bronchodilators, throat tightness. |
-| **Mechanical Obstruction (Tumor/Foreign Body)** | Monophonic (single pitch) localized wheeze, sudden onset if foreign body (children/elderly). |
+| Diagnosis                                       | Key Discriminatory Features vs Asthma                                                                     |
+| :---------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| **COPD (慢性阻塞性肺病)**                              | Older onset (>40y), significant smoking Hx, largely irreversible airflow limitation, progressive decline. |
+| **Cardiac Asthma (Heart Failure)**              | Basal crepitations, elevated JVP, peripheral edema, orthopnea, prominent cardiomegaly.                    |
+| **Bronchiectasis (支氣管擴張)**                      | Chronic daily copious purulent sputum, coarse pan-inspiratory crepitations, clubbing (杵狀指).               |
+| **Vocal Cord Dysfunction**                      | Inspiratory stridor rather than expiratory wheeze, poor response to bronchodilators, throat tightness.    |
+| **Mechanical Obstruction (Tumor/Foreign Body)** | Monophonic (single pitch) localized wheeze, sudden onset if foreign body (children/elderly).              |
 
 ## 5. Tiered Investigations (Bedside, Bloods, Imaging, Biopsy & Diagnostic Criteria)
 

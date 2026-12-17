@@ -195,7 +195,7 @@
 	* Actrapid 0.1 units/kg/hr.
 	* DO NOT stop until ketonemia clears (blood ketones <0.6 mmol/L or pH >7.3).
 * **Step 4: Glucose Management:**
-	* When CBG drops <14.0 mmol/L, start IV 10% Dextrose concurrently with insulin to prevent hypoglycemia while clearing ketones.
+	* When CBG drops <14.0 mmol/L, start IV 5% Dextrose concurrently with insulin to prevent hypoglycemia while clearing ketones.
 
 ### Hyperosmolar Hyperglycemic State (HHS) Management Protocol
 * **Core Principle:**

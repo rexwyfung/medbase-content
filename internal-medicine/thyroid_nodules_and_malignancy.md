@@ -8,13 +8,13 @@
 
 ### Etiologies of Thyroid Nodules
 * **Benign (90-95%):**
-  * **Multinodular Goiter (多結節性甲狀腺腫):** Colloid nodules, hyperplastic nodules.
-  * **Follicular Adenoma:** Benign neoplasm.
-  * **Thyroid Cysts:** Fluid-filled, often resulting from degenerating adenomas.
-  * **Inflammatory:** Hashimoto's thyroiditis (focal nodule), Subacute thyroiditis.
+	* **Multinodular Goiter (多結節性甲狀腺腫):** Colloid nodules, hyperplastic nodules.
+	* **Follicular Adenoma:** Benign neoplasm.
+	* **Thyroid Cysts:** Fluid-filled, often resulting from degenerating adenomas.
+	* **Inflammatory:** Hashimoto's thyroiditis (focal nodule), Subacute thyroiditis.
 * **Malignant (5-10%):**
-  * **Primary:** Papillary, Follicular, Medullary, Anaplastic carcinomas.
-  * **Secondary:** Lymphoma, Metastasis (e.g., renal cell carcinoma, breast).
+	* **Primary:** Papillary, Follicular, Medullary, Anaplastic carcinomas.
+	* **Secondary:** Lymphoma, Metastasis (e.g., renal cell carcinoma, breast).
 
 ### Epidemiology of Thyroid Malignancy in Hong Kong
 * **Prevalence:** 10th most common cancer in HK; highest incidence among young females.
@@ -122,6 +122,7 @@
 ### Fine Needle Aspiration (FNA) & Bethesda System
 * **Indication:** Driven by US characteristics (TIRADS) and size (typically ≥1cm solid, or abnormal lymph nodes).
 * **Bethesda System for Reporting Thyroid Cytopathology:**
+
 | Category | Description | Malignancy Risk | Next Action |
 | :--- | :--- | :--- | :--- |
 | **I** | Non-diagnostic / Unsatisfactory | 5-10% | Repeat FNA with US guidance |

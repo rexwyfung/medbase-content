@@ -1,13 +1,23 @@
 # Leukaemia & Myeloid Neoplasms (白血病及骨髓增生性腫瘤)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Definitions of Leukaemia & Myeloid Neoplasms
 * **Leukaemia (白血病):** Malignant clonal proliferation of hematopoietic stem cells in the bone marrow (BM), spilling into peripheral blood.
-  * **Acute:** Block in differentiation → rapid accumulation of immature blasts.
-  * **Chronic:** Uncontrolled proliferation of mature/maturing cells.
+	* **Acute:** Block in differentiation → rapid accumulation of immature blasts.
+	* **Chronic:** Uncontrolled proliferation of mature/maturing cells.
 * **Myeloproliferative Neoplasms (MPNs) (骨髓增生性腫瘤):** Clonal stem cell disorders → overproduction of mature myeloid cells (erythrocytes, leukocytes, platelets) independently of normal cytokine regulation.
 * **Myelodysplastic Syndromes (MDS) (骨髓發育不良症候群):** Clonal stem cell disorders → ineffective hematopoiesis, morphological dysplasia, cytopenias, and high risk of Acute Myeloid Leukaemia (AML) transformation.
+
+### Local Epidemiology in Hong Kong
+* **Overall Leukaemia:** Top 10 incidence and cancer deaths in HK Hospital Authority (HA) registry.
+* **AML:** Most common acute leukaemia in adults (median age ~65).
+* **ALL:** Most common malignancy in childhood (peak 2-5 years).
+* **CML/CLL:**
+	* Less common in Asian populations compared to Caucasians;
+	* CLL is relatively rare in HK but increasing.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### Etiologies and Risk Factors for Haematological Malignancies
 * **Radiation:** Prior radiotherapy, nuclear accidents (strongly linked to AML, CML).
@@ -15,18 +25,10 @@
 * **Genetic Syndromes:** Down Syndrome (Trisomy 21) → markedly ↑ risk of ALL and acute megakaryoblastic leukaemia (AML M7).
 * **Pre-existing BM Disorders:** MPN, MDS, Aplastic Anaemia (AA) → transformation to AML.
 
-### Local Epidemiology in Hong Kong
-* **Overall Leukaemia:** Top 10 incidence and cancer deaths in HK Hospital Authority (HA) registry.
-* **AML:** Most common acute leukaemia in adults (median age ~65).
-* **ALL:** Most common malignancy in childhood (peak 2-5 years).
-* **CML/CLL:** Less common in Asian populations compared to Caucasians; CLL is relatively rare in HK but increasing.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
-
 ### Pathophysiology of Acute Myeloid Leukaemia (AML) & ALL
 * **Two-Hit Hypothesis:**
-  * **Hit 1 (Proliferation):** Mutations in tyrosine kinases (e.g., FLT3, c-KIT) → ligand-independent cell survival and division.
-  * **Hit 2 (Differentiation block):** Mutations in transcription factors (e.g., RUNX1, CEBPA) → arrest of maturation at blast stage.
+	* **Hit 1 (Proliferation):** Mutations in tyrosine kinases (e.g., FLT3, c-KIT) → ligand-independent cell survival and division.
+	* **Hit 2 (Differentiation block):** Mutations in transcription factors (e.g., RUNX1, CEBPA) → arrest of maturation at blast stage.
 * **Result:** Blasts pack BM space → marrow failure (anemia, neutropenia, thrombocytopenia) and tissue infiltration.
 
 ### Molecular Mechanism of Acute Promyelocytic Leukaemia (APL)
