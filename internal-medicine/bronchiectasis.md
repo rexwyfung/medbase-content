@@ -63,8 +63,14 @@
 * **Cardinal Symptom:** Chronic, daily productive cough with copious, purulent sputum (often >50ml/day).
 * **Sputum Characteristics:** May separate into 3 layers upon standing (froth, saliva, purulent sediment).
 * **Hemoptysis (喀血):** Ranging from blood-streaking to massive, life-threatening hemorrhage.
-* **Respiratory symptoms:** Exertional dyspnea, wheezing, pleuritic chest pain.
-* **Systemic symptoms:** Chronic fatigue, weight loss, low-grade fever.
+* **Respiratory symptoms:**
+	* Exertional dyspnea.
+	* Wheezing.
+	* Pleuritic chest pain.
+* **Systemic symptoms:**
+	* Chronic fatigue.
+	* Weight loss.
+	* Low-grade fever.
 ![image|200](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/4c6bd052f0904e6d72211003a457fef3.png)
 
 ### Targeted Past Medical History
@@ -112,10 +118,15 @@
 * **ECG:** Check for Right Ventricular Hypertrophy (RVH) (p-pulmonale, right axis deviation) if cor pulmonale suspected.
 
 ### Blood Investigations
-* **Baseline:** CBC (↑WBC in exacerbation, ↑Eosinophils in ABPA), CRP/ESR.
+* **Baseline:*
+	* CBC (↑WBC in exacerbation, ↑Eosinophils in ABPA).
+	* CRP/ESR.
 * **Immunology Screen:** Immunoglobulins (IgG, IgA, IgM) to exclude CVID.
-* **ABPA Screen:** Total IgE, Aspergillus-specific IgE & IgG (precipitins).
-* **Autoimmune Screen:** Rheumatoid Factor (RF), anti-CCP, ANA, ANCA (if vasculitis suspected).
+* **ABPA Screen:**
+	* Total IgE.
+	* Aspergillus-specific IgE & IgG (precipitins).
+* **Autoimmune Screen:**
+	* Rheumatoid Factor (RF), anti-CCP, ANA, ANCA (if vasculitis suspected).
 * **Genetic:** Alpha-1 antitrypsin level.
 
 ### Imaging & Diagnostic Criteria
@@ -171,7 +182,9 @@
 * **Duration:** Typically 14 days (longer than standard pneumonia).
 
 ### Management of Massive Hemoptysis (Medical Emergency)
-* **Resuscitation:** ABCDE approach, large-bore IV access, group & save, correct coagulopathy.
+* **Resuscitation:**
+	* ABCDE approach.
+	* Large-bore IV access, group & save, correct coagulopathy.
 * **Positioning:** Patient positioned in lateral decubitus with the **bleeding lung DOWN** (dependent) to protect the healthy lung from blood aspiration.
 * **Interventions:**
 	1. Bronchial Artery Embolization (BAE) via Interventional Radiology (first-line definitive Tx).

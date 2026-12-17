@@ -9,10 +9,10 @@
 
 ### Major Etiologies of Chronic Tubulointerstitial Nephritis
 * **Drugs/Toxins**:
-  * **Analgesic Nephropathy (止痛藥腎病)**: Chronic NSAID/paracetamol/aspirin abuse.
-  * **Lithium (鋰)**: Chronic bipolar disorder (躁鬱症) treatment.
-  * **Heavy Metals**: Lead (鉛) (occupational, moonshine), Cadmium (鎘).
-  * Calcineurin Inhibitors (CNIs): Cyclosporine, Tacrolimus.
+	* **Analgesic Nephropathy (止痛藥腎病)**: Chronic NSAID/paracetamol/aspirin abuse.
+	* **Lithium (鋰)**: Chronic bipolar disorder (躁鬱症) treatment.
+	* **Heavy Metals**: Lead (鉛) (occupational, moonshine), Cadmium (鎘).
+	* Calcineurin Inhibitors (CNIs): Cyclosporine, Tacrolimus.
 * **Chinese Herbal Nephropathy (CHN) (中草藥腎病)**: Aristolochic acid (馬兜鈴酸) ingestion.
 * **Immunologic/Systemic**: Sjögren’s Syndrome (乾燥綜合症), SLE, Sarcoidosis, IgG4-related disease.
 * **Metabolic**: Chronic hyperuricemia, Hypercalcemia, Hypokalemia, Oxalosis.
