@@ -105,7 +105,7 @@
 
 ### Sputum, Imaging & Biopsy Findings in ABPA
 * **Sputum:**
-	* Septate hyphae (45°), **Charcot-Leyden crystals**, .
+	* Septate hyphae (45°), **Charcot-Leyden crystals**.
 	* 3× AFB + GeneXpert** (exclude TB!), fungal/bacterial culture
 * **CXR:**
 	* Fleeting infiltrates.
@@ -114,8 +114,10 @@
 	* Apical fibrosis
 * **HRCT (Gold Standard):**
 	* **Central Bronchiectasis (中央型支氣管擴張)** (inner 2/3, signet-ring)
-* **High-Attenuation Mucus (HAM, 高密度黏液 >70 HU vs paraspinal muscle)** — **PATHOGNOMONIC**
+	* **High-Attenuation Mucus (HAM, 高密度黏液 >70 HU vs paraspinal muscle)** — **PATHOGNOMONIC**
 * **Biopsy (Rarely Needed):** Allergic mucin + bronchocentric granulomatosis + eosinophilic pneumonia (**NO tissue/vascular invasion**)
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/5aa912291bb212e4b6abe08727cf0740.png)
+
 
 ### Revised ISHAM-ABPA Diagnostic Criteria
 
@@ -131,20 +133,29 @@
 * **O2:** Target **SpO2 94–98%** (88–92% if CO2 retainer)
 * **Bronchodilators:** Neb **Salbutamol** 2.5–5 mg + **Ipratropium** 0.5 mg
 * **Steroid Rescue:** PO **Prednisolone** 40–50 mg STAT (or IV **Hydrocortisone** 100 mg Q6H) ± IV **MgSO4** 2 g
-* **Ventilation (if failing):** Low RR (10–14), **I:E 1:4–1:5** (avoid auto-PEEP), permissive hypercapnia
+* **Ventilation (if failing):**
+	* Low RR (10–14).
+	* **I:E 1:4–1:5** (avoid auto-PEEP).
+	* Permissive hypercapnia
 * **Refractory Lobar Collapse:** Hydration + physio + **nebulized 3–7% saline** (pre-dose SABA) → urgent **therapeutic bronchoscopy**
 
 ### Massive Hemoptysis Resuscitation
 * **Position:**
 	* **Bleeding-lung DOWN**;
 	* Large-bore ETT (≥8.0 mm)
-* **Resuscitate:** 2× IV, crossmatch, reverse anticoagulants, IV **Tranexamic acid** 1 g
-* **Definitive:** Urgent CT Angiography → **Bronchial Artery Embolization (BAE)**
+* **Resuscitate:**
+	* 2× IV, crossmatch.
+	* Reverse anticoagulants.
+	* IV **Tranexamic acid** 1 g.
+* **Definitive:**
+	* Urgent CT Angiography → **Bronchial Artery Embolization (BAE)**
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
 ### Mandatory HK Prophylaxis Before Systemic Steroids
-* **HBV:** **HBsAg+** → **Entecavir** 0.5 mg OD (or Tenofovir) before steroid; **anti-HBc+** → monitor ALT/DNA
+* **HBV:**
+	* **HBsAg+** → **Entecavir** 0.5 mg OD (or Tenofovir) before steroid;
+	* **Anti-HBc+** → monitor ALT/DNA
 * **TB:** Confirm -ve **CXR + 3× AFB**
 * **Bone:** **Ca 1000 mg + Vit D3 800 IU** + DEXA ± **Alendronate**
 * **GI:** **PPI** *(avoid w/ itraconazole capsules!)*
@@ -224,9 +235,17 @@
 	* **AFRS** (nasal polyps/sinusitis)
 
 ### Drug Complications
-* **Prednisolone: **DM**, **Osteoporosis (骨質疏鬆)**, **Cushing's**, **Adrenal Suppression**, cataracts, **TB/HBV reactivation**
-* **Itraconazole:** **Hepatotoxicity**, **HF exacerbation** (neg inotrope), CYP3A4 → **inhaled steroid Cushing's**
-* **Voriconazole:** **Photopsia/visual shift**, **phototoxicity → skin SCC**, hepatotoxicity, ↑ QTc, periostitis
+* **Prednisolone: DM**, **Osteoporosis (骨質疏鬆)**, **Cushing's**, **Adrenal Suppression**, cataracts, **TB/HBV reactivation**
+* **Itraconazole:**
+	* **Hepatotoxicity**.
+	* **HF exacerbation** (neg inotrope).
+	* CYP3A4 → **inhaled steroid Cushing's**
+* **Voriconazole:**
+	* **Photopsia/visual shift**
+	* **Phototoxicity → skin SCC**
+	* Hepatotoxicity
+	* ↑ QTc
+	* Periostitis
 * **Biologics:**
 	* **Omalizumab** → anaphylaxis;
 	* **Dupilumab** → transient ↑ eosinophils (unmask **EGPA**), conjunctivitis
