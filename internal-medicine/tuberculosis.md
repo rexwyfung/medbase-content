@@ -26,6 +26,7 @@
 * **Intracellular Survival**: MTB cord factor (Trehalose dimycolate) inhibits phagosome-lysosome fusion → unopposed intracellular bacillary replication.
 * **Ghon Focus**: Localized granulomatous inflammation in mid/lower lung zones.
 * **Ghon Complex**: Ghon focus + ipsilateral hilar lymphadenopathy.
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/f0f9f7e799bab7572b49dc61a5f61bdc.png)
 
 ### Host Immune Response and Granuloma Formation
 * **Type IV Hypersensitivity (Type 4 超敏反應)**: Develops 2-4 wks post-infection.
@@ -33,11 +34,13 @@
 * **Epithelioid Macrophages**: Activated macrophages transform into epithelioid cells & fuse into Langhans giant cells.
 * **Caseous Necrosis (乾酪性壞死)**: Central acellular lipid-rich necrotic core restricts mycobacterial growth (hypoxic/acidic environment). 
 * **Latent TB Infection (LTBI) (潛伏性結核感染)**: Fibrotic encapsulation of caseating granulomas with viable dormant bacilli.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/029cac27607bb9bd53426e7ff5ca1be3.png)
 
 ### Reactivation Tuberculosis (Post-Primary TB)
 * **Trigger**: Waning cellular immunity (HIV, DM, Anti-TNF-α biologics, senescence, malnutrition).
 * **Localization**: Apical and posterior segments of upper lobes (highest V/Q ratio → highest pO2 favors aerobic MTB growth).
 * **Cavitation (空洞形成)**: Liquefaction of caseous center → ruptures into bronchi → massive airborne dissemination & highly infectious sputum.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/dc549930c592121ea466f29a17b7840e.png)
 
 ## 3. Clinical Assessment (Detailed History & System-Specific Physical Signs ONLY)
 
@@ -46,9 +49,9 @@
 * **Sputum**: Initially dry → progresses to mucopurulent.
 * **Hemoptysis (咯血)**: Blood-streaked sputum to massive volume.
 * **B-Symptoms**:
-  * **Night sweats (盜汗)** (drenching, requiring change of clothes).
-  * **Fever** (low-grade, classically afternoon/evening spikes).
-  * **Weight loss (體重下降)** (unintentional).
+	* **Night sweats (盜汗)** (drenching, requiring change of clothes).
+	* **Fever** (low-grade, classically afternoon/evening spikes).
+	* **Weight loss (體重下降)** (unintentional).
 * **Pleuritic Chest Pain**: If pleural extension occurs.
 
 ### Extrapulmonary TB History
@@ -56,6 +59,7 @@
 * **Genitourinary TB**: Sterile pyuria, hematuria, frequency, pelvic pain.
 * **TB Meningitis**: Subacute insidious headache, photophobia, confusion, cranial nerve palsies (CN VI).
 * **Skeletal TB (Pott's Disease) (波特氏病)**: Chronic back pain, lower limb weakness/paresthesia (spinal cord compression).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/db0d262b6e70ae8fbc18be07ed6d4222.png)
 
 ### General Physical Examination
 * **Cachexia (惡病質)**: Muscle wasting, hollow cheeks.
@@ -66,17 +70,18 @@
 * **Inspection**: Asymmetrical chest expansion, apical indrawing.
 * **Palpation**: Tracheal deviation (towards fibrotic side).
 * **Percussion**: 
-  * **Stony dullness**: Concurrent TB pleural effusion.
-  * **Dullness**: Apical consolidation/fibrosis.
+	* **Stony dullness**: Concurrent TB pleural effusion.
+	* **Dullness**: Apical consolidation/fibrosis.
 * **Auscultation**: 
-  * **Post-tussive apical crepitations/crackles (肺尖爆裂音)** (classic sign).
-  * **Amphoric/Bronchial breathing**: Over large apical cavities.
-  * **↓ Breath sounds**: Over effusions.
+	* **Post-tussive apical crepitations/crackles (肺尖爆裂音)** (classic sign).
+	* **Amphoric/Bronchial breathing**: Over large apical cavities.
+	* **↓ Breath sounds**: Over effusions.
 
 ### Extrapulmonary Signs
 * **Lymph Nodes**: Matted, firm, non-tender cervical/supraclavicular lymphadenopathy (colloquially 'cold abscess' if fluctuant).
 * **Spine**: Gibbus deformity (acute kyphosis) localized to thoracolumbar junction.
 * **Ocular**: Choroidal tubercles on fundoscopy (pathognomonic for miliary TB).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/fa6fdd3ea8bf49deea3e8ef169a4fd2f.png)
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -95,41 +100,46 @@
 ### Bedside Investigations
 * **SpO2 & Vital Signs**: Assess respiratory failure, pyrexia.
 * **Tuberculin Skin Test (TST) / Mantoux Test (結核菌素皮試)**: 
-  * Intradermal injection of PPD (Purified Protein Derivative).
-  * Reads induration (not erythema) at 48-72 hrs.
-  * +ve result implies delayed hypersensitivity (does not distinguish LTBI vs Active TB vs prior BCG).
+	* Intradermal injection of PPD (Purified Protein Derivative).
+	* Reads induration (not erythema) at 48-72 hrs.
+	* +ve result implies delayed hypersensitivity (does not distinguish LTBI vs Active TB vs prior BCG).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/cd6245da3aeadbeb08fc3731672b4660.png)
 
 ### Blood Investigations
 * **Interferon-Gamma Release Assay (IGRA) / QuantiFERON-TB Gold**: 
-  * Measures IFN-γ released by sensitized T-cells exposed to specific MTB antigens (ESAT-6, CFP-10).
-  * Unaffected by prior BCG vaccination (highly specific for MTB infection).
+	* Measures IFN-γ released by sensitized T-cells exposed to specific MTBantigens (ESAT-6, CFP-10).
+	* Unafected by prior BCG vaccination (highly specific for MTB infection).
 * **HIV Serology (CRITICAL)**: Mandatory for ALL suspected/confirmed TB cases in HK.
 * **Fasting Glucose/HbA1c**: Screen for undiagnosed DM (major risk factor).
 * **Baseline LFT / RFT**: Mandatory before initiating hepatotoxic anti-TB drugs.
 
 ### Microbiological & Molecular Diagnostics (Sputum)
 * **Induction**: Early morning deep cough sputum x3 consecutive days. 
-* **Smear Microscopy**: Ziehl-Neelsen (ZN) stain or Auramine-Rhodamine fluorescence for Acid-Fast Bacilli (AFB). Rapid but low sensitivity; does not differentiate MTB from NTM.
+* **Smear Microscopy**:
+	* Ziehl-Neelsen (ZN) stain or Auramine-Rhodamine fluorescence for Acid-Fast Bacilli (AFB).
+	* Rapid but low sensitivity; does not differentiate MTB from NTM.
 * **Xpert MTB/RIF (GeneXpert) (快速核酸擴增試驗)**: 
-  * Nucleic Acid Amplification Test (NAAT).
-  * Rapidly confirms MTB presence AND detects *rpoB* gene mutation (Rifampicin resistance) within 2 hrs.
+	* Nucleic Acid Amplification Test (NAAT).
+	* Rapidly confirms MTB presence AND detects *rpoB* gene mutation (Rifampicin resistance) within 2 hrs.
 * **Mycobacterial Culture**: 
-  * **Solid**: Lowenstein-Jensen (LJ) medium (takes 4-8 weeks).
-  * **Liquid**: MGIT (Mycobacteria Growth Indicator Tube) (takes 1-3 weeks).
-  * **Gold standard** for definitive diagnosis and phenotypic drug susceptibility testing (DST).
+	* **Solid**: Lowenstein-Jensen (LJ) medium (takes 4-8 weeks).
+	* **Liquid**: MGIT (Mycobacteria Growth Indicator Tube) (takes 1-3 weeks).
+	* **Gold standard** for definitive diagnosis and phenotypic drug susceptibility testing (DST).
 
 ### Radiological Imaging
 * **Chest X-Ray (CXR) (胸部X光)**:
-  * **Primary TB**: Hilar adenopathy, Ghon focus, lower/mid-zone infiltrates.
-  * **Reactivation TB**: Upper lobe fibrocavitary changes, apical volume loss.
-  * **Miliary TB (粟粒性結核)**: Diffuse 1-2mm uniform nodular shadowing (millet seeds) throughout both lung fields.
+	* **Primary TB**: Hilar adenopathy, Ghon focus, lower/mid-zone infiltrates.
+	* **Reactivation TB**: Upper lobe fibrocavitary changes, apical volume loss.
+	* **Miliary TB (粟粒性結核)**: Diffuse 1-2mm uniform nodular shadowing (millet seeds) throughout both lung fields.
 * **High-Resolution CT (HRCT) Thorax**: 'Tree-in-bud' nodules (endobronchial spread), highly sensitive for occult cavities or mediastinal lymphadenopathy.
+![image](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/dcdfbcf905f39dd2db171071ae8d2b75.png)
 
 ### Invasive Procedures & Biopsy
 * **Bronchoscopy (支氣管鏡檢查)**: Bronchoalveolar lavage (BAL) if patient cannot produce sputum or smear-negative but high clinical suspicion.
 * **Pleural/Lymph Node Biopsy**: 
-  * Histology: Caseating granulomas, Langhans giant cells, epithelioid histiocytes.
-  * Pleural fluid analysis: Exudate, lymphocyte-predominant, very high Adenosine Deaminase (ADA) (>40 U/L).
+	* Histology: Caseating granulomas, Langhans giant cells, epithelioid histiocytes.
+	* Pleural fluid analysis: Exudate, lymphocyte-predominant, very high Adenosine Deaminase (ADA) (>40 U/L).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/1c67987b3cc2860a2b2edcd91a9e8f4d.png)
 
 ### Diagnostic Criteria for Active Pulmonary TB
 * **Microbiological (+ve TB)**: Culture positive for MTBC OR Smear +ve with +ve MTB NAAT.
@@ -138,11 +148,19 @@
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
 
 ### Massive Hemoptysis (>600 mL/24h) Management (大咯血處理)
-* **Airway/Breathing**: Endotracheal intubation with large-bore tube if airway compromised. Double-lumen tube to isolate bleeding lung if necessary.
+* **Airway/Breathing**:
+	* Endotracheal intubation with large-bore tube if airway compromised.
+	* Double-lumen tube to isolate bleeding lung if necessary.
 * **Positioning**: Place patient in lateral decubitus position with bleeding side DOWN (prevents blood spillage into healthy lung).
-* **Hemodynamic Resuscitation**: Large bore IV access, cross-match blood, massive transfusion protocol.
-* **Bronchoscopy**: Rigid bronchoscopy for cold saline lavage, topical adrenaline, or balloon tamponade.
-* **Definitive Rx**: Urgent Bronchial Artery Embolization (BAE) via Interventional Radiology. Surgical lobectomy as last resort.
+* **Hemodynamic Resuscitation**:
+	* Large bore IV access.
+	* Cross-match blood.
+	* Massive transfusion protocol.
+* **Bronchoscopy**:
+	* Rigid bronchoscopy for cold saline lavage, topical adrenaline, or balloon tamponade.
+* **Definitive Rx**:
+	* Urgent Bronchial Artery Embolization (BAE) via Interventional Radiology.
+	* Surgical lobectomy as last resort.
 
 ### Spontaneous Pneumothorax (Ruptured Cavity)
 * **Decompression**: Urgent insertion of wide-bore intercostal chest drain (underwater seal). 
@@ -159,8 +177,8 @@
 ### Core Principles of Anti-TB Pharmacotherapy
 * **DOTS (Directly Observed Treatment, Short-course)**: Mandatory supervised pill swallowing at DH chest clinics to ensure compliance and prevent MDR-TB.
 * **First-Line Regimen (Standard 6-Month Course)**:
-  * **Intensive Phase (Initial 2 months)**: HRZE (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol).
-  * **Continuation Phase (Subsequent 4 months)**: HR (Isoniazid, Rifampicin).
+	* **Intensive Phase (Initial 2 months)**: HRZE (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol).
+	* **Continuation Phase (Subsequent 4 months)**: HR (Isoniazid, Rifampicin).
 * **Extended Duration**: Prolonged to 9-12 months for TB Meningitis, CNS TB, Bone/Joint TB.
 
 ### First-Line Anti-TB Pharmacology & Monitoring
@@ -172,20 +190,34 @@
 | **Ethambutol (E)** (乙胺丁醇) | Inhibits arabinosyl transferase (Bacteriostatic) | Renally cleared (require dose adjustment in CKD). Avoid in young children (cannot report visual changes). |
 
 ### Management of Latent TB Infection (LTBI)
-* **Indications in HK**: Close contacts (<35 yrs), HIV+ve, Pre-Biologics/Anti-TNF therapy, Pre-transplant, Silicosis.
+* **Indications in HK**:
+	* Close contacts (<35 yrs).
+	* HIV+ve.
+	* Pre-Biologics/Anti-TNF therapy.
+	* Pre-transplant.
+	* Silicosis.
 * **Regimen Options**:
-  * **3HP**: Isoniazid (H) + Rifapentine (P) weekly for 12 weeks (3 months). Directly observed.
-  * **6H**: Isoniazid daily for 6 months.
+	* **3HP**: Isoniazid (H) + Rifapentine (P) weekly for 12 weeks (3 months). Directly observed.
+	* **6H**: Isoniazid daily for 6 months.
 
 ### Management of MDR-TB and NTM
 * **MDR-TB (Multi-Drug Resistant TB)**: Resistant to at least Isoniazid and Rifampicin.
-  * **Algorithm**: Stop HR. Consult microbiologist/TB specialist. Use Bedaquiline, Linezolid, Fluoroquinolones (Levofloxacin/Moxifloxacin), Clofazimine, Cycloserine. Requires minimum 9-18 months therapy.
+	* **Algorithm**:
+		* Stop HR.
+		* Consult microbiologist/TB specialist.
+		* Use Bedaquiline, Linezolid, Fluoroquinolones (Levofloxacin/Moxifloxacin), Clofazimine, Cycloserine.
+		* Requires minimum 9-18 months therapy.
 * **MAC (Mycobacterium avium complex) Lung Disease**:
-  * **Algorithm**: Macrolide (Clarithromycin/Azithromycin) + Rifampicin/Rifabutin + Ethambutol. Treat until culture negative for 12 months (often ~18 months total).
+	* **Algorithm**:
+		* Macrolide (Clarithromycin/Azithromycin) + Rifampicin/Rifabutin + Ethambutol.
+		* Treat until culture negative for 12 months (often ~18 months total).
 
 ### Infection Control & Lifestyle
-* **Isolation**: Airborne infection isolation room (negative pressure) upon admission. N95 respirators for all staff.
-* **De-isolation criteria**: Minimum 2 weeks of compliant appropriate therapy AND 3 consecutive negative morning AFB smears.
+* **Isolation**:
+	* Airborne infection isolation room (negative pressure) upon admission.
+	* N95 respirators for all staff.
+* **De-isolation criteria**:
+	* Minimum 2 weeks of compliant appropriate therapy AND 3 consecutive negative morning AFB smears.
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
@@ -205,7 +237,10 @@
 
 ### Structural & Pulmonary Complications
 * **Post-TB Bronchiectasis**: Chronic suppuration and recurrent hemoptysis in fibrotic destroyed lobes.
-* **Aspergilloma (Fungus Ball)**: *Aspergillus* colonizes healed TB cavities. Presents as severe intermittent hemoptysis. CXR shows 'Monod sign' (air crescent).
+* **Aspergilloma (Fungus Ball)**:
+	* *Aspergillus* colonizes healed TB cavities.
+	* Presents as severe intermittent hemoptysis.
+	* CXR shows 'Monod sign' (air crescent).
 * **Cor Pulmonale**: Right heart failure secondary to extensive fibrotic lung destruction causing pulmonary hypertension.
 * **Empyema Thoracis**: Purulent pleural effusion requiring prolonged drainage.
 
@@ -216,7 +251,9 @@
 ### Anti-TB Drug Adverse Effects (Toxicity Profile)
 * **Hepatotoxicity (Drug-Induced Liver Injury - DILI)**: 
 	* Triggered by Z > H > R. 
-	* **Action**: Stop all HRZ if ALT >3x upper limit of normal (with symptoms) OR >5x ULN (without symptoms). Reintroduce sequentially once normalized.
+	* **Action**:
+		* Stop all HRZ if ALT >3x upper limit of normal (with symptoms) OR >5x ULN (without symptoms).
+		* Reintroduce sequentially once normalized.
 * **Isoniazid (H) Specific**:
 	* Peripheral sensory neuropathy (glove & stocking).
 	* Lupus-like syndrome (Anti-histone Ab +ve).

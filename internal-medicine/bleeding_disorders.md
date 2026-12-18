@@ -7,6 +7,12 @@
 * **Secondary Hemostasis (次級止血)**: Defect in coagulation cascade preventing stable fibrin clot formation (coagulation factor deficiencies/inhibitors)
 * **Microangiopathic Hemolytic Anemia (MAHA, 微血管病性溶血性貧血)**: Syndromes with microthrombi causing consumptive thrombocytopenia and RBC shearing [e.g., TTP, HUS, DIC]
 
+### Local Epidemiology in Hong Kong
+* **Hemophilia**: ~250-300 patients managed under Hong Kong Hospital Authority (HA) specialized hemophilia centers (e.g., PWH, QMH)
+* **ITP**: High prevalence of secondary ITP linked to endemic HBV/HCV and rheumatological diseases in Southern Chinese populations
+
+## 2. Systemic Pathophysiology & Molecular Mechanisms
+
 ### Etiologies of Immune & Consumptive Thrombocytopenias
 * **Immune Thrombocytopenia (ITP, 免疫性血小板減少症)**: Primary (idiopathic) or Secondary (SLE, HIV, HCV, H. pylori, CLL)
 * **Thrombotic Thrombocytopenic Purpura (TTP, 血栓性血小板減少性紫癜)**: Acquired autoantibody or inherited (Upshaw-Schulman)
@@ -16,18 +22,12 @@
 
 ### Etiologies of Coagulation Factor Deficiencies
 * **Inherited**:
-* **Hemophilia A (甲型血友病)**: Factor VIII deficiency (X-linked recessive)
-* **Hemophilia B (乙型血友病)**: Factor IX deficiency (X-linked recessive)
-* **Von Willebrand Disease (vWD, 血管性血友病)**: Most common inherited bleeding disorder (Autosomal dominant/recessive)
+	* **Hemophilia A (甲型血友病)**: Factor VIII deficiency (X-linked recessive)
+	* **Hemophilia B (乙型血友病)**: Factor IX deficiency (X-linked recessive)
+	* **Von Willebrand Disease (vWD, 血管性血友病)**: Most common inherited bleeding disorder (Autosomal dominant/recessive)
 * **Acquired**:
-* **Liver Cirrhosis (肝硬化)**: ↓ synthesis of all factors except VIII and vWF
-* **Vitamin K Deficiency**: Malabsorption, malnutrition, biliary obstruction (affects II, VII, IX, X, Protein C/S)
-
-### Local Epidemiology in Hong Kong
-* **Hemophilia**: ~250-300 patients managed under Hong Kong Hospital Authority (HA) specialized hemophilia centers (e.g., PWH, QMH)
-* **ITP**: High prevalence of secondary ITP linked to endemic HBV/HCV and rheumatological diseases in Southern Chinese populations
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+	* **Liver Cirrhosis (肝硬化)**: ↓ synthesis of all factors except VIII and vWF
+	* **Vitamin K Deficiency**: Malabsorption, malnutrition, biliary obstruction (affects II, VII, IX, X, Protein C/S)
 
 ### Pathophysiology of Immune Thrombocytopenia (ITP)
 * **IgG Autoantibodies**: Target platelet surface glycoproteins (mostly GpIIb/IIIa or GpIb/IX)

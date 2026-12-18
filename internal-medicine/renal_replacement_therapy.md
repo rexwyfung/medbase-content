@@ -37,7 +37,7 @@
 	* Internal jugular or femoral
 	* Temporary (non-tunneled) for acute RRT or permanent (tunneled, e.g., Permcath) as bridge to AVF/AVG
 	* Highest risk of CRBSI (catheter-related bloodstream infection)
-![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/e8ea106e68fa45100e5eaff32701acf3.png)
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/6c0becde34223ef8d724ef88e46f6067.png)
 
 ## 3. Peritoneal Dialysis (腹膜透析)
 ### Principles of Peritoneal Dialysis
@@ -53,7 +53,7 @@
 * **Automated Peritoneal Dialysis (APD)**:
 	* Machine-assisted cyclical exchanges overnight (8-10 hrs)
 	* Daytime empty or single long dwell
-![image|400](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/42b21491056937226bc5a3bcc5441461.png)
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/42b21491056937226bc5a3bcc5441461.png)
 
 ### Dialysate Solutions in PD
 * **Dextrose (葡萄糖)**:
@@ -100,14 +100,20 @@
 	* Active substance abuse
 
 ### Post-Transplant Immunosuppression (HK Protocol)
-* **Induction**: Basiliximab (IL-2 receptor antagonist) or Anti-Thymocyte Globulin (ATG) + IV Methylprednisolone
+* **Induction**:
+	* Basiliximab (IL-2 receptor antagonist) or Anti-Thymocyte Globulin (ATG) + IV Methylprednisolone
 * **Maintenance (Triple Therapy)**:
 	* **Calcineurin Inhibitor (CNI)**:
 		* Tacrolimus (FK506) > Cyclosporine
-		* Side effects: Nephrotoxicity, neurotoxicity, new-onset diabetes after transplant (NODAT)
+		* Side effects:
+			* Nephrotoxicity.
+			* Neurotoxicity.
+			* New-onset diabetes after transplant (NODAT)
 	* **Anti-metabolite**:
-		* Mycophenolate Mofetil (MMF)
-		* Side effects: GI upset, bone marrow suppression
+		* Mycophenolate Mofetil (MMF) or Azathioprine
+		* Side effects:
+			* GI upset.
+			* Bone marrow suppression.
 	* **Corticosteroid**:
 		* Low-dose Prednisolone (漸減劑量)
 

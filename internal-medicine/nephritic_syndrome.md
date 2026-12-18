@@ -5,28 +5,37 @@
 ### Clinical Definition of Nephritic Syndrome
 * **Nephritic Syndrome (腎炎症綜合症)**: A clinical syndrome caused by acute glomerular inflammation (glomerulonephritis), characterized by the classic triad of haematuria (血尿), hypertension (高血壓), and renal impairment (AKI/oliguria).
 
-### Etiologies of Nephritic Syndrome
-* **Immune-Complex Mediated**: IgA Nephropathy, Post-Streptococcal GN (PSGN), Membranoproliferative GN (MPGN).
-* **Pauci-Immune**: ANCA-associated vasculitides (e.g., Granulomatosis with Polyangiitis, Microscopic Polyangiitis).
-* **Anti-GBM Disease**: Goodpasture's disease.
-
 ### Local Epidemiology of Nephritic Syndrome in Hong Kong
-* **IgA Nephropathy (IgA腎病)**: Most common primary glomerulonephritis in Hong Kong and Asia; highest prevalence in Chinese populations.
+* **IgA Nephropathy (IgA腎病)**:
+	* Most common primary glomerulonephritis in Hong Kong and Asia;
+	* Highest prevalence in Chinese populations.
 * **Peak Age**: Usually presents in young adults (20-30s) with male predominance.
 * **End-Stage Renal Disease**: IgA nephropathy is a leading cause of primary GN progressing to End-Stage Kidney Disease (ESKD) in HK.
 
 ## 2. Systemic Pathophysiology & Molecular Mechanisms
+
+### Etiologies of Nephritic Syndrome
+* **Immune-Complex Mediated**:
+	* IgA Nephropathy.
+	* Post-Streptococcal GN (PSGN).
+	* Membranoproliferative GN (MPGN).
+* **Pauci-Immune**:
+	* ANCA-associated vasculitides (e.g., Granulomatosis with Polyangiitis, Microscopic Polyangiitis).
+* **Anti-GBM Disease**:
+	* Goodpasture's disease.
 
 ### Pathophysiology of Glomerular Inflammation
 * **Immune Deposition**: Deposition of immune complexes (IgA/IgG) or autoantibodies (Anti-GBM) in glomeruli.
 * **Complement Activation**: Classical or alternative pathway activation → recruitment of neutrophils and macrophages.
 * **Cellular Damage**: Release of lysosomal enzymes and reactive oxygen species → destruction of glomerular capillary walls.
 * **Crescent Formation**: Severe injury leads to fibrin leakage into Bowman's space → parietal epithelial cell proliferation → crescentic GN (Rapidly Progressive Glomerulonephritis, RPGN).
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/7783b6cdac0cc2ee6febdfebcc00798a.png)
 
 ### Pathophysiology of Clinical Features in Nephritic Syndrome
 * **Haematuria & Casts**: Capillary wall rupture → RBCs forced through fenestrations → mechanical deformation (dysmorphic RBCs) and trapping in Tamm-Horsfall protein (RBC casts).
 * **Oliguria & AKI**: Glomerular inflammation → ↓ capillary perfusion & ↓ Glomerular Filtration Rate (GFR).
 * **Hypertension & Oedema**: ↓ GFR → primary renal sodium and water retention → intravascular volume expansion → ↑ hydrostatic pressure.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/4dfdcbd6220fbc8d4675b60fcc2d0aea.png)
 
 ## 3. Clinical Assessment
 
@@ -34,17 +43,22 @@
 * **Macroscopic Haematuria (肉眼血尿)**: Cola-coloured or tea-coloured urine.
 * **Urine Output**: Oliguria (少尿) or anuria in severe cases.
 * **Timing of Antecedent Illness**: 
-  * Synpharyngitic (1-2 days post-URTI/GI infection) → favours IgA Nephropathy.
-  * Post-infectious (1-3 weeks post-streptococcal pharyngitis/skin infection) → favours PSGN.
-* **Systemic Symptoms**: Hemoptysis (Goodpasture's, ANCA), rash/arthralgia (HSP, SLE).
+	* Synpharyngitic (1-2 days post-URTI/GI infection) → favours IgA Nephropathy.
+	* Post-infectious (1-3 weeks post-streptococcal pharyngitis/skin infection) → favours PSGN.
+* **Systemic Symptoms**:
+	* Hemoptysis (Goodpasture's, ANCA).
+	* Rash/arthralgia (HSP, SLE).
 
 ### Physical Examination Findings in Nephritic Syndrome
 * **Vitals**: Hypertension (often severe, volume-dependent).
 * **Volume Status**: 
-  * Periorbital oedema (classic morning presentation).
-  * Peripheral pitting oedema (mild compared to nephrotic syndrome).
-  * Signs of fluid overload: ↑ JVP, bibasal pulmonary crepitations, S3 gallop.
-* **Systemic Signs**: Purpuric rash (Henoch-Schönlein Purpura), skin ulcers, nasal septal perforation (ANCA vasculitis).
+	* Periorbital oedema (classic morning presentation).
+	* Peripheral pitting oedema (mild compared to nephrotic syndrome).
+	* Signs of fluid overload: ↑ JVP, bibasal pulmonary crepitations, S3 gallop.
+* **Systemic Signs**:
+	* Purpuric rash (Henoch-Schönlein Purpura).
+	* Skin ulcers.
+	* Nasal septal perforation (ANCA vasculitis).
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -59,10 +73,10 @@
 | **Blood Pressure** | ↑↑↑ (Hypertension common) | Normal (usually) |
 
 ### Differentiating Causes of Glomerulonephritis by Complement Levels
-| Complement Profile | Associated Glomerulonephritides |
-| :--- | :--- |
-| **Low Complement (C3/C4)** | Post-infectious GN (PSGN), Cryoglobulinaemia, MPGN, Lupus Nephritis, Subacute Bacterial Endocarditis |
-| **Normal Complement** | IgA Nephropathy, Anti-GBM Disease, ANCA-associated Vasculitis |
+| Complement Profile         | Associated Glomerulonephritides                                                                                   |
+| :------------------------- | :---------------------------------------------------------------------------------------------------------------- |
+| **Low Complement (C3/C4)** | Post-infectious GN (PSGN).<br>Cryoglobulinaemia.<br>MPGN.<br>Lupus Nephritis.<br>Subacute Bacterial Endocarditis. |
+| **Normal Complement**      | IgA Nephropathy.<br>Anti-GBM Disease.<br>ANCA-associated Vasculitis.                                              |
 
 ## 5. Tiered Investigations
 
@@ -73,32 +87,37 @@
 ### Blood Investigations for Nephritic Syndrome
 * **Renal Function**: ↑ Creatinine, ↑ Urea, hyperkalaemia, metabolic acidosis.
 * **Immunological Screen**: 
-  * C3 / C4 levels.
-  * ANA, Anti-dsDNA (rule out Lupus).
-  * Anti-GBM antibody.
-  * ANCA (p-ANCA/MPO, c-ANCA/PR3).
-  * ASOT & Anti-DNAse B (for PSGN).
+	* C3 / C4 levels.
+	* ANA, Anti-dsDNA (rule out Lupus).
+	* Anti-GBM antibody.
+	* ANCA (p-ANCA/MPO, c-ANCA/PR3).
+	* ASOT & Anti-DNAse B (for PSGN).
 
 ### Urine Investigations for Nephritic Syndrome
-* **Urine Microscopy**: **Dysmorphic RBCs** (畸形紅血球), **RBC casts** (紅血球管型), granular casts.
+* **Urine Microscopy**:
+	* **Dysmorphic RBCs** (畸形紅血球).
+	* **RBC casts** (紅血球管型).
+	* Granular casts.
 * **Urine Protein-to-Creatinine Ratio (UPCR)**: Quantify proteinuria.
 
 ### Renal Biopsy (LM, IF, EM) Findings in Nephritic Syndrome
-| Disease | Light Microscopy (LM) | Immunofluorescence (IF) | Electron Microscopy (EM) |
-| :--- | :--- | :--- | :--- |
-| **IgA Nephropathy** | Mesangial hypercellularity | Granular **IgA** & C3 in mesangium | Mesangial electron-dense deposits |
-| **PSGN** | Diffuse proliferative GN (hypercellular) | Granular IgG & C3 ("starry sky") | Subepithelial humps |
-| **Anti-GBM** | Crescents in Bowman's space | **Linear** IgG along GBM | No immune deposits |
-| **ANCA-associated** | Focal necrosis, crescents | **Pauci-immune** (negative IF) | No immune deposits |
+| Disease             | Light Microscopy (LM)                    | Immunofluorescence (IF)            | Electron Microscopy (EM)          |
+| :------------------ | :--------------------------------------- | :--------------------------------- | :-------------------------------- |
+| **IgA Nephropathy** | Mesangial hypercellularity               | Granular **IgA** & C3 in mesangium | Mesangial electron-dense deposits |
+| **PSGN**            | Diffuse proliferative GN (hypercellular) | Granular IgG & C3 ("starry sky")   | Subepithelial humps               |
+| **Anti-GBM**        | Crescents in Bowman's space              | **Linear** IgG along GBM           | No immune deposits                |
+| **ANCA-associated** | Focal necrosis, crescents                | **Pauci-immune** (negative IF)     | No immune deposits                |
+
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c9fad25de00081493eb0051d11c3a038.png)
 
 ## 6. Acute Exacerbation Management & Resuscitation
 
 ### Acute Stabilization of Rapidly Progressive Glomerulonephritis (RPGN)
 * **Volume Overload / Pulmonary Oedema**: 
-  * IV Furosemide (呋塞米) high-dose.
-  * Fluid & sodium restriction.
+	* IV Furosemide (呋塞米) high-dose.
+	* Fluid & sodium restriction.
 * **Hypertensive Emergency**: 
-  * IV Labetalol or IV Hydralazine.
+	* IV Labetalol or IV Hydralazine.
 * **Emergent Haemodialysis (HD)**: Initiate for refractory hyperkalaemia, severe acidosis, volume overload, or uraemic encephalopathy/pericarditis (AEIOU criteria).
 
 ### Acute Immunosuppressive Induction Therapy (Severe GN / RPGN)
@@ -111,8 +130,8 @@
 ### Chronic Conservative & Anti-Proteinuric Management
 * **Blood Pressure Targets**: Strict control <120/80 mmHg (HA guideline preference for proteinuric CKD).
 * **Renin-Angiotensin-Aldosterone System (RAAS) Blockade**: 
-  * First-line: ACE inhibitors (e.g., Ramipril) or ARBs (e.g., Losartan).
-  * Titrate to maximum tolerated dose to ↓ proteinuria and ↓ intraglomerular pressure.
+	* First-line: ACE inhibitors (e.g., Ramipril) or ARBs (e.g., Losartan).
+	* Titrate to maximum tolerated dose to ↓ proteinuria and ↓ intraglomerular pressure.
 * **SGLT2 Inhibitors**: Dapagliflozin (達格列淨) added if persistent proteinuria/CKD progression despite maximal RAAS blockade.
 * **Lifestyle**: Dietary sodium restriction (<2g/day).
 
@@ -142,12 +161,22 @@
 ## 9. Multi-System Complications
 
 ### End-Organ Complications of Nephritic Syndrome
-* **Renal**: Acute Kidney Injury (AKI), Chronic Kidney Disease (CKD), End-Stage Kidney Disease (ESKD) (末期腎病).
-* **Cardiovascular**: Volume-overload heart failure, left ventricular hypertrophy (LVH), hypertensive encephalopathy.
+* **Renal**:
+	* Acute Kidney Injury (AKI).
+	* Chronic Kidney Disease (CKD).
+	* End-Stage Kidney Disease (ESKD) (末期腎病).
+* **Cardiovascular**:
+	* Volume-overload heart failure.
+	* Left ventricular hypertrophy (LVH).
+	* Hypertensive encephalopathy.
 
 ### Iatrogenic Complications from Immunosuppression
 * **Systemic Corticosteroids**: Osteoporosis, iatrogenic diabetes mellitus, avascular necrosis of femoral head, opportunistic infections.
-* **Cyclophosphamide**: Haemorrhagic cystitis, myelosuppression, premature ovarian failure/infertility, increased risk of transitional cell carcinoma (bladder) and haematological malignancies.
+* **Cyclophosphamide**:
+	* Haemorrhagic cystitis.
+	* Myelosuppression.
+	* Premature ovarian failure/infertility.
+	* Increased risk of transitional cell carcinoma (bladder) and haematological malignancies.
 
 ## 10. Examiner's Pearls
 

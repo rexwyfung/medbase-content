@@ -238,16 +238,23 @@
 ### Disease-Specific Immunosuppression (Guided by Biopsy)
 * **Minimal Change Disease (MCD)**:
 	* High-dose oral **Prednisolone** (1 mg/kg/day) for 4-16 weeks, then slow taper.
-	* Relapsers/Steroid-dependent: Cyclophosphamide, Calcineurin Inhibitors (Tacrolimus/Cyclosporine), or Rituximab.
+	* Relapsers/Steroid-dependent:
+		* Cyclophosphamide.
+		* Calcineurin Inhibitors (Tacrolimus/Cyclosporine).
+		* Rituximab.
 * **Primary Membranous Nephropathy (MN)**:
 	* Based on risk of progression (Ponticelli Regimen).
 	* Alternating months of steroids and alkylating agents (Cyclophosphamide), OR Calcineurin Inhibitors, OR **Rituximab** (Anti-CD20 - emerging 1st line in HK HA).
 * **FSGS**:
 	* Prolonged high-dose Prednisolone (up to 6 months).
-	* Secondary FSGS: Do NOT use immunosuppression; treat underlying cause + RAAS blockade.
+	* Secondary FSGS:
+		* Do NOT use immunosuppression;
+		* Treat underlying cause + RAAS blockade.
 
 ### Hyperlipidemia & Prophylactic Anticoagulation
-* **Lipid Lowering**: HMG-CoA reductase inhibitors (**Statins**) - e.g., Atorvastatin. Helps prevent atherosclerotic CV disease.
+* **Lipid Lowering**:
+	* HMG-CoA reductase inhibitors (**Statins**) - e.g., Atorvastatin.
+	* Helps prevent atherosclerotic CV disease.
 * **VTE Prophylaxis (HK HA Guidelines)**:
 	* Indicated if **Serum Albumin < 20 g/L** (especially in Membranous Nephropathy).
 	* Use prophylactic **LMWH** or **DOACs** until albumin recovers to > 20-25 g/L.
@@ -275,7 +282,9 @@
 
 ### Disease-Related Complications
 * **Renal**: Acute Kidney Injury (Hypovolemia, Renal Vein Thrombosis, ATN), progression to ESRD.
-* **Cardiovascular**: Accelerated atherosclerosis and Myocardial Infarction (due to chronic hyperlipidemia); VTE/PE.
+* **Cardiovascular**:
+	* Accelerated atherosclerosis and Myocardial Infarction (due to chronic hyperlipidemia);
+	* VTE/PE.
 * **Infectious**:
 	* Spontaneous Bacterial Peritonitis (SBP).
 	* Severe pneumococcal pneumonia.

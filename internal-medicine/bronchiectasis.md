@@ -118,7 +118,7 @@
 * **ECG:** Check for Right Ventricular Hypertrophy (RVH) (p-pulmonale, right axis deviation) if cor pulmonale suspected.
 
 ### Blood Investigations
-* **Baseline:*
+* **Baseline:**
 	* CBC (↑WBC in exacerbation, ↑Eosinophils in ABPA).
 	* CRP/ESR.
 * **Immunology Screen:** Immunoglobulins (IgG, IgA, IgM) to exclude CVID.

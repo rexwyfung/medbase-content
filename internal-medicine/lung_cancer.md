@@ -95,14 +95,14 @@
 
 ## 4. Differential Diagnoses & Discriminatory Features
 ### Differential Diagnoses of Pulmonary Nodules/Masses
-| Differential Diagnosis | Key Discriminatory Features |
-|---|---|
-| **Primary Lung Cancer** | Spiculated margins, older age, heavy smoking history, progressive growth on serial imaging. |
-| **Pulmonary Metastases** | Multiple, bilateral, well-circumscribed "cannonball" lesions, basal predominance, known extrapulmonary primary. |
-| **Pulmonary Tuberculosis (肺結核)** | Apical cavitation, endemic in HK, night sweats, +ve AFB smear/culture. |
-| **Pneumonia/Lung Abscess** | Acute febrile illness, productive purulent cough, air-fluid level on imaging, responds rapidly to antibiotics. |
-| **Benign Pulmonary Hamartoma** | "Popcorn" calcification on CT, stable size over years, asymptomatic young patient. |
-| **Lymphoma** | Massive bulky mediastinal/hilar lymphadenopathy, prominent B-symptoms, younger demographic. |
+| Differential Diagnosis           | Key Discriminatory Features                                                                                     |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Primary Lung Cancer**          | Spiculated margins, older age, heavy smoking history, progressive growth on serial imaging.                     |
+| **Pulmonary Metastases**         | Multiple, bilateral, well-circumscribed "cannonball" lesions, basal predominance, known extrapulmonary primary. |
+| **Pulmonary Tuberculosis (肺結核)** | Apical cavitation, endemic in HK, night sweats, +ve AFB smear/culture.                                          |
+| **Pneumonia/Lung Abscess**       | Acute febrile illness, productive purulent cough, air-fluid level on imaging, responds rapidly to antibiotics.  |
+| **Benign Pulmonary Hamartoma**   | "Popcorn" calcification on CT, stable size over years, asymptomatic young patient.                              |
+| **Lymphoma**                     | Massive bulky mediastinal/hilar lymphadenopathy, prominent B-symptoms, younger demographic.                     |
 
 ## 5. Tiered Investigations
 ### Bedside Investigations for Lung Neoplasms
