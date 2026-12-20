@@ -56,22 +56,36 @@
 * **B Symptoms:** Unexplained fever, drenching night sweats, weight loss >10% over 6 months.
 * **Hyperviscosity Symptoms (High WCC/Plt/RBC):** Headache, blurred vision, tinnitus, altered mental status, transient ischemic attacks.
 * **Organ Infiltration:** Early satiety, left upper quadrant dragging pain (splenomegaly), bone pain (marrow expansion, esp. ALL).
-* **MPN-Specific History:** Aquagenic pruritus (itching after hot shower → PV), erythromelalgia (burning pain in hands/feet → ET, PV).
+* **MPN-Specific History:**
+	* Aquagenic pruritus (itching after hot shower → PV).
+	* Erythromelalgia (burning pain in hands/feet → ET, PV).
 
 ### Physical Examination Findings in Acute Leukaemias (AML & ALL)
 * **General:** Pallor, pyrexia, petechiae, ecchymoses.
 * **Cutaneous:** Leukemia cutis (violaceous, raised, non-tender skin infiltrates).
 * **Oral:** Gingival hypertrophy (牙齦肥厚) (hallmark of monocytic AML M4/M5).
-* **ALL Specific:** Painless lymphadenopathy (cervical, axillary), marked hepatosplenomegaly, testicular enlargement (sanctuary site), cranial nerve palsies (CNS infiltration).
+* **ALL Specific:**
+	* Painless lymphadenopathy (cervical, axillary).
+	* Marked hepatosplenomegaly.
+	* Testicular enlargement (sanctuary site).
+	* Cranial nerve palsies (CNS infiltration).
 
 ### Physical Examination Findings in Chronic Leukaemias (CML & CLL)
 * **CML:** Massive splenomegaly (巨脾) (often crossing midline to right iliac fossa), hepatomegaly, sternal tenderness.
 * **CLL:** Symmetrical, painless, rubbery lymphadenopathy (淋巴結腫大), mild-to-moderate hepatosplenomegaly.
 
 ### Physical Examination Findings in MPNs (PV, ET, PMF)
-* **PV:** Plethora (ruddy cyanosis of face/hands), conjunctival suffusion, engorged retinal veins, excoriations (from pruritus).
-* **ET:** Digital ischemia, livedo reticularis.
-* **PMF:** Massive splenomegaly, cachexia.
+* **PV:**
+	* Plethora (ruddy cyanosis of face/hands).
+	* Conjunctival suffusion.
+	* Engorged retinal veins.
+	* Excoriations (from pruritus).
+* **ET:**
+	* Digital ischemia.
+	* Livedo reticularis.
+* **PMF:**
+	* Massive splenomegaly.
+	* Cachexia.
 * **General MPN:** Gouty tophi (from ↑ urate turnover).
 
 ## 4. Differential Diagnoses & Discriminatory Features
@@ -84,11 +98,11 @@
 | **AML/ALL** | Rapid onset; BM failure signs; Circulating blasts; Splenomegaly mild (except ALL). |
 
 ### Discriminatory Features of Pancytopenia
-| Diagnosis | Discriminatory Features |
-| :--- | :--- |
-| **MDS** | Elderly; Dysplastic changes on smear; Hypercellular marrow; Cytogenetics (e.g., del 5q). |
-| **Aplastic Anaemia** | Empty/hypocellular marrow; No blasts; No dysplasia; Immune/drug/viral etiology. |
-| **Aleukaemic Leukaemia** | Severe pancytopenia but BM packed with >20% blasts; blasts absent in peripheral blood. |
+| Diagnosis                | Discriminatory Features                                                                  |
+| :----------------------- | :--------------------------------------------------------------------------------------- |
+| **MDS**                  | Elderly; Dysplastic changes on smear; Hypercellular marrow; Cytogenetics (e.g., del 5q). |
+| **Aplastic Anaemia**     | Empty/hypocellular marrow; No blasts; No dysplasia; Immune/drug/viral etiology.          |
+| **Aleukaemic Leukaemia** | Severe pancytopenia but BM packed with >20% blasts; blasts absent in peripheral blood.   |
 
 ### Discriminatory Features of Erythrocytosis (High Hb/Hct)
 * **PV (Primary Polycythaemia):** EPO level ↓; JAK2 +ve; Splenomegaly +ve.
@@ -99,22 +113,22 @@
 ### Bedside & Peripheral Blood Investigations
 * **Complete Blood Count (CBC):** Cytopenias (anemia, thrombocytopenia) + variable WCC (can be ↓, normal, or profoundly ↑).
 * **Peripheral Blood Smear (PBS):**
-  * **AML:** Myeloblasts with nucleoli, **Auer rods** (pink rod-like cytoplasmic inclusions, pathognomonic for myeloid lineage).
-  * **APL:** Faggot cells (promyelocytes packed with bundles of Auer rods).
-  * **CML:** Full spectrum of granulocytes (myeloblasts → promyelocytes → myelocytes → neutrophils), ↑ basophils/eosinophils.
-  * **CLL:** Small mature lymphocytes, **Smudge cells** (fragile lymphocytes crushed during slide preparation).
-  * **PMF:** **Teardrop cells** (dacrocytes), leukoerythroblastic film (nucleated RBCs, immature WBCs).
-  * **MDS:** Hyposegmented neutrophils (Pelger-Huët anomaly).
+	* **AML:** Myeloblasts with nucleoli, **Auer rods** (pink rod-like cytoplasmic inclusions, pathognomonic for myeloid lineage).
+	* **APL:** Faggot cells (promyelocytes packed with bundles of Auer rods).
+	* **CML:** Full spectrum of granulocytes (myeloblasts → promyelocytes → myelocytes → neutrophils), ↑ basophils/eosinophils.
+	* **CLL:** Small mature lymphocytes, **Smudge cells** (fragile lymphocytes crushed during slide preparation).
+	* **PMF:** **Teardrop cells** (dacrocytes), leukoerythroblastic film (nucleated RBCs, immature WBCs).
+	* **MDS:** Hyposegmented neutrophils (Pelger-Huët anomaly).
 * **Coagulation Profile (APL):** PT/APTT ↑, Fibrinogen profoundly ↓, D-dimer ↑ (DIC pattern).
 * **Biochemistry:** LDH ↑, Urate ↑ (high cell turnover).
 
 ### Bone Marrow Aspirate and Trephine (BMAT)
 * **Morphology:** Cellularity, blast percentage, presence of dysplasia, fibrosis (reticulin stain for PMF).
 * **Flow Cytometry (Immunophenotyping):**
-  * AML: CD13+, CD33+, CD34+, CD117+, MPO+.
-  * ALL (B-cell): TdT+, CD10+, CD19+, CD22+.
-  * ALL (T-cell): TdT+, CD3+, CD7+.
-  * CLL: CD5+, CD19+, CD20+, CD23+, FMC7-, slg weak.
+	* AML: CD13+, CD33+, CD34+, CD117+, MPO+.
+	* ALL (B-cell): TdT+, CD10+, CD19+, CD22+.
+	* ALL (T-cell): TdT+, CD3+, CD7+.
+	* CLL: CD5+, CD19+, CD20+, CD23+, FMC7-, slg weak.
 * **Cytogenetics & Molecular (Karyotype, FISH, PCR):** Detects t(15;17), t(9;22), FLT3-ITD, NPM1, CEBPA, JAK2, BCR-ABL quantification.
 
 ### WHO Diagnostic Criteria for Haematological Neoplasms
@@ -131,26 +145,28 @@
 * **Definition:** WCC > 100 x 10^9/L (usually AML/CML blast crisis) → blasts sludge in microcirculation (CNS, pulmonary).
 * **Resuscitation:** Avoid blood transfusions initially (↑ viscosity).
 * **Cytoreduction STAT:**
-  * **Leukapheresis:** Immediate physical removal of WCC (bridging therapy).
-  * **Hydroxyurea:** Rapid pharmacological WCC reduction.
-  * Intensive IV hydration.
+	* **Leukapheresis:** Immediate physical removal of WCC (bridging therapy).
+	* **Hydroxyurea:** Rapid pharmacological WCC reduction.
+	* Intensive IV hydration.
 
 ### Acute Management of APL-associated DIC
 * **Rule:** If APL is suspected morphologically or clinically, **DO NOT WAIT** for molecular confirmation.
 * **Targeted Agent:** **All-trans retinoic acid (ATRA) STAT** PO → forces differentiation of promyelocytes, immediately halting procoagulant release.
 * **Coagulopathy Support:** Aggressive transfusion of FFP, Cryoprecipitate, and Platelets to maintain:
-  * Fibrinogen > 1.5 g/L.
-  * Platelets > 50 x 10^9/L.
-  * PT/APTT near normal.
+	* Fibrinogen > 1.5 g/L.
+	* Platelets > 50 x 10^9/L.
+	* PT/APTT near normal.
 * **Avoid:** Invasive procedures (CVP lines, LP) until coagulopathy resolves.
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
 ### AML Treatment Algorithm
-* **Induction:** "7+3 Regimen" (Cytarabine continuous IV x 7 days + Daunorubicin IV push x 3 days). Goal: Morphological complete remission (CR) (<5% blasts).
+* **Induction:**
+	* "7+3 Regimen" (Cytarabine continuous IV x 7 days + Daunorubicin IV push x 3 days).
+	* Goal: Morphological complete remission (CR) (<5% blasts).
 * **Consolidation (Post-Remission):** To eradicate minimal residual disease (MRD).
-  * Favorable risk: High-dose Cytarabine (HiDAC) x 3-4 cycles.
-  * Intermediate/Poor risk: Allogeneic Hematopoietic Stem Cell Transplant (HSCT).
+	* Favorable risk: High-dose Cytarabine (HiDAC) x 3-4 cycles.
+	* Intermediate/Poor risk: Allogeneic Hematopoietic Stem Cell Transplant (HSCT).
 * **Targeted Add-ons:** Midostaurin (if FLT3+), Gemtuzumab ozogamicin (CD33+).
 
 ### APL Treatment Algorithm
@@ -165,32 +181,32 @@
 
 ### CML Treatment Algorithm
 * **1st Line:** Tyrosine Kinase Inhibitors (TKIs).
-  * Imatinib (1st gen) OR Dasatinib/Nilotinib (2nd gen, faster/deeper response).
+	* Imatinib (1st gen) OR Dasatinib/Nilotinib (2nd gen, faster/deeper response).
 * **Monitoring:** Serial quantitative PCR for BCR-ABL transcripts aiming for Major Molecular Response (MMR) and Deep Molecular Response (DMR).
 * **Resistance/T315I Mutation:** Switch to Ponatinib (3rd gen TKI).
 * **Progression (Blast Crisis):** Treat as acute leukaemia (induction chemo) + TKI → Allogeneic HSCT.
 
 ### CLL Indications for Treatment (Watch & Wait unless criteria met)
 * **Indications for Rx (IWCLL Criteria):**
-  * Progressive marrow failure (worsening anemia/thrombocytopenia).
-  * Massive/symptomatic splenomegaly (>6cm below margin).
-  * Massive/symptomatic lymphadenopathy (>10cm).
-  * Refractory B symptoms.
-  * Autoimmune complications (AIHA, ITP) refractory to steroids.
+	* Progressive marrow failure (worsening anemia/thrombocytopenia).
+	* Massive/symptomatic splenomegaly (>6cm below margin).
+	* Massive/symptomatic lymphadenopathy (>10cm).
+	* Refractory B symptoms.
+	* Autoimmune complications (AIHA, ITP) refractory to steroids.
 * **Pharmacological Management (HK HA Formularies):**
-  * **Fit pts:** FCR regimen (Fludarabine, Cyclophosphamide, Rituximab).
-  * **Unfit / TP53 mutation / del(17p):** Bruton’s Tyrosine Kinase (BTK) inhibitors (Ibrutinib) OR BCL-2 inhibitors (Venetoclax).
+	* **Fit pts:** FCR regimen (Fludarabine, Cyclophosphamide, Rituximab).
+	* **Unfit / TP53 mutation / del(17p):** Bruton’s Tyrosine Kinase (BTK) inhibitors (Ibrutinib) OR BCL-2 inhibitors (Venetoclax).
 
 ### MPN Management Algorithm
 * **Polycythaemia Vera (PV):**
-  * All patients: Venesection (Phlebotomy) to target Hct < 0.45 + Low-dose Aspirin.
-  * High risk (Age > 60 or prior thrombosis): Add Hydroxyurea (cytoreduction).
+	* All patients: Venesection (Phlebotomy) to target Hct < 0.45 + Low-dose Aspirin.
+	* High risk (Age > 60 or prior thrombosis): Add Hydroxyurea (cytoreduction).
 * **Essential Thrombocythaemia (ET):**
-  * Low risk: Low-dose Aspirin.
-  * High risk: Hydroxyurea + Aspirin (Anagrelide as 2nd line).
+	* Low risk: Low-dose Aspirin.
+	* High risk: Hydroxyurea + Aspirin (Anagrelide as 2nd line).
 * **Primary Myelofibrosis (PMF):**
-  * Symptomatic splenomegaly/B-symptoms: Ruxolitinib (JAK1/2 inhibitor).
-  * Curative intent (young/fit): Allogeneic HSCT.
+	* Symptomatic splenomegaly/B-symptoms: Ruxolitinib (JAK1/2 inhibitor).
+	* Curative intent (young/fit): Allogeneic HSCT.
 
 ### MDS Management Algorithm
 * **Low-Risk MDS:** Supportive care. Blood transfusions, Erythropoietin (EPO), Iron chelation (if high ferritin).

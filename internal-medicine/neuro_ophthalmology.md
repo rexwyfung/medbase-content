@@ -115,8 +115,8 @@
 * **Colour Vision:** Ishihara plates (dyschromatopsia is an early, sensitive sign of optic neuritis).
 * **Red Desaturation Test:** Red target appears "washed out" or pink/orange in the eye with optic neuropathy.
 * **Pharmacological Pupil Testing (Horner's):** 
-  * 4% Cocaine drops (fails to dilate Horner's pupil).
-  * 1% Apraclonidine (dilates Horner's pupil due to denervation hypersensitivity).
+	* 4% Cocaine drops (fails to dilate Horner's pupil).
+	* 1% Apraclonidine (dilates Horner's pupil due to denervation hypersensitivity).
 
 ### Blood Investigations
 * **Neurosyphilis Screen:** VDRL / RPR (disease activity), TPPA / FTA-ABS (confirmatory).
@@ -127,16 +127,16 @@
 ### Neuroimaging Protocols
 * **Urgent CT Brain / CTA (Circle of Willis):** Gold standard to rule out PCoA aneurysm in pupil-involving CN III palsy or SAH.
 * **MRI Brain & Orbits with Gadolinium:** 
-  * Modality of choice for Optic Neuritis (optic nerve enhancement).
-  * IIH signs: Empty sella, flattened posterior sclera, distended optic nerve sheaths.
-  * Brainstem lesions for INO or CN palsies.
+	* Modality of choice for Optic Neuritis (optic nerve enhancement).
+	* IIH signs: Empty sella, flattened posterior sclera, distended optic nerve sheaths.
+	* Brainstem lesions for INO or CN palsies.
 * **MR Venogram (MRV):** Mandatory in presumed IIH to rule out Cerebral Venous Sinus Thrombosis (CVST).
 
 ### Invasive Procedures & Special Tests
 * **Lumbar Puncture (LP):** 
-  * *Strictly contraindicated until mass lesion ruled out by neuroimaging.*
-  * Essential for IIH diagnosis (Opening Pressure >25 cmH2O, normal constituents).
-  * CSF VDRL/FTA-ABS for neurosyphilis.
+	* *Strictly contraindicated until mass lesion ruled out by neuroimaging.*
+	* Essential for IIH diagnosis (Opening Pressure >25 cmH2O, normal constituents).
+	* CSF VDRL/FTA-ABS for neurosyphilis.
 * **Optical Coherence Tomography (OCT):** Quantifies Retinal Nerve Fiber Layer (RNFL) thickness (monitors papilloedema/optic neuritis progression).
 
 ## 6. Acute Exacerbation Management & Resuscitation (Flares/Emergencies)
@@ -162,9 +162,9 @@
 ### Chronic Management of Idiopathic Intracranial Hypertension (IIH)
 * **Lifestyle Modification (Primary therapy):** Aggressive weight loss (target >10% reduction of total body weight). Dietician referral.
 * **Pharmacological Algorithm:**
-  * First-line: PO Acetazolamide (Carbonic anhydrase inhibitor) → ↓ CSF production.
-  * Second-line/Add-on: PO Topiramate (migraine prophylaxis + weak carbonic anhydrase inhibition + weight loss side effect).
-  * Refractory/Intolerant: Loop diuretics (Furosemide).
+	* First-line: PO Acetazolamide (Carbonic anhydrase inhibitor) → ↓ CSF production.
+	* Second-line/Add-on: PO Topiramate (migraine prophylaxis + weak carbonic anhydraseinhibition + weight loss side effect).
+	* Refractory/Intolerant: Loop diuretics (Furosemide).
 * **Surgical Step-up (If failing medical Rx or progressive visual loss):** VP shunt, LP shunt, or venous sinus stenting (if focal stenosis proven).
 
 ### Chronic Management of Microvascular CN Palsies
