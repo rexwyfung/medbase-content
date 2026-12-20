@@ -1,10 +1,17 @@
 # Phaeochromocytoma (嗜鉻細胞瘤)
 
-## 1. Clinical Definition, Etiologies & Local Epidemiology
+## 1. Clinical Definition & Local Epidemiology
 
 ### Definition of Phaeochromocytoma
 * **Phaeochromocytoma (嗜鉻細胞瘤)**: Rare, catecholamine-secreting neuroendocrine tumor arising from chromaffin cells of the adrenal medulla. 
 * **Paraganglioma (副神經節瘤)**: Extra-adrenal sympathetic (secrete catecholamines) or parasympathetic (usually non-secretory, head/neck) ganglia tumors.
+
+### Local Epidemiology in Hong Kong
+* Accounts for <0.2% of hypertension (高血壓) cases in HK HA clinics.
+* Peak incidence: 30-50 years of age.
+* High index of suspicion required for young patients with refractory HTN.
+
+## 2. Etiologies, Systemic Pathophysiology & Molecular Mechanisms
 
 ### The "Rule of 10s" for Phaeochromocytoma (Historical Rule of Thumb)
 * **10% Bilateral**: ↑ risk in familial syndromes.
@@ -15,23 +22,25 @@
 * **10% Calcify**: Visible on plain films.
 
 ### Genetic Syndromes Associated with Phaeochromocytoma
-* **MEN2A / MEN2B (多發性內分泌腫瘤)**: **RET** proto-oncogene mutation. (Assoc: Medullary Thyroid Carcinoma, Primary Hyperparathyroidism).
-* **Von Hippel-Lindau (VHL) Syndrome**: **VHL** tumor suppressor gene. (Assoc: Hemangioblastomas, Renal Cell Carcinoma).
-* **Neurofibromatosis Type 1 (NF1)**: **NF1** gene. (Assoc: Café-au-lait spots, neurofibromas).
-* **Familial Paraganglioma Syndromes**: **SDHx** (SDHB, SDHD) mutations. **SDHB** highly assoc with malignancy.
-
-### Local Epidemiology in Hong Kong
-* Accounts for <0.2% of hypertension (高血壓) cases in HK HA clinics.
-* Peak incidence: 30-50 years of age.
-* High index of suspicion required for young patients with refractory HTN.
-
-## 2. Systemic Pathophysiology & Molecular Mechanisms
+* **MEN2A / MEN2B (多發性內分泌腫瘤)**:
+	* **RET** proto-oncogene mutation.
+	* Assoc: Medullary Thyroid Carcinoma, Primary Hyperparathyroidism.
+* **Von Hippel-Lindau (VHL) Syndrome**:
+	* **VHL** tumor suppressor gene.
+	* Assoc: Hemangioblastomas, Renal Cell Carcinoma.
+* **Neurofibromatosis Type 1 (NF1)**:
+	* **NF1** gene.
+	* Assoc: Café-au-lait spots, neurofibromas.
+* **Familial Paraganglioma Syndromes**:
+	* **SDHx** (SDHB, SDHD) mutations.
+	* **SDHB** highly assoc with malignancy.
 
 ### Catecholamine Synthesis Pathophysiology in Phaeochromocytoma
 * Tumor autonomously secretes excessive catecholamines, escaping normal feedback loops.
 * **Norepinephrine (NE)**: Most common predominant secretion (acts on α1, α2, β1).
 * **Epinephrine (Epi)**: Tumors expressing PNMT enzyme (often adrenal or MEN2-assoc) (acts on β2).
 * **Dopamine (DA)**: Often signifies immature tumor/paraganglioma; ↑ risk of malignancy.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/7a364a7aafe8c15a2a282bf15adbc37f.png)
 
 ### Receptor-Mediated Hemodynamic Effects of Phaeochromocytoma
 * **Alpha-1 (α1) Hyperactivation**: Intense peripheral vasoconstriction → abrupt ↑ SBP/DBP.
@@ -63,9 +72,19 @@
 * **Fundoscopy**: Hypertensive retinopathy (flame hemorrhages, papilledema in malignant HTN).
 
 ### Stigmata of Associated Genetic Syndromes
-* **NF1 Stigmata**: Café-au-lait macules (>6), axillary/inguinal freckling, cutaneous neurofibromas, Lisch nodules.
-* **MEN2 Stigmata**: Anterior neck mass (Medullary Thyroid Carcinoma), Marfanoid habitus (MEN2B), mucosal neuromas of lips/tongue (MEN2B).
-* **VHL Stigmata**: Visual field defects (retinal hemangioblastomas), ballotable flank mass (Renal Cell Carcinoma).
+* **NF1 Stigmata**:
+	* Café-au-lait macules (>6).
+	* Axillary/inguinal freckling.
+	* Cutaneous neurofibromas.
+	* Lisch nodules.
+* **MEN2 Stigmata**:
+	* Anterior neck mass (Medullary Thyroid Carcinoma).
+	* Marfanoid habitus (MEN2B).
+	* Mucosal neuromas of lips/tongue (MEN2B).
+* **VHL Stigmata**:
+	* Visual field defects (retinal hemangioblastomas).
+	* Ballotable flank mass (Renal Cell Carcinoma).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/a04521ae9ec7032340aea09add6ef29a.png)
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -86,7 +105,9 @@
 * **Urinalysis**: Glucosuria (+ve glucose dipstick secondary to hyperglycemia).
 
 ### Biochemical Blood Tests for Phaeochromocytoma
-* **Plasma Free Metanephrines (血漿游離變腎上腺素)**: First-line screening. Highest sensitivity. 
+* **Plasma Free Metanephrines (血漿游離變腎上腺素)**:
+	* First-line screening.
+	* Highest sensitivity. 
 * **Pre-test Protocol**: Must rest supine for 30 mins with IV cannula inserted prior to blood draw to ↓ stress-induced false +ves.
 * **Fasting Glucose / HbA1c**: ↑ due to insulin suppression.
 
@@ -96,12 +117,22 @@
 * **Interference**: Must hold paracetamol, TCAs, SNRIs, L-dopa, and decongestants for 2 weeks prior (cause false +ves).
 
 ### Localization Imaging for Phaeochromocytoma
-* **CT Abdomen & Pelvis (Non-contrast + Contrast)**: First-line imaging ONLY AFTER biochemical confirmation. Identifies adrenal mass (often >3cm, heterogeneous, cystic/necrotic areas, highly vascular).
-* **MRI Abdomen**: Preferred if pregnant, pediatric, or iodine contrast allergy. Characteristic T2-weighted marked hyperintensity (**"Lightbulb" sign**).
+* **CT Abdomen & Pelvis (Non-contrast + Contrast)**:
+	* First-line imaging ONLY AFTER biochemical confirmation.
+	* Identifies adrenal mass (often >3cm, heterogeneous, cystic/necrotic areas, highly vascular).
+* **MRI Abdomen**:
+	* Preferred if pregnant, pediatric, or iodine contrast allergy.
+	* Characteristic T2-weighted marked hyperintensity (**"Lightbulb" sign**).
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/9340808f8cb58684a89c52b5ccde19ef.png)
 
 ### Functional and Nuclear Imaging for Phaeochromocytoma
-* **123I-MIBG Scan (碘-123-間碘芐胍掃描)**: Highly specific functional scan. Taken up by chromaffin tissue. Identifies extra-adrenal tumors (paragangliomas) or metastases.
-* **68Ga-DOTATATE PET-CT**: Superior sensitivity over MIBG, especially for metastatic SDHx-related paragangliomas. Emerging gold standard in HK HA tertiary centers.
+* **123I-MIBG Scan (碘-123-間碘芐胍掃描)**:
+	* Highly specific functional scan.
+	* Taken up by chromaffin tissue.
+	* Identifies extra-adrenal tumors (paragangliomas) or metastases.
+* **68Ga-DOTATATE PET-CT**:
+	* Superior sensitivity over MIBG, especially for metastatic SDHx-related paragangliomas.
+	* Emerging gold standard in HK HA tertiary centers.
 
 ### Genetic Testing Criteria for Phaeochromocytoma
 * **Criteria**: ALL patients with confirmed Phaeochromocytoma/Paraganglioma should undergo germline mutation testing (regardless of age/family history) due to high prevalence (~40%).
@@ -118,7 +149,9 @@
 ### Intraoperative Hemodynamic Crisis Management
 * **Hypertensive Crisis (Tumor Manipulation)**: Deepen anesthesia → bolus IV Phentolamine or IV Sodium Nitroprusside.
 * **Tachyarrhythmias (Catecholamine Surge)**: IV **Esmolol (艾司洛爾)** (ultra-short-acting β1-selective blocker).
-* **Post-ligation Hypotension**: Instant drop in catecholamines upon adrenal vein ligation. Rx: Stop vasodilators → IV fluid boluses → IV Vasopressin / Noradrenaline if refractory.
+* **Post-ligation Hypotension**:
+	* Instant drop in catecholamines upon adrenal vein ligation.
+	* Rx: Stop vasodilators → IV fluid boluses → IV Vasopressin / Noradrenaline if refractory.
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies
 
@@ -145,11 +178,13 @@
 * **Purpose**: Histological evaluation to stratify risk of malignant behavior.
 * **Components**: Nuclear pleomorphism, mitotic figures, atypical mitoses, capsular invasion, vascular invasion, tumor necrosis.
 * **Interpretation**: 
-  * PASS < 4: Benign behavior likely.
-  * PASS ≥ 4: High potential for biologically aggressive/malignant behavior.
+	* PASS < 4: Benign behavior likely.
+	* PASS ≥ 4: High potential for biologically aggressive/malignant behavior.
 
 ### Prognosis and Post-Operative Surveillance
-* **Malignancy Definition**: Absolute diagnosis of malignancy requires evidence of distant metastases in non-chromaffin tissue (bones, liver, lungs, lymph nodes). Histology alone cannot confirm malignancy.
+* **Malignancy Definition**:
+	* Absolute diagnosis of malignancy requires evidence of distant metastases in non-chromaffin tissue (bones, liver, lungs, lymph nodes).
+	* Histology alone cannot confirm malignancy.
 * **Surgical Cure Rate**: ~90% for benign, completely resected tumors.
 * **Follow-up Protocol**: Plasma/urine metanephrines at 2-6 weeks post-op, then annually for at least 10 years (lifelong if syndromic/paraganglioma).
 
@@ -166,7 +201,9 @@
 
 ### Iatrogenic / Post-Operative Complications
 * **Severe Refractory Hypotension**: Loss of tumor catecholamines + residual pre-op alpha-blockade + unmasked chronic hypovolemia.
-* **Post-op Hypoglycemia**: Sudden withdrawal of catecholamine-mediated insulin suppression → rebound hyperinsulinemia. Requires strict q1h capillary blood glucose monitoring.
+* **Post-op Hypoglycemia**:
+	* Sudden withdrawal of catecholamine-mediated insulin suppression → rebound hyperinsulinemia.
+	* Requires strict q1h capillary blood glucose monitoring.
 
 ## 10. Examiner's Pearls
 
