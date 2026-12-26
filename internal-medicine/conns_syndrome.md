@@ -24,30 +24,44 @@
 * **Sodium Retention**: Upregulates **Epithelial Na+ Channels (ENaC)** & Na+/K+-ATPase → ↑ Na+ reabsorption → water follows → hypervolemia → **Hypertension (高血壓)**
 * **Potassium & Hydrogen Wasting**: Electronegativity from Na+ influx drives K+ efflux via **ROMK channels** & H+ efflux via apical H+-ATPase → **Hypokalemia (低鉀血症)** & **Metabolic Alkalosis (代謝性鹼中毒)**
 * **RAAS Suppression**: Chronic hypervolemia & hypertension → negative feedback on juxtaglomerular apparatus → profound ↓ **Renin (腎素)**
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/a73fc29550826b3541dc04f7a34a5468.png)
 
 ### Mechanism of Aldosterone Escape (醛固酮逃避)
 * **Initial Phase**: ↑ Aldosterone → continuous Na+/fluid retention → hypervolemia
 * **Escape Phase**: Hypervolemia stretches atria → ↑ **Atrial Natriuretic Peptide (ANP)** release
 * **Compensatory Diuresis**: ANP triggers pressure natriuresis → overrides ENaC Na+ retention
-* **Clinical Result**: Prevents overt hypernatremia and peripheral edema; patients achieve a new steady state of sustained hypertension without gross fluid overload
+* **Clinical Result**:
+	* Prevents overt hypernatremia and peripheral edema;
+	* Patients achieve a new steady state of sustained hypertension without gross fluid overload
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/52feef5f6f12741b34e4e4d127a2725d.png)
 
 ## 3. Clinical Assessment
 
 ### History & Symptoms of Conn's Syndrome
 * **Hypertension History**: Early onset (<40 years), refractory to ≥3 antihypertensives, or incidental finding
 * **Hypokalemic Symptoms**:
-  * **Musculoskeletal**: Profound muscle weakness, myalgia, muscle cramps, rare ascending paralysis
-  * **Cardiovascular**: Palpitations (arrhythmias)
-  * **Renal (Nephrogenic Diabetes Insipidus)**: Polyuria (多尿), nocturia, polydipsia (due to K+ depletion impairing renal concentrating ability)
+	* **Musculoskeletal**:
+		* Profound muscle weakness
+		* Myalgia, muscle cramps
+		* Rare ascending paralysis
+	* **Cardiovascular**:
+		* Palpitations (arrhythmias)
+	* **Renal (Nephrogenic Diabetes Insipidus)**:
+		* Polyuria (多尿)
+		* Nocturia
+		* Polydipsia
+		* (due to K+ depletion impairing renal concentrating ability)
 
 ### Physical Examination Findings in Conn's Syndrome
 * **Vitals**: Sustained, severe elevated blood pressure
 * **Neuromuscular System**:
-  * **Hyporeflexia**: ↓ Deep tendon reflexes (due to ↓ K+)
-  * **Tetany / Trousseau’s & Chvostek’s signs**: Can occur if concurrent metabolic alkalosis causes ↓ ionized calcium
+	* **Hyporeflexia**: ↓ Deep tendon reflexes (due to ↓ K+)
+	* **Tetany / Trousseau’s & Chvostek’s signs**: Can occur if concurrent metabolic alkalosis causes ↓ ionized calcium
 * **Volume Status**: ABSENCE of peripheral edema (due to Aldosterone Escape phenomenon)
 * **Cardiovascular**: Loud S2, S4 gallop (if hypertensive LVH present)
-* **Abdomen**: Usually normal; large palpable mass suggests adrenocortical carcinoma rather than APA
+* **Abdomen**:
+	* Usually normal;
+	* Large palpable mass suggests adrenocortical carcinoma rather than APA
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -65,44 +79,58 @@
 
 ### Medication Washout Protocol Prior to PA Testing
 * **Must Withdraw (4-6 weeks prior)**: 
-  * **Aldosterone Antagonists**: Spironolactone, Eplerenone
-  * **ENaC Blockers**: Amiloride
-  * **K+-wasting Diuretics**: Thiazides, Loop diuretics
+	* **Aldosterone Antagonists**: Spironolactone, Eplerenone
+	* **ENaC Blockers**: Amiloride
+	* **K+-wasting Diuretics**: Thiazides, Loop diuretics
 * **Must Withdraw (2 weeks prior)**:
-  * ACE inhibitors, ARBs, Beta-blockers, Clonidine
+	* ACE inhibitors, ARBs, Beta-blockers, Clonidine
 * **Permitted Antihypertensives (Bridging Therapy)**:
-  * **Alpha-blockers**: Doxazosin (多沙唑嗪), Prazosin
-  * **Non-DHP CCBs**: Verapamil (維拉帕米)
-  * **Direct Vasodilators**: Hydralazine
+	* **Alpha-blockers**: Doxazosin (多沙唑嗪), Prazosin
+	* **Non-DHP CCBs**: Verapamil (維拉帕米)
+	* **Direct Vasodilators**: Hydralazine
 
 ### Screening Test for PA: Aldosterone-Renin Ratio (ARR)
-* **Condition Optimization**: Correct hypokalemia first (↓ K+ suppresses aldosterone, causing false -ve); ensure unrestricted salt intake
-* **Measurement (Morning, Seated)**: Plasma Aldosterone Concentration (PAC) / Plasma Renin Activity (PRA)
+* **Condition Optimization**:
+	* Correct hypokalemia first (↓ K+ suppresses aldosterone, causing false -ve);
+	* Ensure unrestricted salt intake
+* **Measurement (Morning, Seated)**:
+	* Plasma Aldosterone Concentration (PAC) / Plasma Renin Activity (PRA)
 * **Diagnostic Threshold (Local HA Labs)**: 
-  * ARR > 20-30 (depending on assay units) WITH PAC > 15 ng/dL (416 pmol/L) → +ve screen
+	* ARR > 20-30 (depending on assay units) WITH PAC > 15 ng/dL (416 pmol/L) → +ve screen
 
 ### Confirmatory Testing for PA
 * **Intravenous Saline Infusion Test (SIT)**:
-  * **Protocol**: Infuse 2L of 0.9% NaCl over 4 hours
-  * **Criteria**: PAC fails to suppress < 5 ng/dL (<138 pmol/L) post-infusion → Confirms PA
+	* **Protocol**: Infuse 2L of 0.9% NaCl over 4 hours
+	* **Criteria**: PAC fails to suppress < 5 ng/dL (<138 pmol/L) post-infusion → Confirms PA
 * **Captopril Challenge Test** (Alternative if SIT contraindicated e.g., severe HTN/CCF):
-  * **Criteria**: Failure of PAC suppression post-50mg Captopril oral dose
+	* **Criteria**: Failure of PAC suppression post-50mg Captopril oral dose
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/656ed91b1e58c11c6eec2fa48f05713d.png)
 
 ### Localization Imaging & Invasive Testing for PA
 * **High-Resolution Adrenal CT**:
-  * **Findings**: Identifies unilateral macroadenoma (>1cm), bilateral hyperplasia, or normal morphology
-  * **Limitation**: Cannot differentiate true APA from non-functioning adrenal incidentaloma (common in >40yo)
+	* **Findings**: Identifies unilateral macroadenoma (>1cm), bilateral hyperplasia, or normal morphology
+	* **Limitation**: Cannot differentiate true APA from non-functioning adrenal incidentaloma (common in >40yo)
 * **Adrenal Venous Sampling (AVS) (腎上腺靜脈抽血)**:
-  * **Indication**: Gold standard for ALL patients considering surgery, especially age >40 or equivocal CT
-  * **Protocol**: Cannulate both adrenal veins + IVC; measure Aldosterone and Cortisol (to confirm correct catheter placement)
-  * **Criteria**: Lateralization index (Aldo/Cortisol ratio side A vs side B) > 4:1 confirms unilateral APA; ratio < 3:1 suggests BAH
+	* **Indication**: Gold standard for ALL patients considering surgery, especially age >40 or equivocal CT
+	* **Protocol**:
+		* Cannulate both adrenal veins + IVC;
+		* Measure Aldosterone and Cortisol (to confirm correct catheter placement)
+	* **Criteria**:
+		* Lateralization index (Aldo/Cortisol ratio side A vs side B) > 4:1 confirms unilateral APA;
+		* Ratio < 3:1 suggests BAH
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/8d2c91f17643955687d8df72b5689aac.png)
 
 ## 6. Acute Exacerbation Management & Resuscitation
 
 ### Acute Severe Hypokalemia Resuscitation
-* **Indications**: Serum K+ < 2.5 mmol/L, arrhythmias, muscle paralysis
+* **Indications**:
+	* Serum K+ < 2.5 mmol/L
+	* Arrhythmias
+	* Muscle paralysis
 * **Monitoring**: Continuous ECG telemetry (monitor for U waves, flat T waves, prolonged QT)
-* **Intervention**: IV KCl infusion via large peripheral/central vein; max rate 10-20 mmol/hour to prevent phlebitis/arrhythmias
+* **Intervention**:
+	* IV KCl infusion via large peripheral/central vein;
+	* Max rate 10-20 mmol/hour to prevent phlebitis/arrhythmias
 
 ### Acute Hypertensive Crisis Management
 * **Indications**: BP > 180/120 mmHg with acute target organ damage (encephalopathy, acute pulmonary edema)
@@ -114,21 +142,21 @@
 ### Surgical Management Pathway for Unilateral PA (APA)
 * **Definitive Treatment**: Unilateral Laparoscopic Adrenalectomy (腹腔鏡腎上腺切除術)
 * **Pre-operative Optimization**:
-  * Initiate **Spironolactone (螺內酯)** 3-4 weeks pre-op to normalize BP and K+
-  * Correct hypokalemia completely to prevent peri-operative arrhythmias
+	* Initiate **Spironolactone (螺內酯)** 3-4 weeks pre-op to normalize BP and K+
+	* Correct hypokalemia completely to prevent peri-operative arrhythmias
 * **Post-operative Care**:
-  * Stop Spironolactone and K+ supplements immediately post-op
-  * Monitor for post-op hyperkalemia (due to suppression of contralateral normal adrenal gland) → may require transient Fludrocortisone if prolonged hypoaldosteronism occurs
+	* Stop Spironolactone and K+ supplements immediately post-op
+	* Monitor for post-op hyperkalemia (due to suppression of contralateral normal adrenal gland) → may require transient Fludrocortisone if prolonged hypoaldosteronism occurs
 
 ### Pharmacological Management Algorithm for Bilateral PA (BAH)
 * **Indication**: BAH, failed surgery, or high surgical risk patients
 * **First-line**: **Spironolactone (螺內酯)**
-  * Titrate from 12.5mg up to 100-400mg daily depending on BP and K+ control
+	* Titrate from 12.5mg up to 100-400mg daily depending on BP and K+ control
 * **Second-line (if Spironolactone intolerant/anti-androgenic side effects)**:
-  * **Eplerenone (依普酮)**: Selective MR antagonist (no gynecomastia), requires BID dosing
+	* **Eplerenone (依普酮)**: Selective MR antagonist (no gynecomastia), requires BID dosing
 * **Adjunctive Therapy**:
-  * **Amiloride (阿米洛利)**: ENaC inhibitor, K+-sparing
-  * Add standard anti-hypertensives (Thiazides, CCBs, ACEI) if BP remains elevated despite normalized K+
+	* **Amiloride (阿米洛利)**: ENaC inhibitor, K+-sparing
+	* Add standard anti-hypertensives (Thiazides, CCBs, ACEI) if BP remains elevated despite normalized K+
 * **Lifestyle**: Strict dietary sodium restriction (<100 mmol/day) enhances efficacy of MR antagonists
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
@@ -146,15 +174,27 @@
 ## 9. Multi-System Complications
 
 ### Cardiovascular & Renal End-Organ Damage
-* **Cardiac**: Left Ventricular Hypertrophy (LVH), Myocardial fibrosis, Atrial Fibrillation (心房顫動)
-* **Vascular**: Increased arterial stiffness, accelerated atherosclerosis, Ischemic Stroke
-* **Renal**: Hypertensive Nephrosclerosis, declining eGFR, significant proteinuria
+* **Cardiac**:
+	* Left Ventricular Hypertrophy (LVH)
+	* Myocardial fibrosis
+	* Atrial Fibrillation (心房顫動)
+* **Vascular**:
+	* Increased arterial stiffness
+	* Accelerated atherosclerosis
+	* Ischemic Stroke
+* **Renal**:
+	* Hypertensive Nephrosclerosis
+	* Declining eGFR
+	* Significant proteinuria
 
 ### Drug Adverse Effects in PA Therapy
 * **Spironolactone Toxicity**: 
-  * Anti-androgenic: Gynecomastia (男乳發育症) (dose-dependent, up to 50%), erectile dysfunction, ↓ libido
-  * Progestogenic: Menstrual irregularities in females
-  * Renal: Hyperkalemia, acute kidney injury (if over-diuresed)
+	* Anti-androgenic:
+		* Gynecomastia (男乳發育症) (dose-dependent, up to 50%)
+		* Erectile dysfunction
+		* ↓ libido
+	* Progestogenic: Menstrual irregularities in females
+	* Renal: Hyperkalemia, acute kidney injury (if over-diuresed)
 
 ## 10. Examiner's Pearls
 
