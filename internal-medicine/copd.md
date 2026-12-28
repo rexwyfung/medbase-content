@@ -250,11 +250,11 @@
 
 ### Symptom Assessment Scores
 * **mMRC (Modified Medical Research Council) Dyspnea Scale:**
-  * 0: Breathless only with strenuous exercise.
-  * 1: Breathless when hurrying on level ground or walking up a slight hill.
-  * 2: Walks slower than people of same age due to breathlessness, or has to stop for breath when walking at own pace on the level.
-  * 3: Stops for breath after walking ~100 meters or after a few minutes on the level.
-  * 4: Too breathless to leave the house, or breathless when dressing/undressing.
+	* 0: Breathless only with strenuous exercise.
+	* 1: Breathless when hurrying on level ground or walking up a slight hill.
+	* 2: Walks slower than people of same age due to breathlessness, or has to stop for breath when walking at own pace on the level.
+	* 3: Stops for breath after walking ~100 meters or after a few minutes on the level.
+	* 4: Too breathless to leave the house, or breathless when dressing/undressing.
 * **CAT (COPD Assessment Test):**
 	* Comprehensive score 0-40.
 	* Score ≥10 indicates significant symptom burden.
