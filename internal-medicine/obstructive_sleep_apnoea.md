@@ -9,17 +9,17 @@
 
 ### Etiologies and Risk Factors for OSA
 * **Anatomical Factors**:
-  * Micrognathia / Retrognathia (下頜後縮)
-  * Macroglossia (大舌) (e.g., Down syndrome, Acromegaly)
-  * Tonsillar/adenoid hypertrophy (common in pediatrics)
+	* Micrognathia / Retrognathia (下頜後縮)
+	* Macroglossia (大舌) (e.g., Down syndrome, Acromegaly)
+	* Tonsillar/adenoid hypertrophy (common in pediatrics)
 * **Systemic Factors**:
-  * **Obesity**: High BMI → ↑ pharyngeal fat deposition.
-  * Hypothyroidism (myxedema of airway)
-  * Male gender & post-menopausal state.
+	* **Obesity**: High BMI → ↑ pharyngeal fat deposition.
+	* Hypothyroidism (myxedema of airway)
+	* Male gender & post-menopausal state.
 * **Exacerbating Lifestyle Factors**:
-  * Alcohol consumption pre-sleep.
-  * Sedative/hypnotic use (e.g., benzodiazepines).
-  * Supine sleeping position.
+	* Alcohol consumption pre-sleep.
+	* Sedative/hypnotic use (e.g., benzodiazepines).
+	* Supine sleeping position.
 
 ### Local Epidemiology of OSA in Hong Kong
 * **Prevalence**: ~4-5% of middle-aged males in HK; heavily underdiagnosed.
@@ -32,6 +32,7 @@
 * Diaphragmatic contraction generates negative intrathoracic pressure during inspiration.
 * **Pathological threshold**: Negative inspiratory pressure > pharyngeal dilator muscle tone → upper airway suction and structural collapse.
 * Apnoea → rising PaCO2 & falling PaO2 → arousal from sleep → restoration of muscle tone → airway opens (loud snort/gasp) → cycle repeats.
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/d9a8d97a96589427c98f4213974e9972.png)
 
 ### Sympathetic Overdrive and Hemodynamic Pathophysiology in OSA
 * **Intermittent Hypoxemia** (間歇性缺氧) → triggers carotid body chemoreceptors.
@@ -48,14 +49,14 @@
 
 ### Patient History & Symptomatology in OSA
 * **Nocturnal Symptoms**:
-  * Loud, habitual snoring (打鼻鼾).
-  * Witnessed apnoeic pauses, choking, or gasping by bed partner.
-  * Frequent awakenings & unrefreshing sleep.
-  * Nocturia.
+	* Loud, habitual snoring (打鼻鼾).
+	* Witnessed apnoeic pauses, choking, or gasping by bed partner.
+	* Frequent awakenings & unrefreshing sleep.
+	* Nocturia.
 * **Diurnal Symptoms**:
-  * Excessive daytime somnolence (日間嗜睡) - falling asleep in meetings or while driving.
-  * Morning headaches (due to nocturnal hypercapnia causing cerebral vasodilation).
-  * Poor concentration, memory deficits, irritability.
+	* Excessive daytime somnolence (日間嗜睡) - falling asleep in meetings or while driving.
+	* Morning headaches (due to nocturnal hypercapnia causing cerebral vasodilation).
+	* Poor concentration, memory deficits, irritability.
 
 ### General & Anthropometric Physical Signs of OSA
 * ↑ BMI (>25 in Asians is obese).
@@ -65,15 +66,16 @@
 * **Facies/Jaw**: Retrognathia (receding chin), micrognathia (small jaw).
 * **Nasal cavity**: Septal deviation, nasal polyps, turbinate hypertrophy.
 * **Oropharynx**: 
-  * Enlarged tonsils (kissing tonsils).
-  * Macroglossia (tongue scalloping).
-  * Elongated, low-lying uvula & thick soft palate.
-  * Crowded posterior oropharynx.
+	* Enlarged tonsils (kissing tonsils).
+	* Macroglossia (tongue scalloping).
+	* Elongated, low-lying uvula & thick soft palate.
+	* Crowded posterior oropharynx.
+![image](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/e35311766a53a0b11c3225538d4b22ae.png)
 
 ### Cardiovascular Physical Signs of Chronic OSA
 * Hypertension (often refractory to multi-drug regimens).
 * Signs of Cor Pulmonale (right heart failure from chronic hypoxia):
-  * ↑ JVP, parasternal heave, palpable P2, bilateral pedal edema.
+	* ↑ JVP, parasternal heave, palpable P2, bilateral pedal edema.
 
 ## 4. Differential Diagnoses & Discriminatory Features
 
@@ -91,6 +93,7 @@
 ### Bedside Investigations for OSA Suspicion
 * **Epworth Sleepiness Scale (ESS)**: Self-administered questionnaire to quantify subjective daytime sleepiness.
 * **STOP-BANG Questionnaire**: High sensitivity bedside screening tool for perioperative / clinical risk stratification.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/44cf32356fb2dcbe299a9e03f4a096de.png)
 
 ### Blood Investigations for Complications & Secondary Causes of OSA
 * **Fasting Glucose / HbA1c**: Screen for concomitant insulin resistance / DM.
@@ -101,8 +104,11 @@
 
 ### Definitive Diagnostic Imaging: Polysomnography (PSG)
 * **Level I Polysomnography (In-lab, supervised)**: Gold standard.
-  * Monitors: EEG (sleep staging), EOG (eye movements), EMG (chin/leg tone), ECG, nasal/oral airflow, thoracic/abdominal effort belts, pulse oximetry.
-* **Level III Home Sleep Apnoea Testing (HSAT)**: Portable monitor measuring airflow, effort, and oximetry. Acceptable in HA clinics for high-probability, uncomplicated patients.
+	* Monitors: EEG (sleep staging), EOG (eye movements), EMG (chin/leg tone), ECG, nasal/oral airflow, thoracic/abdominal effort belts, pulse oximetry.
+* **Level III Home Sleep Apnoea Testing (HSAT)**:
+	* Portable monitor measuring airflow, effort, and oximetry.
+	* Acceptable in HA clinics for high-probability, uncomplicated patients.
+![image|650](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/786504eeb981ca27b7e18bca2b03c31e.png)
 
 ### Diagnostic Criteria for OSA (AASM Criteria)
 | Component | Criteria Details |
@@ -121,34 +127,42 @@
 * Early application of CPAP/BiPAP post-operatively.
 
 ### Acute Hypercapnic Respiratory Failure in OSA/OHS Overlap
-* Presentation: Altered mental status, CO2 narcosis (PaCO2 > 60 mmHg).
+* Presentation:
+	* Altered mental status.
+	* CO2 narcosis (PaCO2 > 60 mmHg).
 * **Acute Rx**: Urgent Non-Invasive Ventilation (NIV) - usually BiPAP to provide both inspiratory support (to blow off CO2) and expiratory positive pressure (to splint airway).
 * Target SpO2 88-92% (prevent ablation of hypoxic drive).
 
 ## 7. Chronic Management Algorithm & Disease-Modifying Therapies (Pharmacology & Lifestyle)
 
 ### Step 1: Conservative & Lifestyle Management for OSA
-* **Weight Reduction**: Crucial disease-modifying intervention. Dietician referral. Bariatric surgery if morbidly obese (BMI >35 with comorbidities).
+* **Weight Reduction**:
+	* Crucial disease-modifying intervention.
+	* Dietician referral.
+	* Bariatric surgery if morbidly obese (BMI >35 with comorbidities).
 * **Positional Therapy**: Sleep wedge / tennis ball technique to prevent supine sleeping.
 * **Sleep Hygiene**: Avoid alcohol, smoking, and muscle relaxants/sedatives within 4-6 hours of sleep.
 
 ### Step 2: Positive Airway Pressure Therapy (First-Line Gold Standard)
 * **Continuous Positive Airway Pressure (CPAP)**:
-  * Acts as a pneumatic splint maintaining positive pharyngeal transmural pressure.
-  * **Auto-CPAP (APAP)**: Self-adjusts pressure based on detected airflow limitations (common HA ambulatory prescription).
-  * Requires strict compliance (≥4 hours/night for ≥70% of nights).
+	* Acts as a pneumatic splint maintaining positive pharyngeal transmural pressure.
+	* **Auto-CPAP (APAP)**: Self-adjusts pressure based on detected airflow limitations (common HA ambulatory prescription).
+	* Requires strict compliance (≥4 hours/night for ≥70% of nights).
 * **Bilevel Positive Airway Pressure (BiPAP)**:
-  * Reserved for patients with high CPAP pressure requirements, CPAP intolerance, or overlapping COPD/OHS requiring ventilation support.
+	* Reserved for patients with high CPAP pressure requirements, CPAP intolerance, or overlapping COPD/OHS requiring ventilation support.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/f94a6ea080ef8edc02bea0da3bb35477.png)
 
 ### Step 3: Mandibular Advancement Devices (MAD)
 * **Indication**: Mild-to-moderate OSA, or CPAP-intolerant patients without severe obesity.
 * **Mechanism**: Custom-fitted dental appliance that pulls the mandible and base of tongue forward, enlarging the retro-lingual airway.
+![image|550](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/c0b665c02a75ae85e2a03ef9c266d6c4.png)
 
 ### Step 4: Surgical Management Options for OSA
 * **Tonsillectomy & Adenoidectomy**: First-line for pediatric OSA.
 * **Uvulopalatopharyngoplasty (UPPP)**: Excision of tonsils, uvula, and posterior palate. Highly variable success; primarily for isolated palatal obstruction.
 * **Maxillomandibular Advancement (MMA)**: Highly effective but invasive surgery to move jaws forward.
 * **Hypoglossal Nerve Stimulation**: Implantable device stimulating genioglossus during inspiration (rare in HK HA).
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/6294f106be270bdc5420479a2a8697e5.png)
 
 ## 8. Risk Stratification, Clinical Scoring Systems & Prognosis
 
