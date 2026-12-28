@@ -59,7 +59,8 @@
 	* Hot tubs.
 	* Farming.
 	* Ceramics/pottery (silica exposure).
-* **Smoking History**: Essential for RB-ILD, DIP, pulmonary Langerhans cell histiocytosis (PLCH), and IPF risk.
+* **Smoking History**:
+	Essential for RB-ILD, DIP, pulmonary Langerhans cell histiocytosis (PLCH), and IPF risk.
 
 ### Respiratory Physical Signs of ILD
 * **Inspection**:
