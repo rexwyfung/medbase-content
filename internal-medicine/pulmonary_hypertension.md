@@ -122,6 +122,7 @@
 
 ### Pharmacological Algorithm for Group 1 PAH (Targeted Therapies)
 * *Note: Requires confirmation by RHC.*
+
 | Pathway Targeted | Drug Class | Specific HA Formulary Agents |
 | :--- | :--- | :--- |
 | **Calcium Channels** | CCBs (Only if Vasoreactive +ve) | High-dose Amlodipine, Diltiazem. |
