@@ -23,6 +23,7 @@
 * **Phase 1 (Direct viral damage):** Viral entry into myocytes → replication → direct cytotoxicity & cell lysis.
 * **Phase 2 (Immune response):** T-cell mediated autoimmune attack acting against heart tissue cross-reactive antigens.
 * **Phase 3 (Remodeling):** Edema, necrosis, replacement fibrosis → ↓ contractility, ↑ arrhythmias.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/ce612bdac37ae5942e48558aa928c892.png)
 
 ### Pathophysiology of Pericarditis
 * Inflammatory fibrinous exudate → roughens smooth visceral and parietal pericardial layers.
