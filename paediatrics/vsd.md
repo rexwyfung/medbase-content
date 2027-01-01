@@ -15,10 +15,21 @@
 ## 2. Pathophysiology & Genetics
 
 ### Anatomical Types of VSD
-* **Perimembranous (80%)**: Membranous septum, near aortic/tricuspid valves. Can close via tricuspid valve septal leaflet aneurysm.
-* **Muscular (15%)**: Muscular septum. Swiss-cheese appearance possible. High spontaneous closure rate.
-* **Inlet (5%)**: Postero-inferior to perimembranous. Associated with AVSD & Down Syndrome (唐氏綜合症).
-* **Outlet / Supracristal (<5%)**: Below pulmonary valve. Asian descent ↑ risk. High risk of aortic valve prolapse/regurgitation.
+* **Perimembranous (80%)**:
+	* Membranous septum, near aortic/tricuspid valves.
+	* Can close via tricuspid valve septal leaflet aneurysm.
+* **Muscular (15%)**:
+	* Muscular septum.
+	* Swiss-cheese appearance possible.
+	* High spontaneous closure rate.
+* **Inlet (5%)**:
+	* Postero-inferior to perimembranous.
+	* Associated with AVSD & Down Syndrome (唐氏綜合症).
+* **Outlet / Supracristal (<5%)**:
+	* Below pulmonary valve.
+	* Asian descent ↑ risk.
+	* High risk of aortic valve prolapse/regurgitation.
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/6b4957ff2cc7528e8177bcfbf1c43198.png)
 
 ### Haemodynamic Pathophysiology
 * LV pressure > RV pressure → L-to-R shunt during systole.
@@ -26,6 +37,7 @@
 * ↑ Pulmonary blood flow (pulmonary overcirculation) → ↑ venous return to LA & LV.
 * LA & LV volume overload → LV dilation → Left-sided Heart Failure (左心衰竭).
 * RV pressure remains normal unless defect is large (equalizes pressures).
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/3f7e6a570c8f48affc0d2ef661500758.png)
 
 ### Associated Genetic Syndromes
 * Down Syndrome (Trisomy 21) (唐氏綜合症) → Inlet VSD (part of AVSD).
@@ -37,22 +49,29 @@
 
 ### Presentation by Defect Size
 * **Small VSD (<3mm)**: 
-  * Asymptomatic.
-  * Incidental murmur picked up at MCHC check.
-  * Normal growth & development.
+	* Asymptomatic.
+	* Incidental murmur picked up at MCHC check.
+	* Normal growth & development.
 * **Moderate/Large VSD**:
-  * Asymptomatic at birth (PVR = SVR → minimal shunt).
-  * Presents at 4-8 weeks as PVR naturally ↓.
-  * Heart Failure signs: Poor feeding, diaphoresis (sweating) during feeds, Failure to Thrive (FTT) (生長遲緩).
-  * Recurrent respiratory infections.
+	* Asymptomatic at birth (PVR = SVR → minimal shunt).
+	* Presents at 4-8 weeks as PVR naturally ↓.
+	* Heart Failure signs: Poor feeding, diaphoresis (sweating) during feeds, Failure to Thrive (FTT) (生長遲緩).
+	* Recurrent respiratory infections.
 
 ## 4. Key Symptoms & Signs
 
 ### Auscultation Findings
-* **Murmur**: Harsh, blowing, pan-systolic murmur at lower left sternal border (LLSB).
-* **Paradox**: Small VSD → louder, harsher murmur (↑ turbulence). Large VSD → softer murmur.
-* **S2**: Normal or split. Prominent P2 if Pulmonary Hypertension (PH) develops.
-* **Apical Mid-diastolic Rumble**: Indicates massive L-to-R shunt (↑ relative flow across mitral valve).
+* **Murmur**:
+	* Harsh, blowing, pan-systolic murmur at lower left sternal border (LLSB).
+* **Paradox**:
+	* Small VSD → louder, harsher murmur (↑ turbulence).
+	* Large VSD → softer murmur.
+* **S2**:
+	* Normal or split.
+	* Prominent P2 if Pulmonary Hypertension (PH) develops.
+* **Apical Mid-diastolic Rumble**:
+	* Indicates massive L-to-R shunt (↑ relative flow across mitral valve).
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/3b81da95282f6bbfc2b97403a3b7107a.png)
 
 ### Signs of Heart Failure (心衰竭)
 * Tachypnoea (氣促), tachycardia.
@@ -83,24 +102,28 @@
 ## 7. Tiered Investigations
 
 ### Bedside & Blood Investigations
-* **Pulse Oximetry**: Normal (>95%) in isolated L-to-R shunt. ↓ if Eisenmenger or concurrent infection.
+* **Pulse Oximetry**:
+	* Normal (>95%) in isolated L-to-R shunt.
+	* ↓ if Eisenmenger or concurrent infection.
 * **ECG (心電圖)**:
-  * Small VSD: Normal.
-  * Large VSD: LV Hypertrophy (LVH) & LA Enlargement (LAE) (tall R waves in V5/V6, deep S waves in V1).
-  * Late stage: Biventricular hypertrophy if PH develops.
+	* Small VSD: Normal.
+	* Large VSD: LV Hypertrophy (LVH) & LA Enlargement (LAE) (tall R waves in V5/V6, deep S waves in V1).
+	* Late stage: Biventricular hypertrophy if PH develops.
 
 ### Imaging Investigations
 * **Echocardiogram (心臟超聲波)**:
-  * Gold Standard.
-  * Confirms anatomy (size, location, number of defects).
-  * Assesses haemodynamic impact (chamber dilation, degree of shunting).
-  * Estimates PA pressure.
+	* Gold Standard.
+	* Confirms anatomy (size, location, number of defects).
+	* Assesses haemodynamic impact (chamber dilation, degree of shunting).
+	* Estimates PA pressure.
 * **CXR (胸部X光)**:
-  * Small VSD: Normal.
-  * Large VSD: Cardiomegaly (心臟肥大), ↑ pulmonary vascular markings (pulmonary plethora / lung congestion).
+	* Small VSD: Normal.
+	* Large VSD: Cardiomegaly (心臟肥大), ↑ pulmonary vascular markings (pulmonary plethora / lung congestion).
 
 ### Special / Advanced Investigations
-* **Cardiac Catheterization**: Rare now for pure diagnosis. Used for transcatheter device closure or assessing reversibility of PH before surgery.
+* **Cardiac Catheterization**:
+	* Rare now for pure diagnosis.
+	* Used for transcatheter device closure or assessing reversibility of PH before surgery.
 
 ## 8. Management (Acute, Chronic, HA Protocols)
 
@@ -110,11 +133,15 @@
 * **ACE Inhibitors**: Captopril/Enalapril to ↓ systemic afterload → promotes forward flow into aorta → ↓ L-to-R shunt.
 
 ### Chronic & Nutritional Management
-* **Small VSD**: Reassurance & MCHC/Paediatric SOPD follow-up. 75% muscular & many perimembranous close spontaneously by 2 yrs.
+* **Small VSD**:
+	* Reassurance & MCHC/Paediatric SOPD follow-up.
+	* 75% muscular & many perimembranous close spontaneously by 2 yrs.
 * **Nutrition (Crucial HK HA Focus)**:
-  * High-calorie formula (e.g., Infatrini 1 kcal/ml) to counteract ↑ metabolic demand of HF.
-  * NG tube feeding if tiring easily during oral feeds (prevents FTT).
-* **Dental Hygiene**: Crucial to prevent Infective Endocarditis (感染性心內膜炎). Routine antibiotic prophylaxis no longer strictly recommended in HK for isolated simple VSDs unless history of IE or prosthetic material used.
+	* High-calorie formula (e.g., Infatrini 1 kcal/ml) to counteract ↑ metabolic demand of HF.
+	* NG tube feeding if tiring easily during oral feeds (prevents FTT).
+* **Dental Hygiene**:
+	* Crucial to prevent Infective Endocarditis (感染性心內膜炎).
+	* Routine antibiotic prophylaxis no longer strictly recommended in HK for isolated simple VSDs unless history of IE or prosthetic material used.
 
 ### Surgical & Procedural Management
 * **Indications**: FTT despite max medical therapy, symptomatic large VSD, or evolving Pulmonary Hypertension.
@@ -153,11 +180,7 @@
 
 ## 12. Examiner's Pearls (High-yield viva questions and common pitfalls)
 
-* Viva Question: Why does a baby with a large VSD not present with heart failure on day 1 of life, but rather at 4-6 weeks?
-  * Answer: At birth, PVR is high (equal to SVR), limiting the L-to-R shunt. As PVR naturally falls over the first few weeks, the shunt ↑ massively, causing LV volume overload & HF.
-* Viva Question: What is Eisenmenger syndrome?
-  * Answer: Irreversible severe pulmonary hypertension causing reversal of a L-to-R shunt into a R-to-L shunt, leading to progressive cyanosis.
-* Trap: A softer murmur in a known VSD patient always means the defect is closing.
-  * Pearl: A softening murmur could indicate equalizing ventricular pressures due to worsening Pulmonary Hypertension (Eisenmenger's). Always check P2 intensity and O2 sats!
-* Pitfall: Reassuring parents of an asymptomatic baby with a harsh LLSB murmur that no follow-up is needed because "loud murmurs mean small holes".
-  * Action: While true that small holes are louder, all suspected VSDs must have a baseline Echocardiogram to confirm anatomy, rule out multiple defects, and establish a baseline.
+* Viva Question: Why does a baby with a large VSD not present with heart failure on day 1 of life, but rather at 4-6 weeks? Answer: At birth, PVR is high (equal to SVR), limiting the L-to-R shunt. As PVR naturally falls over the first few weeks, the shunt ↑ massively, causing LV volume overload & HF.
+* Viva Question: What is Eisenmenger syndrome? Answer: Irreversible severe pulmonary hypertension causing reversal of a L-to-R shunt into a R-to-L shunt, leading to progressive cyanosis.
+* Trap: A softer murmur in a known VSD patient always means the defect is closing. Pearl: A softening murmur could indicate equalizing ventricular pressures due to worsening Pulmonary Hypertension (Eisenmenger's). Always check P2 intensity and O2 sats!
+* Pitfall: Reassuring parents of an asymptomatic baby with a harsh LLSB murmur that no follow-up is needed because "loud murmurs mean small holes". Action: While true that small holes are louder, all suspected VSDs must have a baseline Echocardiogram to confirm anatomy, rule out multiple defects, and establish a baseline.
