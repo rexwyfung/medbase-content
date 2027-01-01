@@ -15,16 +15,22 @@
 ## 2. Surgical Anatomy & Pathophysiology
 
 ### Surgical Anatomy of the Aorta
-* **Layers**: Intima (endothelium), Media (elastic fibers/smooth muscle), Adventitia (connective tissue, contains **vasa vasorum (血管滋養管)**).
+* **Layers**:
+	* Intima (endothelium).
+	* Media (elastic fibers/smooth muscle).
+	* Adventitia (connective tissue, contains **vasa vasorum (血管滋養管)**).
 * **Key Landmarks**: Aortic root, sinotubular junction, ascending aorta, aortic arch (brachiocephalic, L CCA, L subclavian), descending thoracic, abdominal aorta.
-* **Ligamentum Arteriosum**: Fixation point at aortic isthmus; highly susceptible to deceleration injury (e.g., RTA).
-![image|369](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/0b34a87fa1b07d2af042ffb0ab41b004.png)![image|239](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/2eae4ec2d6447dba8651f1a5e5da3349.png)![image](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/c06e7d0d39f74fadc9f599ab5957f9ca.png)
+* **Ligamentum Arteriosum**:
+	* Fixation point at aortic isthmus;
+	* Highly susceptible to deceleration injury (e.g., RTA).
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/4527a6d8fc7e26d52ec03d650345124b.png)
 
 ### Pathophysiology of Dissection
 * **Cystic Medial Necrosis (中膜囊性壞死)**: Degeneration of collagen/elastin → weakening of aortic wall.
 * **Intimal Tear**: Initiating event (highest stress at right lateral wall of ascending aorta).
 * **Propagation**: Antegrade or retrograde → occlusion of branch vessels (coronary, carotid, splanchnic, renal, iliac) → **Malperfusion Syndromes (灌注不良綜合症)**.
 * **Rupture**: Complete adventitial rupture → cardiac tamponade (心包填塞) or exsanguination.
+![image|600](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/3a42fd674c7b3cbad17d44a3bbc2d95b.png)
 
 ## 3. Key Symptoms & Signs
 
@@ -33,10 +39,18 @@
 * **Autonomic**: Diaphoresis, syncope, sense of impending doom.
 
 ### Crucial Clinical Signs
-* **Hemodynamic**: **Radio-radial or radio-femoral delay (脈搏延遲)**; asymmetric BP (>20 mmHg SBP difference between arms).
-* **Cardiac**: Diastolic murmur of **Aortic Regurgitation (主動脈瓣關閉不全)** (if root involved); Beck's triad if tamponade (+ve JVP, muffled sounds, hypotension).
-* **Neurological**: Stroke-like symptoms (carotid involvement), paraplegia (Artery of Adamkiewicz involvement).
-* **Ischemic**: Acute limb ischemia (pulseless, cold limb), acute mesenteric ischemia (abdominal pain out of proportion).
+* **Hemodynamic**:
+	* **Radio-radial or radio-femoral delay (脈搏延遲)**;
+	* Asymmetric BP (>20 mmHg SBP difference between arms).
+* **Cardiac**:
+	* Diastolic murmur of **Aortic Regurgitation (主動脈瓣關閉不全)** (if root involved);
+	* Beck's triad if tamponade (+ve JVP, muffled sounds, hypotension).
+* **Neurological**:
+	* Stroke-like symptoms (carotid involvement).
+	* Paraplegia (Artery of Adamkiewicz involvement).
+* **Ischemic**:
+	* Acute limb ischemia (pulseless, cold limb),
+	* Acute mesenteric ischemia (abdominal pain out of proportion).
 
 ## 4. Differential Diagnosis & Discriminatory Features
 
@@ -57,12 +71,16 @@
 * **Chest X-Ray (CXR)**: Widened mediastinum (>8cm), abnormal aortic contour, pleural effusion (left-sided).
 * **Arterial Blood Gas (ABG)**: Lactate (indicates mesenteric/limb malperfusion).
 * **Renal Function Test (RFT)**: Ensures kidneys can safely process the emergency medications and imaging dyes needed for treatment.
+![image|500](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/ff9941001615b389da3f94969b4a8192.png)
 
 ### Definitive Staging Imaging
-* **CTA Aorta (Gold Standard)**: Contrast-enhanced CT from neck to groin. Identifies intimal flap, true vs. false lumen, extent of dissection, and branch vessel involvement.
+* **CTA Aorta (Gold Standard)**:
+	* Contrast-enhanced CT from neck to groin.
+	* Identifies intimal flap, true vs. false lumen, extent of dissection, and branch vessel involvement.
 * **Bedside TTE/TOE**:
 	* Fast assessment for cardiac tamponade, severe AR, or proximal flap in unstable patients.
 	* Transesophageal Echocardiogram (TOE) is highly sensitive for Type A.
+![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/cfc54f50b64eede0ed293e467600f4e5.png)
 
 ### Anatomical Classification Systems
 | System       | Subtype      | Anatomical Description                                                               |
@@ -73,7 +91,7 @@
 | **DeBakey**  | **Type II**  | Originates in and confined to ascending aorta.                                       |
 | **DeBakey**  | **Type III** | Originates in descending aorta (IIIa: thoracic only; IIIb: extends below diaphragm). |
 
-![image](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/dd6af5d1aa4b6d91eebfe36fbd56cd57.png)
+![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/dd6af5d1aa4b6d91eebfe36fbd56cd57.png)
 
 ## 6. Management Algorithm & Surgical Indications (Conservative, Medical, HA Protocols)
 
@@ -86,7 +104,9 @@
 * **Analgesia**: IV Morphine to ↓ sympathetic drive.
 
 ### Surgical Indications & Algorithm
-* **Stanford Type A**: Absolute surgical emergency. Immediate transfer to cardiothoracic center (e.g., QEH, PWH, QMH).
+* **Stanford Type A**:
+	* Absolute surgical emergency.
+	* Immediate transfer to cardiothoracic center (e.g., QEH, PWH, QMH).
 * **Stanford Type B (Uncomplicated)**: Strict medical management (ICU/HDU BP control), serial CTA.
 * **Stanford Type B (Complicated)**: Indicates intervention (Endovascular > Open). Complications include:
 	* Rupture / impending rupture (rapid expansion, unremitting pain).
@@ -119,7 +139,9 @@
 
 ### Immediate Intensive Care Protocols
 * **Hemodynamics**: Continuous arterial line BP monitoring; strict MAP control.
-* **Spinal Cord Protection**: Maintain adequate MAP (>80-90 mmHg). If high risk or signs of paraplegia → **Lumbar CSF drainage (腦脊液引流)** to ↓ intraspinal pressure and ↑ spinal cord perfusion pressure.
+* **Spinal Cord Protection**:
+	* Maintain adequate MAP (>80-90 mmHg).
+	* If high risk or signs of paraplegia → **Lumbar CSF drainage (腦脊液引流)** to ↓ intraspinal pressure and ↑ spinal cord perfusion pressure.
 * **Coagulation**: Correct coagulopathy post-CPB (platelets, FFP, cryoprecipitate).
 
 ### Long-term Rehabilitation
@@ -142,8 +164,8 @@
 
 ## 10. Examiner's Pearls (High-yield viva questions and common pitfalls)
 
-* Viva Question: What is the classic CXR finding in an acute aortic dissection? Answer: Widened mediastinum >8cm, loss of aortic knuckle contour, and sometimes a left pleural effusion. ![image|308](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/29b14357bb5d86ac0b214b0025eab32c.png)
+* Viva Question: What is the classic CXR finding in an acute aortic dissection? Answer: Widened mediastinum >8cm, loss of aortic knuckle contour, and sometimes a left pleural effusion. ![image|250](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/29b14357bb5d86ac0b214b0025eab32c.png)
 * Trap: Prescribing a vasodilator (like GTN or Nitroprusside) as monotherapy for a hypertensive patient with suspected dissection. Pearl: Vasodilators alone cause reflex tachycardia, increasing the dP/dt shear stress on the aortic wall and extending the tear. Always give a rate-limiting agent (β-blocker) first.
 * Pitfall: Misdiagnosing an acute Type A dissection extending into the coronary ostia as a simple primary STEMI. Giving thrombolysis/heparin is a fatal mistake; always consider dissection in a STEMI patient who also has neurological signs, a new diastolic murmur, or an asymmetric pulse before giving anticoagulation.
-* Viva Question: Which branch of the aorta supplies the anterior spinal cord, and what is the consequence of its occlusion during TEVAR or open repair? Answer: The Artery of Adamkiewicz (usually arises T8-L1). Occlusion leads to anterior spinal artery syndrome, presenting as flaccid paraplegia and loss of pain/temperature sensation with preserved proprioception/vibration. ![image|359](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/d37f4edd2d0a0ec148a2c8c1d99d15db.png)
+* Viva Question: Which branch of the aorta supplies the anterior spinal cord, and what is the consequence of its occlusion during TEVAR or open repair? Answer: The Artery of Adamkiewicz (usually arises T8-L1). Occlusion leads to anterior spinal artery syndrome, presenting as flaccid paraplegia and loss of pain/temperature sensation with preserved proprioception/vibration. ![image|300](https://pub-f0606dedf6d94e4bb5b1999cbd065914.r2.dev/paediatrics/d37f4edd2d0a0ec148a2c8c1d99d15db.png)
 * Trap: Delaying surgery for a Type A dissection to obtain further imaging like MRI. Pearl: A high-quality CTA is sufficient. Type A is a surgical emergency with rapidly rising mortality per hour; immediate transfer to theatre is mandated.
